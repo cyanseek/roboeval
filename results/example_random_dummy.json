@@ -1,0 +1,151 @@
+{
+  "schema_version": "0.1",
+  "policy_id": "random",
+  "policy_revision": "v0.0.1",
+  "suite_id": "dummy",
+  "suite_revision": "v0.0.1",
+  "started_at": "2026-04-22T18:05:46.793176Z",
+  "finished_at": "2026-04-22T18:05:46.802129Z",
+  "wallclock_s": 0.00949179999952321,
+  "episodes": [
+    {
+      "episode_id": "dummy-0000",
+      "task": "reach-cumnorm",
+      "seed": 42,
+      "success": true,
+      "steps": 20,
+      "duration_s": 0.0004980999983672518,
+      "metrics": {
+        "jerk_l2": 39.08247447013855,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0001",
+      "task": "reach-cumnorm",
+      "seed": 43,
+      "success": false,
+      "steps": 20,
+      "duration_s": 0.0003110999969067052,
+      "metrics": {
+        "jerk_l2": 35.71532326936722,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0002",
+      "task": "reach-cumnorm",
+      "seed": 44,
+      "success": false,
+      "steps": 20,
+      "duration_s": 0.0003060000017285347,
+      "metrics": {
+        "jerk_l2": 42.42880201339722,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0003",
+      "task": "reach-cumnorm",
+      "seed": 45,
+      "success": true,
+      "steps": 20,
+      "duration_s": 0.0002974999988509808,
+      "metrics": {
+        "jerk_l2": 39.29768514633179,
+        "action_sat_frac": 0.007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0004",
+      "task": "reach-cumnorm",
+      "seed": 46,
+      "success": true,
+      "steps": 20,
+      "duration_s": 0.0002950000016426202,
+      "metrics": {
+        "jerk_l2": 39.7898268699646,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    }
+  ],
+  "metrics": [
+    {
+      "name": "action_jerk",
+      "value": 39.26282235383987,
+      "unit": "L2",
+      "higher_is_better": false
+    },
+    {
+      "name": "action_saturation",
+      "value": 0.0014285714285714286,
+      "unit": "fraction",
+      "higher_is_better": false
+    },
+    {
+      "name": "episode_length",
+      "value": 20.0,
+      "unit": "steps",
+      "higher_is_better": false
+    },
+    {
+      "name": "success_rate",
+      "value": 0.6,
+      "unit": "fraction",
+      "higher_is_better": true
+    }
+  ],
+  "manifest": {
+    "container_digest": null,
+    "pip_freeze": [
+      "annotated-doc==0.0.4",
+      "annotated-types==0.7.0",
+      "click==8.3.3",
+      "colorama==0.4.6",
+      "coverage==7.13.5",
+      "exceptiongroup==1.3.1",
+      "iniconfig==2.3.0",
+      "Jinja2==3.1.6",
+      "librt==0.9.0",
+      "markdown-it-py==4.0.0",
+      "MarkupSafe==3.0.3",
+      "mdurl==0.1.2",
+      "mypy==1.20.2",
+      "mypy_extensions==1.1.0",
+      "numpy==2.2.6",
+      "packaging==26.1",
+      "pathspec==1.0.4",
+      "pluggy==1.6.0",
+      "pydantic==2.13.3",
+      "pydantic_core==2.46.3",
+      "Pygments==2.20.0",
+      "pytest==9.0.3",
+      "pytest-cov==7.1.0",
+      "PyYAML==6.0.3",
+      "rich==15.0.0",
+      "# Editable install with no version control (roboeval==0.0.1)",
+      "-e c:\\projects\\roboeval",
+      "ruff==0.15.11",
+      "shellingham==1.5.4",
+      "tomli==2.4.1",
+      "typer==0.24.2",
+      "typing-inspection==0.4.2",
+      "typing_extensions==4.15.0"
+    ],
+    "python_version": "3.10.11",
+    "platform": "Windows-10-10.0.26220-SP0",
+    "gpu_model": null,
+    "gpu_driver": null,
+    "cuda_version": null,
+    "seed": 42,
+    "command": "roboeval run --policy random@v0.0.1 --suite dummy@v0.0.1 --episodes 5 --seed 42 --out results/example_random_dummy.json",
+    "git_commit": null
+  },
+  "tags": {},
+  "extra": {}
+}

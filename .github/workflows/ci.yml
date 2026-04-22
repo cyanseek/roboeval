@@ -1,0 +1,56 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Ruff
+        run: ruff check .
+      - name: Pytest
+        run: pytest -v
+      - name: Schema export round-trip
+        run: |
+          roboeval schema export --out /tmp/schema.json
+          python -c "import json; json.load(open('/tmp/schema.json'))"
+
+  validate-results:
+    runs-on: ubuntu-latest
+    needs: lint-and-test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: Validate every committed result.json
+        # Submitted results live under results/. Reject any that don't conform.
+        run: |
+          shopt -s nullglob
+          fail=0
+          for f in results/**/*.json results/*.json; do
+            echo "Validating $f"
+            roboeval validate "$f" || fail=1
+          done
+          exit $fail

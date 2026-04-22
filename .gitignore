@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Generated artifact — CI round-trips it from the schema module.
+/schema.json
+# Local smoke-run output. The committed example is results/example_*.json.
+results/smoke.json
+*.swp
+.DS_Store
+.idea/
+.vscode/
