@@ -7,6 +7,10 @@ dist/
 .venv/
 venv/
 .env
+.env.*
+!.env.example
+*.log
+.ipynb_checkpoints/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -17,6 +21,10 @@ htmlcov/
 # Local smoke-run output. The committed example is results/example_*.json.
 results/smoke.json
 *.swp
+*.swo
+*.bak
+*~
 .DS_Store
+Thumbs.db
 .idea/
 .vscode/

@@ -1,22 +1,22 @@
 {
   "schema_version": "0.1",
   "policy_id": "random",
-  "policy_revision": "v0.0.1",
+  "policy_revision": "0.0.1",
   "suite_id": "dummy",
-  "suite_revision": "v0.0.1",
-  "started_at": "2026-04-22T18:05:46.793176Z",
-  "finished_at": "2026-04-22T18:05:46.802129Z",
-  "wallclock_s": 0.00949179999952321,
+  "suite_revision": "0.0.1",
+  "started_at": "2026-04-22T18:36:55.929814Z",
+  "finished_at": "2026-04-22T18:36:55.937247Z",
+  "wallclock_s": 0.007780600000842242,
   "episodes": [
     {
       "episode_id": "dummy-0000",
       "task": "reach-cumnorm",
-      "seed": 42,
-      "success": true,
+      "seed": 0,
+      "success": false,
       "steps": 20,
-      "duration_s": 0.0004980999983672518,
+      "duration_s": 0.00038639999911538325,
       "metrics": {
-        "jerk_l2": 39.08247447013855,
+        "jerk_l2": 38.643735349178314,
         "action_sat_frac": 0.0
       },
       "notes": null
@@ -24,12 +24,12 @@
     {
       "episode_id": "dummy-0001",
       "task": "reach-cumnorm",
-      "seed": 43,
-      "success": false,
+      "seed": 1,
+      "success": true,
       "steps": 20,
-      "duration_s": 0.0003110999969067052,
+      "duration_s": 0.0002516999993531499,
       "metrics": {
-        "jerk_l2": 35.71532326936722,
+        "jerk_l2": 40.33522021770477,
         "action_sat_frac": 0.0
       },
       "notes": null
@@ -37,12 +37,12 @@
     {
       "episode_id": "dummy-0002",
       "task": "reach-cumnorm",
-      "seed": 44,
+      "seed": 2,
       "success": false,
       "steps": 20,
-      "duration_s": 0.0003060000017285347,
+      "duration_s": 0.0002609000002848916,
       "metrics": {
-        "jerk_l2": 42.42880201339722,
+        "jerk_l2": 42.137162566185,
         "action_sat_frac": 0.0
       },
       "notes": null
@@ -50,25 +50,25 @@
     {
       "episode_id": "dummy-0003",
       "task": "reach-cumnorm",
-      "seed": 45,
+      "seed": 3,
       "success": true,
       "steps": 20,
-      "duration_s": 0.0002974999988509808,
+      "duration_s": 0.0002585000002000015,
       "metrics": {
-        "jerk_l2": 39.29768514633179,
-        "action_sat_frac": 0.007142857142857143
+        "jerk_l2": 39.13125443458557,
+        "action_sat_frac": 0.0
       },
       "notes": null
     },
     {
       "episode_id": "dummy-0004",
       "task": "reach-cumnorm",
-      "seed": 46,
-      "success": true,
+      "seed": 4,
+      "success": false,
       "steps": 20,
-      "duration_s": 0.0002950000016426202,
+      "duration_s": 0.00024589999884483404,
       "metrics": {
-        "jerk_l2": 39.7898268699646,
+        "jerk_l2": 37.80443632602692,
         "action_sat_frac": 0.0
       },
       "notes": null
@@ -77,13 +77,13 @@
   "metrics": [
     {
       "name": "action_jerk",
-      "value": 39.26282235383987,
+      "value": 39.61036177873611,
       "unit": "L2",
       "higher_is_better": false
     },
     {
       "name": "action_saturation",
-      "value": 0.0014285714285714286,
+      "value": 0.0,
       "unit": "fraction",
       "higher_is_better": false
     },
@@ -95,7 +95,7 @@
     },
     {
       "name": "success_rate",
-      "value": 0.6,
+      "value": 0.4,
       "unit": "fraction",
       "higher_is_better": true
     }
@@ -128,7 +128,7 @@
       "pytest-cov==7.1.0",
       "PyYAML==6.0.3",
       "rich==15.0.0",
-      "# Editable install with no version control (roboeval==0.0.1)",
+      "# Editable Git install with no remote (roboeval==0.0.1)",
       "-e c:\\projects\\roboeval",
       "ruff==0.15.11",
       "shellingham==1.5.4",
@@ -142,9 +142,9 @@
     "gpu_model": null,
     "gpu_driver": null,
     "cuda_version": null,
-    "seed": 42,
-    "command": "roboeval run --policy random@v0.0.1 --suite dummy@v0.0.1 --episodes 5 --seed 42 --out results/example_random_dummy.json",
-    "git_commit": null
+    "seed": 0,
+    "command": "roboeval run --policy random --suite dummy --episodes 5 --seed 0 --out results/example_random_dummy.json",
+    "git_commit": "ebb6e580fc1aa66d2c66d153fed14599e476bbc2"
   },
   "tags": {},
   "extra": {}
