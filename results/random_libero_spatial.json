@@ -3,10 +3,10 @@
   "policy_id": "random",
   "policy_revision": "0.0.1",
   "suite_id": "libero-spatial",
-  "suite_revision": "libero-spatial@upstream-main",
-  "started_at": "2026-04-23T02:59:37.910138Z",
-  "finished_at": "2026-04-23T03:09:15.648349Z",
-  "wallclock_s": 577.7382155919913,
+  "suite_revision": "upstream-main-2024",
+  "started_at": "2026-04-23T03:18:35.111326Z",
+  "finished_at": "2026-04-23T03:28:03.876807Z",
+  "wallclock_s": 568.76548374095,
   "episodes": [
     {
       "episode_id": "libero-spatial-t00-e000",
@@ -14,7 +14,7 @@
       "seed": 0,
       "success": false,
       "steps": 200,
-      "duration_s": 4.209778529941104,
+      "duration_s": 4.203347506001592,
       "metrics": {
         "jerk_l2": 404.6560358405113,
         "action_sat_frac": 0.002857142857142857
@@ -27,7 +27,7 @@
       "seed": 1,
       "success": false,
       "steps": 200,
-      "duration_s": 4.385050876997411,
+      "duration_s": 4.350614849012345,
       "metrics": {
         "jerk_l2": 430.1170377135277,
         "action_sat_frac": 0.0014285714285714286
@@ -40,7 +40,7 @@
       "seed": 2,
       "success": false,
       "steps": 200,
-      "duration_s": 4.40809249097947,
+      "duration_s": 4.618758358992636,
       "metrics": {
         "jerk_l2": 416.64279931783676,
         "action_sat_frac": 0.0014285714285714286
@@ -53,7 +53,7 @@
       "seed": 3,
       "success": false,
       "steps": 200,
-      "duration_s": 4.136990788974799,
+      "duration_s": 4.099424435989931,
       "metrics": {
         "jerk_l2": 414.82302129268646,
         "action_sat_frac": 0.0007142857142857143
@@ -66,7 +66,7 @@
       "seed": 4,
       "success": false,
       "steps": 200,
-      "duration_s": 4.310803871019743,
+      "duration_s": 4.2720204420620576,
       "metrics": {
         "jerk_l2": 411.7447004914284,
         "action_sat_frac": 0.0
@@ -79,7 +79,7 @@
       "seed": 5,
       "success": false,
       "steps": 200,
-      "duration_s": 4.165439683012664,
+      "duration_s": 4.2057334020501,
       "metrics": {
         "jerk_l2": 424.76229548454285,
         "action_sat_frac": 0.0007142857142857143
@@ -92,7 +92,7 @@
       "seed": 6,
       "success": false,
       "steps": 200,
-      "duration_s": 4.233193221036345,
+      "duration_s": 4.179945915006101,
       "metrics": {
         "jerk_l2": 411.1392859816551,
         "action_sat_frac": 0.0
@@ -105,7 +105,7 @@
       "seed": 7,
       "success": false,
       "steps": 200,
-      "duration_s": 4.284153479035012,
+      "duration_s": 4.195075739058666,
       "metrics": {
         "jerk_l2": 421.20600605010986,
         "action_sat_frac": 0.0
@@ -118,7 +118,7 @@
       "seed": 8,
       "success": false,
       "steps": 200,
-      "duration_s": 4.306980064953677,
+      "duration_s": 4.231101991026662,
       "metrics": {
         "jerk_l2": 414.8970078229904,
         "action_sat_frac": 0.0
@@ -131,7 +131,7 @@
       "seed": 9,
       "success": false,
       "steps": 200,
-      "duration_s": 4.401014965958893,
+      "duration_s": 4.369087742059492,
       "metrics": {
         "jerk_l2": 411.2940577864647,
         "action_sat_frac": 0.0007142857142857143
@@ -144,7 +144,7 @@
       "seed": 10,
       "success": false,
       "steps": 200,
-      "duration_s": 4.1955568339908496,
+      "duration_s": 4.222756104078144,
       "metrics": {
         "jerk_l2": 423.8188516497612,
         "action_sat_frac": 0.0021428571428571425
@@ -157,7 +157,7 @@
       "seed": 11,
       "success": false,
       "steps": 200,
-      "duration_s": 4.21877111599315,
+      "duration_s": 4.3111931959865615,
       "metrics": {
         "jerk_l2": 412.55463433265686,
         "action_sat_frac": 0.0
@@ -170,7 +170,7 @@
       "seed": 12,
       "success": false,
       "steps": 200,
-      "duration_s": 4.147218102007173,
+      "duration_s": 4.239009837037884,
       "metrics": {
         "jerk_l2": 430.36764991283417,
         "action_sat_frac": 0.0014285714285714286
@@ -183,7 +183,7 @@
       "seed": 13,
       "success": false,
       "steps": 200,
-      "duration_s": 4.22002039605286,
+      "duration_s": 4.222863398026675,
       "metrics": {
         "jerk_l2": 399.6977968811989,
         "action_sat_frac": 0.0007142857142857143
@@ -196,7 +196,7 @@
       "seed": 14,
       "success": false,
       "steps": 200,
-      "duration_s": 4.2684028520016,
+      "duration_s": 4.225659882067703,
       "metrics": {
         "jerk_l2": 410.97298073768616,
         "action_sat_frac": 0.0
@@ -209,7 +209,7 @@
       "seed": 15,
       "success": false,
       "steps": 200,
-      "duration_s": 4.168812004034407,
+      "duration_s": 4.163567365962081,
       "metrics": {
         "jerk_l2": 410.46521550416946,
         "action_sat_frac": 0.0007142857142857143
@@ -222,7 +222,7 @@
       "seed": 16,
       "success": false,
       "steps": 200,
-      "duration_s": 4.228615478030406,
+      "duration_s": 4.170568824047223,
       "metrics": {
         "jerk_l2": 421.48369520902634,
         "action_sat_frac": 0.0
@@ -235,7 +235,7 @@
       "seed": 17,
       "success": false,
       "steps": 200,
-      "duration_s": 4.55736255296506,
+      "duration_s": 4.213961630011909,
       "metrics": {
         "jerk_l2": 416.07806795835495,
         "action_sat_frac": 0.0021428571428571425
@@ -248,7 +248,7 @@
       "seed": 18,
       "success": false,
       "steps": 200,
-      "duration_s": 4.30025036400184,
+      "duration_s": 4.194332318031229,
       "metrics": {
         "jerk_l2": 427.17055863142014,
         "action_sat_frac": 0.0
@@ -261,7 +261,7 @@
       "seed": 19,
       "success": false,
       "steps": 200,
-      "duration_s": 4.207089056959376,
+      "duration_s": 4.453525225981139,
       "metrics": {
         "jerk_l2": 424.6570071578026,
         "action_sat_frac": 0.0014285714285714286
@@ -274,7 +274,7 @@
       "seed": 20,
       "success": false,
       "steps": 200,
-      "duration_s": 4.231770775048062,
+      "duration_s": 4.307588401949033,
       "metrics": {
         "jerk_l2": 431.959675014019,
         "action_sat_frac": 0.0014285714285714286
@@ -287,7 +287,7 @@
       "seed": 21,
       "success": false,
       "steps": 200,
-      "duration_s": 4.204570818925276,
+      "duration_s": 4.171306105912663,
       "metrics": {
         "jerk_l2": 416.8721163868904,
         "action_sat_frac": 0.0021428571428571425
@@ -300,7 +300,7 @@
       "seed": 22,
       "success": false,
       "steps": 200,
-      "duration_s": 4.211603031028062,
+      "duration_s": 4.3654722679639235,
       "metrics": {
         "jerk_l2": 419.6261236667633,
         "action_sat_frac": 0.0
@@ -313,7 +313,7 @@
       "seed": 23,
       "success": false,
       "steps": 200,
-      "duration_s": 4.180071191047318,
+      "duration_s": 4.210543668013997,
       "metrics": {
         "jerk_l2": 414.6502696275711,
         "action_sat_frac": 0.0014285714285714286
@@ -326,7 +326,7 @@
       "seed": 24,
       "success": false,
       "steps": 200,
-      "duration_s": 4.229215127998032,
+      "duration_s": 4.308856606017798,
       "metrics": {
         "jerk_l2": 421.81150567531586,
         "action_sat_frac": 0.0007142857142857143
@@ -339,7 +339,7 @@
       "seed": 25,
       "success": false,
       "steps": 200,
-      "duration_s": 4.215013055014424,
+      "duration_s": 4.216087052947842,
       "metrics": {
         "jerk_l2": 408.5005151629448,
         "action_sat_frac": 0.0021428571428571425
@@ -352,7 +352,7 @@
       "seed": 26,
       "success": false,
       "steps": 200,
-      "duration_s": 4.28433881897945,
+      "duration_s": 4.243201359990053,
       "metrics": {
         "jerk_l2": 429.7496918439865,
         "action_sat_frac": 0.0
@@ -365,7 +365,7 @@
       "seed": 27,
       "success": false,
       "steps": 200,
-      "duration_s": 4.238523068954237,
+      "duration_s": 4.261928625055589,
       "metrics": {
         "jerk_l2": 423.03180104494095,
         "action_sat_frac": 0.0
@@ -378,7 +378,7 @@
       "seed": 28,
       "success": false,
       "steps": 200,
-      "duration_s": 4.217137351981364,
+      "duration_s": 4.182348832953721,
       "metrics": {
         "jerk_l2": 420.15503722429276,
         "action_sat_frac": 0.0014285714285714286
@@ -391,7 +391,7 @@
       "seed": 29,
       "success": false,
       "steps": 200,
-      "duration_s": 4.594831436057575,
+      "duration_s": 4.200837670010515,
       "metrics": {
         "jerk_l2": 405.8524148464203,
         "action_sat_frac": 0.0007142857142857143
@@ -404,7 +404,7 @@
       "seed": 30,
       "success": false,
       "steps": 200,
-      "duration_s": 4.470618506893516,
+      "duration_s": 4.41754267597571,
       "metrics": {
         "jerk_l2": 402.3294003009796,
         "action_sat_frac": 0.0007142857142857143
@@ -417,7 +417,7 @@
       "seed": 31,
       "success": false,
       "steps": 200,
-      "duration_s": 4.384122057934292,
+      "duration_s": 4.436253900057636,
       "metrics": {
         "jerk_l2": 416.70724761486053,
         "action_sat_frac": 0.0014285714285714286
@@ -430,7 +430,7 @@
       "seed": 32,
       "success": false,
       "steps": 200,
-      "duration_s": 4.439190301927738,
+      "duration_s": 4.426936089992523,
       "metrics": {
         "jerk_l2": 418.1984119415283,
         "action_sat_frac": 0.0014285714285714286
@@ -443,7 +443,7 @@
       "seed": 33,
       "success": false,
       "steps": 200,
-      "duration_s": 4.477974539040588,
+      "duration_s": 4.456556661054492,
       "metrics": {
         "jerk_l2": 417.5734307169914,
         "action_sat_frac": 0.0014285714285714286
@@ -456,7 +456,7 @@
       "seed": 34,
       "success": false,
       "steps": 200,
-      "duration_s": 4.495957195060328,
+      "duration_s": 4.683049423038028,
       "metrics": {
         "jerk_l2": 415.58415591716766,
         "action_sat_frac": 0.0007142857142857143
@@ -469,7 +469,7 @@
       "seed": 35,
       "success": false,
       "steps": 200,
-      "duration_s": 4.423606346012093,
+      "duration_s": 4.482977906940505,
       "metrics": {
         "jerk_l2": 424.2895956635475,
         "action_sat_frac": 0.0014285714285714286
@@ -482,7 +482,7 @@
       "seed": 36,
       "success": false,
       "steps": 200,
-      "duration_s": 4.4155601870734245,
+      "duration_s": 4.518756274017505,
       "metrics": {
         "jerk_l2": 410.8657315969467,
         "action_sat_frac": 0.002857142857142857
@@ -495,7 +495,7 @@
       "seed": 37,
       "success": false,
       "steps": 200,
-      "duration_s": 4.4805613870266825,
+      "duration_s": 4.624851469998248,
       "metrics": {
         "jerk_l2": 420.65358966588974,
         "action_sat_frac": 0.0014285714285714286
@@ -508,7 +508,7 @@
       "seed": 38,
       "success": false,
       "steps": 200,
-      "duration_s": 4.4369592340663075,
+      "duration_s": 4.455669858958572,
       "metrics": {
         "jerk_l2": 422.9777771830559,
         "action_sat_frac": 0.0007142857142857143
@@ -521,7 +521,7 @@
       "seed": 39,
       "success": false,
       "steps": 200,
-      "duration_s": 4.471982770017348,
+      "duration_s": 4.462562788976356,
       "metrics": {
         "jerk_l2": 416.89649426937103,
         "action_sat_frac": 0.0
@@ -534,7 +534,7 @@
       "seed": 40,
       "success": false,
       "steps": 200,
-      "duration_s": 4.779935777070932,
+      "duration_s": 4.7772229050751776,
       "metrics": {
         "jerk_l2": 413.20805287361145,
         "action_sat_frac": 0.0007142857142857143
@@ -547,7 +547,7 @@
       "seed": 41,
       "success": false,
       "steps": 200,
-      "duration_s": 4.98151737509761,
+      "duration_s": 5.007968663936481,
       "metrics": {
         "jerk_l2": 424.6494899392128,
         "action_sat_frac": 0.002857142857142857
@@ -560,7 +560,7 @@
       "seed": 42,
       "success": false,
       "steps": 200,
-      "duration_s": 4.7477739590685815,
+      "duration_s": 4.812858985038474,
       "metrics": {
         "jerk_l2": 419.7274550795555,
         "action_sat_frac": 0.0
@@ -573,7 +573,7 @@
       "seed": 43,
       "success": false,
       "steps": 200,
-      "duration_s": 5.084426354034804,
+      "duration_s": 5.123438626062125,
       "metrics": {
         "jerk_l2": 421.94924092292786,
         "action_sat_frac": 0.0
@@ -586,7 +586,7 @@
       "seed": 44,
       "success": false,
       "steps": 200,
-      "duration_s": 4.9357081099879,
+      "duration_s": 4.946618554997258,
       "metrics": {
         "jerk_l2": 434.9652617573738,
         "action_sat_frac": 0.0007142857142857143
@@ -599,7 +599,7 @@
       "seed": 45,
       "success": false,
       "steps": 200,
-      "duration_s": 5.189004926010966,
+      "duration_s": 4.935353624983691,
       "metrics": {
         "jerk_l2": 430.74557995796204,
         "action_sat_frac": 0.0014285714285714286
@@ -612,7 +612,7 @@
       "seed": 46,
       "success": false,
       "steps": 200,
-      "duration_s": 4.897272000089288,
+      "duration_s": 4.973688664031215,
       "metrics": {
         "jerk_l2": 424.2321569919586,
         "action_sat_frac": 0.0
@@ -625,7 +625,7 @@
       "seed": 47,
       "success": false,
       "steps": 200,
-      "duration_s": 4.899689102079719,
+      "duration_s": 4.971093134023249,
       "metrics": {
         "jerk_l2": 414.4752404987812,
         "action_sat_frac": 0.0014285714285714286
@@ -638,7 +638,7 @@
       "seed": 48,
       "success": false,
       "steps": 200,
-      "duration_s": 4.880222912994213,
+      "duration_s": 4.857428768067621,
       "metrics": {
         "jerk_l2": 406.4900887310505,
         "action_sat_frac": 0.0021428571428571425
@@ -651,7 +651,7 @@
       "seed": 49,
       "success": false,
       "steps": 200,
-      "duration_s": 4.9996962789446115,
+      "duration_s": 5.055286941933446,
       "metrics": {
         "jerk_l2": 414.13276767730713,
         "action_sat_frac": 0.0021428571428571425
@@ -664,7 +664,7 @@
       "seed": 50,
       "success": false,
       "steps": 200,
-      "duration_s": 4.643582131015137,
+      "duration_s": 4.743790014996193,
       "metrics": {
         "jerk_l2": 419.995436668396,
         "action_sat_frac": 0.0007142857142857143
@@ -677,7 +677,7 @@
       "seed": 51,
       "success": false,
       "steps": 200,
-      "duration_s": 4.845190271968022,
+      "duration_s": 4.866526219062507,
       "metrics": {
         "jerk_l2": 436.76611310243607,
         "action_sat_frac": 0.0007142857142857143
@@ -690,7 +690,7 @@
       "seed": 52,
       "success": false,
       "steps": 200,
-      "duration_s": 4.61372055800166,
+      "duration_s": 4.657429025042802,
       "metrics": {
         "jerk_l2": 418.02744114398956,
         "action_sat_frac": 0.0007142857142857143
@@ -703,7 +703,7 @@
       "seed": 53,
       "success": false,
       "steps": 200,
-      "duration_s": 4.759801773005165,
+      "duration_s": 4.73661073599942,
       "metrics": {
         "jerk_l2": 431.63683247566223,
         "action_sat_frac": 0.0007142857142857143
@@ -716,7 +716,7 @@
       "seed": 54,
       "success": false,
       "steps": 200,
-      "duration_s": 4.730365938972682,
+      "duration_s": 4.768715150072239,
       "metrics": {
         "jerk_l2": 429.69806027412415,
         "action_sat_frac": 0.0007142857142857143
@@ -729,7 +729,7 @@
       "seed": 55,
       "success": false,
       "steps": 200,
-      "duration_s": 4.720529857906513,
+      "duration_s": 4.7496376619674265,
       "metrics": {
         "jerk_l2": 430.72312301397324,
         "action_sat_frac": 0.0007142857142857143
@@ -742,7 +742,7 @@
       "seed": 56,
       "success": false,
       "steps": 200,
-      "duration_s": 4.606910800910555,
+      "duration_s": 4.650386255001649,
       "metrics": {
         "jerk_l2": 419.85475128889084,
         "action_sat_frac": 0.0
@@ -755,7 +755,7 @@
       "seed": 57,
       "success": false,
       "steps": 200,
-      "duration_s": 4.6712662890786305,
+      "duration_s": 4.628866803017445,
       "metrics": {
         "jerk_l2": 422.40979075431824,
         "action_sat_frac": 0.0
@@ -768,7 +768,7 @@
       "seed": 58,
       "success": false,
       "steps": 200,
-      "duration_s": 4.865439518005587,
+      "duration_s": 4.623941696016118,
       "metrics": {
         "jerk_l2": 415.5462381839752,
         "action_sat_frac": 0.0014285714285714286
@@ -781,7 +781,7 @@
       "seed": 59,
       "success": false,
       "steps": 200,
-      "duration_s": 4.7342323859920725,
+      "duration_s": 4.676119310082868,
       "metrics": {
         "jerk_l2": 426.5255882740021,
         "action_sat_frac": 0.0014285714285714286
@@ -794,7 +794,7 @@
       "seed": 60,
       "success": false,
       "steps": 200,
-      "duration_s": 4.243939845007844,
+      "duration_s": 4.2316906249616295,
       "metrics": {
         "jerk_l2": 434.8264939188957,
         "action_sat_frac": 0.002857142857142857
@@ -807,7 +807,7 @@
       "seed": 61,
       "success": false,
       "steps": 200,
-      "duration_s": 4.238193409051746,
+      "duration_s": 4.298978170962073,
       "metrics": {
         "jerk_l2": 415.96798199415207,
         "action_sat_frac": 0.0014285714285714286
@@ -820,7 +820,7 @@
       "seed": 62,
       "success": false,
       "steps": 200,
-      "duration_s": 4.4226896109757945,
+      "duration_s": 4.2075631020125,
       "metrics": {
         "jerk_l2": 415.3238877058029,
         "action_sat_frac": 0.0007142857142857143
@@ -833,7 +833,7 @@
       "seed": 63,
       "success": false,
       "steps": 200,
-      "duration_s": 4.284394250949845,
+      "duration_s": 4.198265220038593,
       "metrics": {
         "jerk_l2": 424.09422039985657,
         "action_sat_frac": 0.0007142857142857143
@@ -846,7 +846,7 @@
       "seed": 64,
       "success": false,
       "steps": 200,
-      "duration_s": 4.19723700301256,
+      "duration_s": 4.237938515027054,
       "metrics": {
         "jerk_l2": 413.53552109003067,
         "action_sat_frac": 0.0
@@ -859,7 +859,7 @@
       "seed": 65,
       "success": false,
       "steps": 200,
-      "duration_s": 4.2617095180321485,
+      "duration_s": 4.324305980000645,
       "metrics": {
         "jerk_l2": 416.6004306077957,
         "action_sat_frac": 0.002857142857142857
@@ -872,7 +872,7 @@
       "seed": 66,
       "success": false,
       "steps": 200,
-      "duration_s": 4.209513582987711,
+      "duration_s": 4.260252563981339,
       "metrics": {
         "jerk_l2": 421.2632583975792,
         "action_sat_frac": 0.0021428571428571425
@@ -885,7 +885,7 @@
       "seed": 67,
       "success": false,
       "steps": 200,
-      "duration_s": 4.173869790975004,
+      "duration_s": 4.291366097982973,
       "metrics": {
         "jerk_l2": 411.0147095322609,
         "action_sat_frac": 0.0
@@ -898,7 +898,7 @@
       "seed": 68,
       "success": false,
       "steps": 200,
-      "duration_s": 4.170960016082972,
+      "duration_s": 4.178908299072646,
       "metrics": {
         "jerk_l2": 409.0648677945137,
         "action_sat_frac": 0.0014285714285714286
@@ -911,7 +911,7 @@
       "seed": 69,
       "success": false,
       "steps": 200,
-      "duration_s": 4.262006121920422,
+      "duration_s": 4.215131069999188,
       "metrics": {
         "jerk_l2": 419.99043214321136,
         "action_sat_frac": 0.0
@@ -924,7 +924,7 @@
       "seed": 70,
       "success": false,
       "steps": 200,
-      "duration_s": 4.464209679979831,
+      "duration_s": 4.401734104030766,
       "metrics": {
         "jerk_l2": 407.18131148815155,
         "action_sat_frac": 0.0021428571428571425
@@ -937,7 +937,7 @@
       "seed": 71,
       "success": false,
       "steps": 200,
-      "duration_s": 4.469905013917014,
+      "duration_s": 4.464973440975882,
       "metrics": {
         "jerk_l2": 424.2909342646599,
         "action_sat_frac": 0.002857142857142857
@@ -950,7 +950,7 @@
       "seed": 72,
       "success": false,
       "steps": 200,
-      "duration_s": 4.394571181037463,
+      "duration_s": 4.465442466898821,
       "metrics": {
         "jerk_l2": 417.0800310373306,
         "action_sat_frac": 0.0
@@ -963,7 +963,7 @@
       "seed": 73,
       "success": false,
       "steps": 200,
-      "duration_s": 4.441870477050543,
+      "duration_s": 4.480749347014353,
       "metrics": {
         "jerk_l2": 414.50009030103683,
         "action_sat_frac": 0.0
@@ -976,7 +976,7 @@
       "seed": 74,
       "success": false,
       "steps": 200,
-      "duration_s": 4.868421356077306,
+      "duration_s": 4.456264364998788,
       "metrics": {
         "jerk_l2": 413.9334906935692,
         "action_sat_frac": 0.0007142857142857143
@@ -989,7 +989,7 @@
       "seed": 75,
       "success": false,
       "steps": 200,
-      "duration_s": 4.554863926954567,
+      "duration_s": 4.494696082896553,
       "metrics": {
         "jerk_l2": 420.37834733724594,
         "action_sat_frac": 0.0007142857142857143
@@ -1002,7 +1002,7 @@
       "seed": 76,
       "success": false,
       "steps": 200,
-      "duration_s": 4.479110338026658,
+      "duration_s": 4.462851778022014,
       "metrics": {
         "jerk_l2": 420.11118280887604,
         "action_sat_frac": 0.0007142857142857143
@@ -1015,7 +1015,7 @@
       "seed": 77,
       "success": false,
       "steps": 200,
-      "duration_s": 4.522768313996494,
+      "duration_s": 4.606510012061335,
       "metrics": {
         "jerk_l2": 415.5101869106293,
         "action_sat_frac": 0.0014285714285714286
@@ -1028,7 +1028,7 @@
       "seed": 78,
       "success": false,
       "steps": 200,
-      "duration_s": 4.485828486038372,
+      "duration_s": 4.630458683008328,
       "metrics": {
         "jerk_l2": 405.22417598962784,
         "action_sat_frac": 0.0007142857142857143
@@ -1041,7 +1041,7 @@
       "seed": 79,
       "success": false,
       "steps": 200,
-      "duration_s": 4.4085247229086235,
+      "duration_s": 4.412443230976351,
       "metrics": {
         "jerk_l2": 425.70413517951965,
         "action_sat_frac": 0.0014285714285714286
@@ -1054,7 +1054,7 @@
       "seed": 80,
       "success": false,
       "steps": 200,
-      "duration_s": 4.190813635010272,
+      "duration_s": 4.165279375039972,
       "metrics": {
         "jerk_l2": 420.986486017704,
         "action_sat_frac": 0.0
@@ -1067,7 +1067,7 @@
       "seed": 81,
       "success": false,
       "steps": 200,
-      "duration_s": 4.207607600954361,
+      "duration_s": 4.23355378000997,
       "metrics": {
         "jerk_l2": 425.1770175099373,
         "action_sat_frac": 0.0
@@ -1080,7 +1080,7 @@
       "seed": 82,
       "success": false,
       "steps": 200,
-      "duration_s": 4.221530938986689,
+      "duration_s": 4.224682033993304,
       "metrics": {
         "jerk_l2": 420.52911627292633,
         "action_sat_frac": 0.0
@@ -1093,7 +1093,7 @@
       "seed": 83,
       "success": false,
       "steps": 200,
-      "duration_s": 4.228711234056391,
+      "duration_s": 4.243639726075344,
       "metrics": {
         "jerk_l2": 413.1492466330528,
         "action_sat_frac": 0.0014285714285714286
@@ -1106,7 +1106,7 @@
       "seed": 84,
       "success": false,
       "steps": 200,
-      "duration_s": 4.335303253028542,
+      "duration_s": 4.384525957982987,
       "metrics": {
         "jerk_l2": 426.6202255487442,
         "action_sat_frac": 0.0007142857142857143
@@ -1119,7 +1119,7 @@
       "seed": 85,
       "success": false,
       "steps": 200,
-      "duration_s": 4.220020669978112,
+      "duration_s": 4.17365248198621,
       "metrics": {
         "jerk_l2": 428.63399064540863,
         "action_sat_frac": 0.0
@@ -1132,7 +1132,7 @@
       "seed": 86,
       "success": false,
       "steps": 200,
-      "duration_s": 4.21779990196228,
+      "duration_s": 4.225136052933522,
       "metrics": {
         "jerk_l2": 418.51736229658127,
         "action_sat_frac": 0.0014285714285714286
@@ -1145,7 +1145,7 @@
       "seed": 87,
       "success": false,
       "steps": 200,
-      "duration_s": 4.284309751004912,
+      "duration_s": 4.209534756955691,
       "metrics": {
         "jerk_l2": 414.8121874332428,
         "action_sat_frac": 0.0014285714285714286
@@ -1158,7 +1158,7 @@
       "seed": 88,
       "success": false,
       "steps": 200,
-      "duration_s": 4.3177392040379345,
+      "duration_s": 4.174619433935732,
       "metrics": {
         "jerk_l2": 418.07906115055084,
         "action_sat_frac": 0.0021428571428571425
@@ -1171,7 +1171,7 @@
       "seed": 89,
       "success": false,
       "steps": 200,
-      "duration_s": 4.42261112597771,
+      "duration_s": 4.342968240031041,
       "metrics": {
         "jerk_l2": 432.90208023786545,
         "action_sat_frac": 0.0
@@ -1184,7 +1184,7 @@
       "seed": 90,
       "success": false,
       "steps": 200,
-      "duration_s": 4.613869389984757,
+      "duration_s": 4.641655477927998,
       "metrics": {
         "jerk_l2": 414.62608975172043,
         "action_sat_frac": 0.002857142857142857
@@ -1197,7 +1197,7 @@
       "seed": 91,
       "success": false,
       "steps": 200,
-      "duration_s": 4.618441450991668,
+      "duration_s": 4.528996159904636,
       "metrics": {
         "jerk_l2": 419.20534271001816,
         "action_sat_frac": 0.0007142857142857143
@@ -1210,7 +1210,7 @@
       "seed": 92,
       "success": false,
       "steps": 200,
-      "duration_s": 4.437767072930001,
+      "duration_s": 4.41471892897971,
       "metrics": {
         "jerk_l2": 417.9404203891754,
         "action_sat_frac": 0.0007142857142857143
@@ -1223,7 +1223,7 @@
       "seed": 93,
       "success": false,
       "steps": 200,
-      "duration_s": 4.458985424949788,
+      "duration_s": 4.436764729907736,
       "metrics": {
         "jerk_l2": 400.0939622223377,
         "action_sat_frac": 0.0007142857142857143
@@ -1236,7 +1236,7 @@
       "seed": 94,
       "success": false,
       "steps": 200,
-      "duration_s": 4.55070645804517,
+      "duration_s": 4.4843130219960585,
       "metrics": {
         "jerk_l2": 432.2845947742462,
         "action_sat_frac": 0.0014285714285714286
@@ -1249,7 +1249,7 @@
       "seed": 95,
       "success": false,
       "steps": 200,
-      "duration_s": 4.4999821070814505,
+      "duration_s": 4.544614801066928,
       "metrics": {
         "jerk_l2": 431.609411239624,
         "action_sat_frac": 0.0007142857142857143
@@ -1262,7 +1262,7 @@
       "seed": 96,
       "success": false,
       "steps": 200,
-      "duration_s": 4.397543024038896,
+      "duration_s": 4.640792432939634,
       "metrics": {
         "jerk_l2": 423.37613129615784,
         "action_sat_frac": 0.0
@@ -1275,7 +1275,7 @@
       "seed": 97,
       "success": false,
       "steps": 200,
-      "duration_s": 4.405301049002446,
+      "duration_s": 4.578030072036199,
       "metrics": {
         "jerk_l2": 417.58348858356476,
         "action_sat_frac": 0.0007142857142857143
@@ -1288,7 +1288,7 @@
       "seed": 98,
       "success": false,
       "steps": 200,
-      "duration_s": 4.437034958973527,
+      "duration_s": 4.404979406972416,
       "metrics": {
         "jerk_l2": 424.8417393565178,
         "action_sat_frac": 0.002857142857142857
@@ -1301,7 +1301,7 @@
       "seed": 99,
       "success": false,
       "steps": 200,
-      "duration_s": 4.392695299000479,
+      "duration_s": 4.43704460200388,
       "metrics": {
         "jerk_l2": 419.13332402706146,
         "action_sat_frac": 0.0014285714285714286
@@ -1453,7 +1453,7 @@
       "regex==2026.4.4",
       "requests==2.33.1",
       "rich==15.0.0",
-      "# Editable install with no version control (roboeval==0.0.1)",
+      "# Editable Git install with no remote (roboeval==0.0.1)",
       "-e /workspace/roboeval",
       "robosuite==1.4.1",
       "rpds-py==0.30.0",
@@ -1489,7 +1489,7 @@
     "cuda_version": "13.0.88",
     "seed": 0,
     "command": "python scripts/run_random_libero_spatial.py --out results/random_libero_spatial.json --episodes-per-task 10 --max-steps 200 --seed 0",
-    "git_commit": null
+    "git_commit": "ba7b1a669ff7622b56de3c01494a0da02fcf0e2e"
   },
   "tags": {},
   "extra": {}

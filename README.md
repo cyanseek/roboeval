@@ -7,11 +7,12 @@ An evaluation harness for robot policies. Run a policy against a benchmark, get 
 This is **v0.0.1**. What that means in plain terms:
 
 - The schema, plugin system, and CLI work.
-- The only policy that ships is a random-action policy.
-- The only suite that ships is a synthetic toy called `dummy`.
-- There are no real benchmarks wired up yet. OpenVLA on LIBERO is the next milestone, not the current one.
+- Two policies ship: `random` and (next) the OpenVLA-7b adapter.
+- Two suites ship: `dummy` (synthetic, for harness tests) and `libero-spatial` (real, 10 tasks, upstream LIBERO).
+- The first end-to-end real-benchmark result is checked in: [results/random_libero_spatial.json](results/random_libero_spatial.json) — random policy on LIBERO-Spatial, 10 tasks × 10 episodes, **0.00 success rate**, run on RTX 5090, manifest pinned to git `ba7b1a6`. This is the floor every future policy must beat. Content hash: `sha256:678407f49470dc21e17b721a83ad362c5afacd3e4094577754e77d7893a96467`.
+- OpenVLA on LIBERO-Spatial (the real headline number) is the next milestone.
 
-If you came here looking for "run OpenVLA on LIBERO and get a number," come back when v0.1 lands. If you want to see the contracts before then, read on.
+If you want to see the contracts and the floor result, read on.
 
 ## What problem this is trying to solve
 
