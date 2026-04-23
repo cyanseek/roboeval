@@ -1,0 +1,34 @@
+# Files NOT to send to the Docker daemon. Keeps the build context tiny
+# and stops local venvs/results from polluting the image.
+
+.git/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Built artefacts
+dist/
+build/
+htmlcov/
+.coverage
+*.log
+
+# Local results — re-mounted at runtime
+results/*.json
+!results/.gitkeep
+
+# Editor noise
+.vscode/
+.idea/
+.DS_Store
+
+# Big binaries that might land here from local debugging
+*.npy
+*.png
+*.mp4
+*.safetensors

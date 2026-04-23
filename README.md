@@ -1,77 +1,102 @@
 # roboeval
 
-An evaluation harness for robot policies. Run a policy against a benchmark, get a JSON file back that anyone else can verify.
+A reproducible evaluation harness for robot policies. Run a policy against a benchmark, get a JSON file back that anyone else can verify against your exact pip-freeze, GPU, driver, seed, and git commit.
 
-## Status (April 2026)
+## Status (April 2026): v0.1.0
 
-This is **v0.0.1**. What that means in plain terms:
+Two real, reproducible benchmark results are checked in, both with full reproducibility manifests.
 
-- The schema, plugin system, and CLI work.
-- Two policies ship: `random` and (next) the OpenVLA-7b adapter.
-- Two suites ship: `dummy` (synthetic, for harness tests) and `libero-spatial` (real, 10 tasks, upstream LIBERO).
-- The first end-to-end real-benchmark result is checked in: [results/random_libero_spatial.json](results/random_libero_spatial.json) — random policy on LIBERO-Spatial, 10 tasks × 10 episodes, **0.00 success rate**, run on RTX 5090, manifest pinned to git `ba7b1a6`. This is the floor every future policy must beat. Content hash: `sha256:678407f49470dc21e17b721a83ad362c5afacd3e4094577754e77d7893a96467`.
-- OpenVLA on LIBERO-Spatial (the real headline number) is the next milestone.
+| Policy | Suite | Success rate | Reference | Result file |
+|---|---|---|---|---|
+| `random` | LIBERO-Spatial | **0/100** | floor | [results/random_libero_spatial.json](results/random_libero_spatial.json) |
+| `smolvla` (`HuggingFaceVLA/smolvla_libero`) | LIBERO-Spatial | **79/100** | published ~72% | [results/smolvla_libero_spatial.json](results/smolvla_libero_spatial.json) |
 
-If you want to see the contracts and the floor result, read on.
+Hardware: Vast.ai RTX 5090 (sm_120 Blackwell), torch 2.11.0+cu128, lerobot 0.1.0, mujoco 3.2.7, robosuite 1.4.1. Seed 0, max_steps 220, `n_action_steps=1` (the SmolVLA paper / leaderboard setting).
+
+To re-verify either result on a fresh machine:
+
+```bash
+pip install -e ".[dev]"
+roboeval validate results/smolvla_libero_spatial.json   # schema-checks the file
+roboeval hash     results/smolvla_libero_spatial.json   # prints the content-addressed SHA-256
+```
+
+To re-run from scratch with the exact pinned environment, see [Reproducing the SmolVLA result](#reproducing-the-smolvla-result) below.
 
 ## What problem this is trying to solve
 
-Right now, if you read three robot-policy papers from the same month, you cannot compare their numbers. Each lab uses a different fork of LIBERO, a different set of tasks, a different success criterion, a different docker image, a different seed, and a different set of unsaid assumptions. People have been pointing this out for years; it has not gotten better.
+Read three robot-policy papers from the same month and you cannot compare their numbers. Each lab uses a different fork of LIBERO, a different set of tasks, a different success criterion, a different docker image, a different seed, and a different set of unsaid assumptions. People have been pointing this out for years; it has not gotten better.
 
 `lm-eval-harness` solved the analogous problem for language models. There is no equivalent for robotics. That is the gap.
 
 `roboeval` is an attempt at that gap. It is not the only attempt — SimplerEnv, LIBERO, and ManiSkill3 each cover one slice. The bet here is that the missing piece is not another simulator; it is a thin layer on top of all of them that produces a result format anyone can trust.
 
-The whole project rests on three uninteresting commitments:
+The whole project rests on three commitments:
 
 - One JSON schema for results, versioned, with a strict validator.
-- A reproducibility manifest (container digest, pip freeze, GPU, driver, seed, command, git SHA) embedded in every result. No manifest, not a result.
+- A reproducibility manifest (container digest, pip freeze, GPU, driver, seed, command, git SHA) embedded in every result. **No manifest, not a result.**
 - Policies and suites are plugins discovered through Python entry points. The built-ins ship through the same mechanism third parties will use, so there is no privileged path.
 
 That is the whole design. Everything else is an adapter.
 
 ## Install
 
-Requires Python 3.10 or newer.
+Requires Python 3.10+.
 
 ```bash
 git clone https://github.com/ActuallyIR/roboeval
 cd roboeval
 pip install -e ".[dev]"
-pytest
+pytest                                # 30 tests, CPU-only, < 2 s
 ```
 
-## What you can actually do today
+This gets you the harness, the random policy, the dummy suite, the CLI, and the conformance helpers — everything needed to validate a result file or build a new adapter. **No GPU required for development.**
+
+For the SmolVLA + LIBERO benchmark stack (heavy: torch + lerobot + mujoco + LIBERO checkout), see [Reproducing the SmolVLA result](#reproducing-the-smolvla-result).
+
+## CLI
 
 ```bash
-roboeval list policies          # shows: random
-roboeval list suites            # shows: dummy
-roboeval list metrics
+roboeval list policies                   # random, smolvla
+roboeval list suites                     # dummy, libero-spatial
+roboeval list metrics                    # success_rate, episode_length, action_jerk, action_saturation
 
-roboeval run \
-  --policy random \
-  --suite dummy \
-  --episodes 5 \
-  --seed 0 \
-  --out results/smoke.json
-
-roboeval validate results/smoke.json
-roboeval hash     results/smoke.json
+roboeval run --policy random --suite dummy --episodes 5 --seed 0 --out results/smoke.json
+roboeval validate results/smoke.json     # schema check + manifest required
+roboeval hash     results/smoke.json     # content-addressed SHA-256, stable across wallclock
 roboeval schema export --out schema.json
 ```
 
-That is genuinely all there is to it right now. The point of running it is to confirm the schema and plumbing work end-to-end before there are real adapters to argue about.
+## Leaderboard
 
-## What is on the roadmap
+A static HTML leaderboard is generated from `results/*.json`:
 
-In rough order:
+```bash
+python scripts/build_leaderboard.py     # writes leaderboard.html
+```
 
-1. **OpenVLA-7b adapter + LIBERO-Spatial suite adapter.** Reproduce the published OpenVLA number within a couple of percentage points. Until that exists, none of the rest matters.
-2. **π₀ / π₀.₅, Octo, SmolVLA adapters.**
-3. **SimplerEnv (Google Robot subset) and ManiSkill3 (a small set of tasks).**
-4. **A static leaderboard site with PR-based submissions.** No database, no accounts, no servers — just JSON files in a repo and a CI job that validates them.
+Open `leaderboard.html` in a browser, or publish the file to GitHub Pages. There is no database and no server; submissions land as PRs that add a JSON file under `results/`.
 
-There is no commercial entity behind this. There is no funnel, no waitlist, no signup. If you want to use it without ever talking to me, that is the intended outcome.
+## Reproducing the SmolVLA result
+
+Two paths.
+
+**Docker (recommended).** A single image pins the LIBERO + lerobot + torch 2.11/cu128 stack used to produce `results/smolvla_libero_spatial.json`. Requires an NVIDIA GPU and the NVIDIA Container Toolkit.
+
+```bash
+docker build -f Dockerfile -t roboeval:smolvla .
+docker run --rm --gpus all \
+  -e MUJOCO_GL=egl -e PYOPENGL_PLATFORM=egl \
+  -v $PWD/results:/workspace/roboeval/results \
+  roboeval:smolvla \
+  python scripts/run_smolvla_libero_spatial.py \
+    --out results/smolvla_libero_spatial.repro.json \
+    --episodes-per-task 10 --max-steps 220 --seed 0
+```
+
+Wallclock: ~110 min on an RTX 5090.
+
+**Bare metal.** If you already have torch + cuda working on a Blackwell-or-newer GPU, the four shell scripts under `scripts/phase2_layer{1..4}*.sh` run end-to-end. Read them — they are short and they document every pinned version.
 
 ## Writing an adapter
 
@@ -98,6 +123,8 @@ my-policy = "my_pkg.module:MyPolicy"
 
 After `pip install` of your package, `roboeval list policies` will show it. Suites work the same way under `roboeval.suites`.
 
+For a non-trivial reference, read [`src/roboeval/policies/smolvla.py`](src/roboeval/policies/smolvla.py) — it is the canonical "VLA on LIBERO" template, with notes on every model-specific quirk (normalization stats injection, action-horizon trade-off, gripper convention).
+
 If you are writing an adapter and want to be sure it behaves, there is a conformance helper:
 
 ```python
@@ -110,11 +137,22 @@ def test_conforms():
 
 This checks the obvious things: shape, dtype, finiteness, determinism for a fixed seed and observation, and that you actually pinned `name` and `revision`.
 
+## Roadmap
+
+In rough order:
+
+1. **More VLAs**: π₀ / π₀.₅, OpenVLA, Octo. Each one validates the adapter pattern generalizes.
+2. **More suites**: SimplerEnv (Google Robot subset), ManiSkill3, the rest of LIBERO (Object, Goal, Long).
+3. **CI-validated leaderboard**: PR a `results/*.json` file, CI runs `roboeval validate`, the leaderboard regenerates and deploys to Pages.
+4. **Cross-machine determinism CI**: same seed, two containers, same content hash modulo manifest.
+
+There is no commercial entity behind this. There is no waitlist, no signup. If you want to use it without ever talking to me, that is the intended outcome.
+
 ## Prior art and credit
 
 - [`lm-eval-harness`](https://github.com/EleutherAI/lm-evaluation-harness) — the model this is shamelessly copying at the API-shape level. They got it right for LMs first.
-- [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO), [SimplerEnv](https://github.com/simpler-env/SimplerEnv), [ManiSkill3](https://github.com/haosulab/ManiSkill) — the simulators and task suites this will wrap. None of them are being reimplemented here. Adapters call upstream code.
-- [OpenVLA](https://github.com/openvla/openvla), [openpi](https://github.com/Physical-Intelligence/openpi), [Octo](https://github.com/octo-models/octo), [LeRobot](https://github.com/huggingface/lerobot) — the policies that will land first.
+- [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO), [SimplerEnv](https://github.com/simpler-env/SimplerEnv), [ManiSkill3](https://github.com/haosulab/ManiSkill) — the simulators and task suites this wraps. None of them are reimplemented here. Adapters call upstream code.
+- [SmolVLA](https://huggingface.co/HuggingFaceVLA/smolvla_libero), [OpenVLA](https://github.com/openvla/openvla), [openpi](https://github.com/Physical-Intelligence/openpi), [Octo](https://github.com/octo-models/octo), [LeRobot](https://github.com/huggingface/lerobot) — the policies that will land first.
 
 If your project belongs in this list, open an issue.
 
