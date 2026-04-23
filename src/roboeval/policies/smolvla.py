@@ -73,6 +73,7 @@ class SmolVLAPolicy(Policy):
         model_id: str = DEFAULT_MODEL_ID,
         device: str = "cuda",
         revision: str | None = None,
+        n_action_steps: int | None = None,
         **kwargs: Any,
     ) -> None:
         super().__init__(**kwargs)
@@ -82,6 +83,11 @@ class SmolVLAPolicy(Policy):
         # without loading the model. Keep it user-overridable; the
         # loader below will tighten it once the model is materialised.
         self.revision = revision or model_id
+        # ``n_action_steps`` controls open-loop horizon. ``None`` keeps
+        # the checkpoint default (1 for ``smolvla_libero`` — what the
+        # paper authors used). Set to e.g. 50 (= chunk_size) for ~50x
+        # faster wallclock at a small accuracy cost.
+        self.n_action_steps = n_action_steps
         self._model: Any = None
 
     # ----- lifecycle ------------------------------------------------------
@@ -103,7 +109,7 @@ class SmolVLAPolicy(Policy):
             kwargs["revision"] = self.revision
         model = _HFSmolVLAPolicy.from_pretrained(self.model_id, **kwargs)
         self._inject_normalization_stats(model, **kwargs)
-        self._enable_action_chunking(model)
+        self._configure_action_horizon(model)
         model.to(self.device)
         model.eval()
         self._model = model
@@ -115,23 +121,29 @@ class SmolVLAPolicy(Policy):
         elif self.revision == self.model_id:
             self.revision = self.model_id
 
-    @staticmethod
-    def _enable_action_chunking(model: Any) -> None:
-        """Use the full predicted chunk per inference call.
+    def _configure_action_horizon(self, model: Any) -> None:
+        """Honour ``self.n_action_steps`` (or the checkpoint default).
 
         ``HuggingFaceVLA/smolvla_libero`` ships with ``n_action_steps=1``
-        which makes ``select_action`` re-run the full VLA forward pass on
-        every env step (~460 ms on a 5090). The model actually predicts
-        ``chunk_size`` actions at a time, so we widen ``n_action_steps``
-        to the chunk size and rebuild the action queue with the matching
-        ``maxlen``. This brings per-env-step latency to a few ms for
-        49 of every 50 steps with no change to model behaviour.
+        — the model re-plans every env step. That is also what the
+        SmolVLA paper authors used for their LIBERO numbers (see
+        https://github.com/huggingface/lerobot/issues/2354). It is the
+        accuracy-optimal setting at the cost of running the full VLA
+        forward (~460 ms on a 5090) every step.
+
+        Setting ``n_action_steps`` to the model's ``chunk_size`` is the
+        speed-optimal setting — ~50× faster wallclock — but commits the
+        rollout to the predicted plan for the whole chunk and tends to
+        cost a few points of success rate on LIBERO. The user picks the
+        trade-off via the ``n_action_steps`` constructor arg; ``None``
+        means "use whatever the checkpoint shipped with".
         """
         cfg = model.config
-        chunk = int(getattr(cfg, "chunk_size", 0) or 0)
-        if chunk > 1:
-            cfg.n_action_steps = chunk
-            model.reset()  # rebuilds the deque with the new maxlen
+        if self.n_action_steps is not None:
+            n = int(self.n_action_steps)
+            chunk = int(getattr(cfg, "chunk_size", n) or n)
+            cfg.n_action_steps = max(1, min(n, chunk))
+            model.reset()  # rebuild the action deque with the new maxlen
 
     def _inject_normalization_stats(self, model: Any, **download_kwargs: Any) -> None:
         """Load the (un)normalizer stats published alongside the checkpoint

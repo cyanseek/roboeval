@@ -47,6 +47,17 @@ def main() -> None:
         help="Optional HF revision (commit sha) to pin.",
     )
     parser.add_argument("--device", type=str, default="cuda")
+    parser.add_argument(
+        "--n-action-steps",
+        type=int,
+        default=None,
+        help=(
+            "Open-loop action horizon. None = checkpoint default (1 for "
+            "smolvla_libero, matching the SmolVLA paper's eval setting). "
+            "Set to 50 (= chunk_size) for ~50x faster wallclock at a small "
+            "accuracy cost."
+        ),
+    )
     args = parser.parse_args()
 
     os.environ.setdefault("MUJOCO_GL", "egl")
@@ -60,6 +71,7 @@ def main() -> None:
         model_id=args.model_id,
         device=args.device,
         revision=args.revision,
+        n_action_steps=args.n_action_steps,
     )
     metrics = [SuccessRate(), EpisodeLength(), ActionJerk(), ActionSaturation()]
 
