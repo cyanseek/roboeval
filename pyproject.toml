@@ -37,6 +37,16 @@ dev = [
     "ruff>=0.5",
     "mypy>=1.10",
 ]
+# Heavy ML deps for the SmolVLA adapter. Install with `pip install -e .[smolvla]`
+# on a machine that already has a working torch/cuda stack (we do NOT pin torch
+# here — the right wheel is platform-specific; see scripts/phase2_layer1_setup.sh).
+smolvla = [
+    "lerobot>=0.3",
+    "transformers>=4.40",
+    "huggingface_hub>=0.23",
+    "safetensors>=0.4",
+    "pillow>=10.0",
+]
 
 [project.scripts]
 roboeval = "roboeval.cli:app"
@@ -45,6 +55,7 @@ roboeval = "roboeval.cli:app"
 # third parties will use. This keeps core and contrib on equal footing.
 [project.entry-points."roboeval.policies"]
 random = "roboeval.policies.random_policy:RandomPolicy"
+smolvla = "roboeval.policies.smolvla:SmolVLAPolicy"
 
 [project.entry-points."roboeval.suites"]
 dummy = "roboeval.suites.dummy:DummySuite"

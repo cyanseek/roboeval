@@ -52,7 +52,12 @@ def run_eval(
     policy.load()
 
     episodes: list[EpisodeResult] = []
-    for spec in suite.iter_episodes(seed=seed, n=n_episodes):
+    _total_str = str(n_episodes) if n_episodes else "?"
+    for _idx, spec in enumerate(suite.iter_episodes(seed=seed, n=n_episodes), start=1):
+        print(
+            f"[roboeval] episode {_idx}/{_total_str} task={spec.task} seed={spec.seed}",
+            flush=True,
+        )
         obs = suite.reset(spec)
         policy.reset(spec.seed)
 
@@ -93,6 +98,20 @@ def run_eval(
                     "action_sat_frac": sat_accum / steps if steps else 0.0,
                 },
             )
+        )
+        _n_done = len(episodes)
+        _n_succ = sum(1 for e in episodes if e.success)
+        _elapsed = time.perf_counter() - t0
+        _eta = (
+            (_elapsed / _n_done) * (n_episodes - _n_done)
+            if n_episodes and _n_done < n_episodes
+            else 0.0
+        )
+        print(
+            f"[roboeval]   -> {'SUCCESS' if success else 'fail   '} steps={steps} "
+            f"dur={episodes[-1].duration_s:.1f}s | running {_n_succ}/{_n_done} "
+            f"| elapsed {_elapsed/60:.1f}m eta {_eta/60:.1f}m",
+            flush=True,
         )
 
     suite.close()
