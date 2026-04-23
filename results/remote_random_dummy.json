@@ -1,0 +1,137 @@
+{
+  "schema_version": "0.1",
+  "policy_id": "random",
+  "policy_revision": "0.0.1",
+  "suite_id": "dummy",
+  "suite_revision": "0.0.1",
+  "started_at": "2026-04-23T02:24:52.815345Z",
+  "finished_at": "2026-04-23T02:24:52.824330Z",
+  "wallclock_s": 0.008981229970231652,
+  "episodes": [
+    {
+      "episode_id": "dummy-0000",
+      "task": "reach-cumnorm",
+      "seed": 0,
+      "success": false,
+      "steps": 20,
+      "duration_s": 0.0006572729907929897,
+      "metrics": {
+        "jerk_l2": 38.643735349178314,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0001",
+      "task": "reach-cumnorm",
+      "seed": 1,
+      "success": true,
+      "steps": 20,
+      "duration_s": 0.0005325139500200748,
+      "metrics": {
+        "jerk_l2": 40.33522021770477,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0002",
+      "task": "reach-cumnorm",
+      "seed": 2,
+      "success": false,
+      "steps": 20,
+      "duration_s": 0.0005309650441631675,
+      "metrics": {
+        "jerk_l2": 42.137162566185,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0003",
+      "task": "reach-cumnorm",
+      "seed": 3,
+      "success": true,
+      "steps": 20,
+      "duration_s": 0.0005185049958527088,
+      "metrics": {
+        "jerk_l2": 39.13125443458557,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "dummy-0004",
+      "task": "reach-cumnorm",
+      "seed": 4,
+      "success": false,
+      "steps": 20,
+      "duration_s": 0.0005243539344519377,
+      "metrics": {
+        "jerk_l2": 37.80443632602692,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    }
+  ],
+  "metrics": [
+    {
+      "name": "action_jerk",
+      "value": 39.61036177873611,
+      "unit": "L2",
+      "higher_is_better": false
+    },
+    {
+      "name": "action_saturation",
+      "value": 0.0,
+      "unit": "fraction",
+      "higher_is_better": false
+    },
+    {
+      "name": "episode_length",
+      "value": 20.0,
+      "unit": "steps",
+      "higher_is_better": false
+    },
+    {
+      "name": "success_rate",
+      "value": 0.4,
+      "unit": "fraction",
+      "higher_is_better": true
+    }
+  ],
+  "manifest": {
+    "container_digest": null,
+    "pip_freeze": [
+      "annotated-doc==0.0.4",
+      "annotated-types==0.7.0",
+      "click==8.3.3",
+      "Jinja2==3.1.6",
+      "markdown-it-py==4.0.0",
+      "MarkupSafe==3.0.3",
+      "mdurl==0.1.2",
+      "numpy==2.4.4",
+      "pydantic==2.13.3",
+      "pydantic_core==2.46.3",
+      "Pygments==2.20.0",
+      "PyYAML==6.0.3",
+      "rich==15.0.0",
+      "# Editable install with no version control (roboeval==0.0.1)",
+      "-e /root/roboeval",
+      "shellingham==1.5.4",
+      "typer==0.24.2",
+      "typing-inspection==0.4.2",
+      "typing_extensions==4.15.0"
+    ],
+    "python_version": "3.12.3",
+    "platform": "Linux-6.8.0-107-generic-x86_64-with-glibc2.39",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "gpu_driver": "580.126.09",
+    "cuda_version": "13.0.88",
+    "seed": 0,
+    "command": "roboeval run -p random -s dummy -o results/remote_random_dummy.json",
+    "git_commit": null
+  },
+  "tags": {},
+  "extra": {}
+}

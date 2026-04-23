@@ -48,6 +48,7 @@ random = "roboeval.policies.random_policy:RandomPolicy"
 
 [project.entry-points."roboeval.suites"]
 dummy = "roboeval.suites.dummy:DummySuite"
+libero-spatial = "roboeval.suites.libero_spatial:LiberoSpatialSuite"
 
 [project.entry-points."roboeval.metrics"]
 success_rate = "roboeval.metrics.standard:SuccessRate"

@@ -1,0 +1,1496 @@
+{
+  "schema_version": "0.1",
+  "policy_id": "random",
+  "policy_revision": "0.0.1",
+  "suite_id": "libero-spatial",
+  "suite_revision": "libero-spatial@upstream-main",
+  "started_at": "2026-04-23T02:59:37.910138Z",
+  "finished_at": "2026-04-23T03:09:15.648349Z",
+  "wallclock_s": 577.7382155919913,
+  "episodes": [
+    {
+      "episode_id": "libero-spatial-t00-e000",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 0,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.209778529941104,
+      "metrics": {
+        "jerk_l2": 404.6560358405113,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e001",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 1,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.385050876997411,
+      "metrics": {
+        "jerk_l2": 430.1170377135277,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e002",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 2,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.40809249097947,
+      "metrics": {
+        "jerk_l2": 416.64279931783676,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e003",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 3,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.136990788974799,
+      "metrics": {
+        "jerk_l2": 414.82302129268646,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e004",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 4,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.310803871019743,
+      "metrics": {
+        "jerk_l2": 411.7447004914284,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e005",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 5,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.165439683012664,
+      "metrics": {
+        "jerk_l2": 424.76229548454285,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e006",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 6,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.233193221036345,
+      "metrics": {
+        "jerk_l2": 411.1392859816551,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e007",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 7,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.284153479035012,
+      "metrics": {
+        "jerk_l2": 421.20600605010986,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e008",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 8,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.306980064953677,
+      "metrics": {
+        "jerk_l2": 414.8970078229904,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t00-e009",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 9,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.401014965958893,
+      "metrics": {
+        "jerk_l2": 411.2940577864647,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e000",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 10,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.1955568339908496,
+      "metrics": {
+        "jerk_l2": 423.8188516497612,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e001",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 11,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.21877111599315,
+      "metrics": {
+        "jerk_l2": 412.55463433265686,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e002",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 12,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.147218102007173,
+      "metrics": {
+        "jerk_l2": 430.36764991283417,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e003",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 13,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.22002039605286,
+      "metrics": {
+        "jerk_l2": 399.6977968811989,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e004",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 14,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.2684028520016,
+      "metrics": {
+        "jerk_l2": 410.97298073768616,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e005",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 15,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.168812004034407,
+      "metrics": {
+        "jerk_l2": 410.46521550416946,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e006",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 16,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.228615478030406,
+      "metrics": {
+        "jerk_l2": 421.48369520902634,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e007",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 17,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.55736255296506,
+      "metrics": {
+        "jerk_l2": 416.07806795835495,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e008",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 18,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.30025036400184,
+      "metrics": {
+        "jerk_l2": 427.17055863142014,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t01-e009",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 19,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.207089056959376,
+      "metrics": {
+        "jerk_l2": 424.6570071578026,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e000",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 20,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.231770775048062,
+      "metrics": {
+        "jerk_l2": 431.959675014019,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e001",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 21,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.204570818925276,
+      "metrics": {
+        "jerk_l2": 416.8721163868904,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e002",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 22,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.211603031028062,
+      "metrics": {
+        "jerk_l2": 419.6261236667633,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e003",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 23,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.180071191047318,
+      "metrics": {
+        "jerk_l2": 414.6502696275711,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e004",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 24,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.229215127998032,
+      "metrics": {
+        "jerk_l2": 421.81150567531586,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e005",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 25,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.215013055014424,
+      "metrics": {
+        "jerk_l2": 408.5005151629448,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e006",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 26,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.28433881897945,
+      "metrics": {
+        "jerk_l2": 429.7496918439865,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e007",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 27,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.238523068954237,
+      "metrics": {
+        "jerk_l2": 423.03180104494095,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e008",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 28,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.217137351981364,
+      "metrics": {
+        "jerk_l2": 420.15503722429276,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t02-e009",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 29,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.594831436057575,
+      "metrics": {
+        "jerk_l2": 405.8524148464203,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e000",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 30,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.470618506893516,
+      "metrics": {
+        "jerk_l2": 402.3294003009796,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e001",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 31,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.384122057934292,
+      "metrics": {
+        "jerk_l2": 416.70724761486053,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e002",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 32,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.439190301927738,
+      "metrics": {
+        "jerk_l2": 418.1984119415283,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e003",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 33,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.477974539040588,
+      "metrics": {
+        "jerk_l2": 417.5734307169914,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e004",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 34,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.495957195060328,
+      "metrics": {
+        "jerk_l2": 415.58415591716766,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e005",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 35,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.423606346012093,
+      "metrics": {
+        "jerk_l2": 424.2895956635475,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e006",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 36,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.4155601870734245,
+      "metrics": {
+        "jerk_l2": 410.8657315969467,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e007",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 37,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.4805613870266825,
+      "metrics": {
+        "jerk_l2": 420.65358966588974,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e008",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 38,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.4369592340663075,
+      "metrics": {
+        "jerk_l2": 422.9777771830559,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t03-e009",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 39,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.471982770017348,
+      "metrics": {
+        "jerk_l2": 416.89649426937103,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e000",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 40,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.779935777070932,
+      "metrics": {
+        "jerk_l2": 413.20805287361145,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e001",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 41,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.98151737509761,
+      "metrics": {
+        "jerk_l2": 424.6494899392128,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e002",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 42,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.7477739590685815,
+      "metrics": {
+        "jerk_l2": 419.7274550795555,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e003",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 43,
+      "success": false,
+      "steps": 200,
+      "duration_s": 5.084426354034804,
+      "metrics": {
+        "jerk_l2": 421.94924092292786,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e004",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 44,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.9357081099879,
+      "metrics": {
+        "jerk_l2": 434.9652617573738,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e005",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 45,
+      "success": false,
+      "steps": 200,
+      "duration_s": 5.189004926010966,
+      "metrics": {
+        "jerk_l2": 430.74557995796204,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e006",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 46,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.897272000089288,
+      "metrics": {
+        "jerk_l2": 424.2321569919586,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e007",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 47,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.899689102079719,
+      "metrics": {
+        "jerk_l2": 414.4752404987812,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e008",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 48,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.880222912994213,
+      "metrics": {
+        "jerk_l2": 406.4900887310505,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t04-e009",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 49,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.9996962789446115,
+      "metrics": {
+        "jerk_l2": 414.13276767730713,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e000",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 50,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.643582131015137,
+      "metrics": {
+        "jerk_l2": 419.995436668396,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e001",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 51,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.845190271968022,
+      "metrics": {
+        "jerk_l2": 436.76611310243607,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e002",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 52,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.61372055800166,
+      "metrics": {
+        "jerk_l2": 418.02744114398956,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e003",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 53,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.759801773005165,
+      "metrics": {
+        "jerk_l2": 431.63683247566223,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e004",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 54,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.730365938972682,
+      "metrics": {
+        "jerk_l2": 429.69806027412415,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e005",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 55,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.720529857906513,
+      "metrics": {
+        "jerk_l2": 430.72312301397324,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e006",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 56,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.606910800910555,
+      "metrics": {
+        "jerk_l2": 419.85475128889084,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e007",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 57,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.6712662890786305,
+      "metrics": {
+        "jerk_l2": 422.40979075431824,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e008",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 58,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.865439518005587,
+      "metrics": {
+        "jerk_l2": 415.5462381839752,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t05-e009",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 59,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.7342323859920725,
+      "metrics": {
+        "jerk_l2": 426.5255882740021,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e000",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 60,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.243939845007844,
+      "metrics": {
+        "jerk_l2": 434.8264939188957,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e001",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 61,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.238193409051746,
+      "metrics": {
+        "jerk_l2": 415.96798199415207,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e002",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 62,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.4226896109757945,
+      "metrics": {
+        "jerk_l2": 415.3238877058029,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e003",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 63,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.284394250949845,
+      "metrics": {
+        "jerk_l2": 424.09422039985657,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e004",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 64,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.19723700301256,
+      "metrics": {
+        "jerk_l2": 413.53552109003067,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e005",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 65,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.2617095180321485,
+      "metrics": {
+        "jerk_l2": 416.6004306077957,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e006",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 66,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.209513582987711,
+      "metrics": {
+        "jerk_l2": 421.2632583975792,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e007",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 67,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.173869790975004,
+      "metrics": {
+        "jerk_l2": 411.0147095322609,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e008",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 68,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.170960016082972,
+      "metrics": {
+        "jerk_l2": 409.0648677945137,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t06-e009",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 69,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.262006121920422,
+      "metrics": {
+        "jerk_l2": 419.99043214321136,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e000",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 70,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.464209679979831,
+      "metrics": {
+        "jerk_l2": 407.18131148815155,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e001",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 71,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.469905013917014,
+      "metrics": {
+        "jerk_l2": 424.2909342646599,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e002",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 72,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.394571181037463,
+      "metrics": {
+        "jerk_l2": 417.0800310373306,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e003",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 73,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.441870477050543,
+      "metrics": {
+        "jerk_l2": 414.50009030103683,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e004",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 74,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.868421356077306,
+      "metrics": {
+        "jerk_l2": 413.9334906935692,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e005",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 75,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.554863926954567,
+      "metrics": {
+        "jerk_l2": 420.37834733724594,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e006",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 76,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.479110338026658,
+      "metrics": {
+        "jerk_l2": 420.11118280887604,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e007",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 77,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.522768313996494,
+      "metrics": {
+        "jerk_l2": 415.5101869106293,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e008",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 78,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.485828486038372,
+      "metrics": {
+        "jerk_l2": 405.22417598962784,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t07-e009",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 79,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.4085247229086235,
+      "metrics": {
+        "jerk_l2": 425.70413517951965,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e000",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 80,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.190813635010272,
+      "metrics": {
+        "jerk_l2": 420.986486017704,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e001",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 81,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.207607600954361,
+      "metrics": {
+        "jerk_l2": 425.1770175099373,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e002",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 82,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.221530938986689,
+      "metrics": {
+        "jerk_l2": 420.52911627292633,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e003",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 83,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.228711234056391,
+      "metrics": {
+        "jerk_l2": 413.1492466330528,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e004",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 84,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.335303253028542,
+      "metrics": {
+        "jerk_l2": 426.6202255487442,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e005",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 85,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.220020669978112,
+      "metrics": {
+        "jerk_l2": 428.63399064540863,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e006",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 86,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.21779990196228,
+      "metrics": {
+        "jerk_l2": 418.51736229658127,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e007",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 87,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.284309751004912,
+      "metrics": {
+        "jerk_l2": 414.8121874332428,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e008",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 88,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.3177392040379345,
+      "metrics": {
+        "jerk_l2": 418.07906115055084,
+        "action_sat_frac": 0.0021428571428571425
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t08-e009",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 89,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.42261112597771,
+      "metrics": {
+        "jerk_l2": 432.90208023786545,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e000",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 90,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.613869389984757,
+      "metrics": {
+        "jerk_l2": 414.62608975172043,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e001",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 91,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.618441450991668,
+      "metrics": {
+        "jerk_l2": 419.20534271001816,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e002",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 92,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.437767072930001,
+      "metrics": {
+        "jerk_l2": 417.9404203891754,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e003",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 93,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.458985424949788,
+      "metrics": {
+        "jerk_l2": 400.0939622223377,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e004",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 94,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.55070645804517,
+      "metrics": {
+        "jerk_l2": 432.2845947742462,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e005",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 95,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.4999821070814505,
+      "metrics": {
+        "jerk_l2": 431.609411239624,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e006",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 96,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.397543024038896,
+      "metrics": {
+        "jerk_l2": 423.37613129615784,
+        "action_sat_frac": 0.0
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e007",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 97,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.405301049002446,
+      "metrics": {
+        "jerk_l2": 417.58348858356476,
+        "action_sat_frac": 0.0007142857142857143
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e008",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 98,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.437034958973527,
+      "metrics": {
+        "jerk_l2": 424.8417393565178,
+        "action_sat_frac": 0.002857142857142857
+      },
+      "notes": null
+    },
+    {
+      "episode_id": "libero-spatial-t09-e009",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 99,
+      "success": false,
+      "steps": 200,
+      "duration_s": 4.392695299000479,
+      "metrics": {
+        "jerk_l2": 419.13332402706146,
+        "action_sat_frac": 0.0014285714285714286
+      },
+      "notes": null
+    }
+  ],
+  "metrics": [
+    {
+      "name": "success_rate",
+      "value": 0.0,
+      "unit": "fraction",
+      "higher_is_better": true
+    },
+    {
+      "name": "episode_length",
+      "value": 200.0,
+      "unit": "steps",
+      "higher_is_better": false
+    },
+    {
+      "name": "action_jerk",
+      "value": 419.1828936842084,
+      "unit": "L2",
+      "higher_is_better": false
+    },
+    {
+      "name": "action_saturation",
+      "value": 0.0009928571428571428,
+      "unit": "fraction",
+      "higher_is_better": false
+    }
+  ],
+  "manifest": {
+    "container_digest": null,
+    "pip_freeze": [
+      "absl-py==2.4.0",
+      "accelerate==0.32.0",
+      "annotated-doc==0.0.4",
+      "annotated-types==0.7.0",
+      "antlr4-python3-runtime==4.9.3",
+      "attrs==26.1.0",
+      "bddl==3.6.0",
+      "certifi==2026.4.22",
+      "charset-normalizer==3.4.7",
+      "click==8.3.3",
+      "cloudpickle==3.1.2",
+      "contourpy==1.3.3",
+      "coverage==7.13.5",
+      "cuda-bindings==12.9.4",
+      "cuda-pathfinder==1.5.3",
+      "cuda-toolkit==12.8.1",
+      "cycler==0.12.1",
+      "easydict==1.13",
+      "etils==1.14.0",
+      "evdev==1.9.3",
+      "fastjsonschema==2.21.2",
+      "filelock==3.29.0",
+      "fonttools==4.62.1",
+      "fsspec==2026.3.0",
+      "future==1.0.0",
+      "glfw==2.10.0",
+      "gym==0.25.2",
+      "gym-notices==0.1.0",
+      "h5py==3.16.0",
+      "hf-xet==1.4.3",
+      "hf_transfer==0.1.9",
+      "huggingface_hub==0.36.2",
+      "hydra-core==1.3.2",
+      "idna==3.13",
+      "ImageIO==2.37.3",
+      "imageio-ffmpeg==0.6.0",
+      "iniconfig==2.3.0",
+      "Jinja2==3.1.6",
+      "joblib==1.5.3",
+      "jsonschema==4.26.0",
+      "jsonschema-specifications==2025.9.1",
+      "jupyter_core==5.9.1",
+      "jupytext==1.19.1",
+      "kiwisolver==1.5.0",
+      "-e git+https://github.com/Lifelong-Robot-Learning/LIBERO.git@8f1084e3132a39270c3a13ebe37270a43ece2a01#egg=libero",
+      "librt==0.9.0",
+      "llvmlite==0.47.0",
+      "markdown-it-py==4.0.0",
+      "MarkupSafe==3.0.3",
+      "matplotlib==3.10.8",
+      "mdit-py-plugins==0.5.0",
+      "mdurl==0.1.2",
+      "mpmath==1.3.0",
+      "mujoco==3.2.7",
+      "mypy==1.20.2",
+      "mypy_extensions==1.1.0",
+      "nbformat==5.10.4",
+      "networkx==3.6.1",
+      "nltk==3.9.4",
+      "numba==0.65.0",
+      "numpy==1.26.4",
+      "nvidia-cublas==13.1.0.3",
+      "nvidia-cublas-cu12==12.8.4.1",
+      "nvidia-cuda-cupti==13.0.85",
+      "nvidia-cuda-cupti-cu12==12.8.90",
+      "nvidia-cuda-nvrtc==13.0.88",
+      "nvidia-cuda-nvrtc-cu12==12.8.93",
+      "nvidia-cuda-runtime==13.0.96",
+      "nvidia-cuda-runtime-cu12==12.8.90",
+      "nvidia-cudnn-cu12==9.19.0.56",
+      "nvidia-cudnn-cu13==9.19.0.56",
+      "nvidia-cufft==12.0.0.61",
+      "nvidia-cufft-cu12==11.3.3.83",
+      "nvidia-cufile==1.15.1.6",
+      "nvidia-cufile-cu12==1.13.1.3",
+      "nvidia-curand==10.4.0.35",
+      "nvidia-curand-cu12==10.3.9.90",
+      "nvidia-cusolver==12.0.4.66",
+      "nvidia-cusolver-cu12==11.7.3.90",
+      "nvidia-cusparse==12.6.3.3",
+      "nvidia-cusparse-cu12==12.5.8.93",
+      "nvidia-cusparselt-cu12==0.7.1",
+      "nvidia-cusparselt-cu13==0.8.0",
+      "nvidia-nccl-cu12==2.28.9",
+      "nvidia-nccl-cu13==2.28.9",
+      "nvidia-nvjitlink==13.0.88",
+      "nvidia-nvjitlink-cu12==12.8.93",
+      "nvidia-nvshmem-cu12==3.4.5",
+      "nvidia-nvshmem-cu13==3.4.5",
+      "nvidia-nvtx==13.0.85",
+      "nvidia-nvtx-cu12==12.8.90",
+      "omegaconf==2.3.0",
+      "opencv-python==4.11.0.86",
+      "packaging==26.1",
+      "pathspec==1.1.0",
+      "pillow==12.2.0",
+      "platformdirs==4.9.6",
+      "pluggy==1.6.0",
+      "protobuf==7.34.1",
+      "psutil==7.2.2",
+      "pydantic==2.13.3",
+      "pydantic_core==2.46.3",
+      "Pygments==2.20.0",
+      "pynput==1.8.1",
+      "PyOpenGL==3.1.10",
+      "pyparsing==3.3.2",
+      "pytest==9.0.3",
+      "pytest-cov==7.1.0",
+      "python-dateutil==2.9.0.post0",
+      "python-xlib==0.33",
+      "PyYAML==6.0.3",
+      "referencing==0.37.0",
+      "regex==2026.4.4",
+      "requests==2.33.1",
+      "rich==15.0.0",
+      "# Editable install with no version control (roboeval==0.0.1)",
+      "-e /workspace/roboeval",
+      "robosuite==1.4.1",
+      "rpds-py==0.30.0",
+      "ruff==0.15.11",
+      "safetensors==0.7.0",
+      "scipy==1.17.1",
+      "sentencepiece==0.2.1",
+      "setuptools==81.0.0",
+      "shellingham==1.5.4",
+      "six==1.17.0",
+      "sympy==1.14.0",
+      "termcolor==3.3.0",
+      "thop==0.1.1.post2209072238",
+      "timm==0.9.10",
+      "tokenizers==0.19.1",
+      "torch==2.11.0+cu128",
+      "torchvision==0.26.0+cu128",
+      "tqdm==4.67.3",
+      "traitlets==5.14.3",
+      "transformers==4.40.1",
+      "triton==3.6.0",
+      "typer==0.24.2",
+      "typing-inspection==0.4.2",
+      "typing_extensions==4.15.0",
+      "urllib3==2.6.3",
+      "wheel==0.47.0",
+      "zipp==3.23.1"
+    ],
+    "python_version": "3.12.3",
+    "platform": "Linux-6.8.0-107-generic-x86_64-with-glibc2.39",
+    "gpu_model": "NVIDIA GeForce RTX 5090",
+    "gpu_driver": "580.126.09",
+    "cuda_version": "13.0.88",
+    "seed": 0,
+    "command": "python scripts/run_random_libero_spatial.py --out results/random_libero_spatial.json --episodes-per-task 10 --max-steps 200 --seed 0",
+    "git_commit": null
+  },
+  "tags": {},
+  "extra": {}
+}
