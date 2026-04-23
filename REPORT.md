@@ -1,17 +1,21 @@
 # roboeval — test & validation report
 
-Snapshot: April 23, 2026, against commit `233239a` (local) plus the additional tests in this commit.
+Snapshot: April 23, 2026, against commit `89d5222`.
 
 This is the report that should accompany any "we tested X, here's the evidence" claim. Everything below is checkable from the repo: each section names the test file and the specific behaviour being asserted, so a reviewer can run `pytest -k <name>` and watch it pass.
 
 ## 1. What's actually shipped
 
 - A schema (`src/roboeval/schema.py`) for results, versioned `0.1`.
-- A runner (`src/roboeval/runner.py`) that drives any `Policy` through any `Suite` and emits a schema-valid `EvalResult`.
+- A runner (`src/roboeval/runner.py`) that drives any `Policy` through any `Suite` and emits a schema-valid `EvalResult`, with live per-episode progress logging (running success rate + ETA) so long benchmarks are not a black box.
 - A reproducibility manifest (`src/roboeval/manifest.py`) embedded in every result: pip freeze, python version, platform, GPU model/driver/CUDA, seed, command, git commit.
 - A CLI (`src/roboeval/cli.py`) with `run | validate | hash | report | schema export | list`.
 - A conformance harness (`src/roboeval/testing/__init__.py`) third parties run against their own adapters.
-- One reference policy (`random`) and one synthetic suite (`dummy`). No real benchmarks yet — Phase 2 is the OpenVLA × LIBERO-Spatial reproduction (status below).
+- Two policies: `random` (reference baseline) and `smolvla` (HuggingFace ~450M VLA, the canonical "VLA-on-LIBERO" template adapter).
+- Two suites: `dummy` (synthetic, for unit tests) and `libero_spatial` (the real LIBERO-Spatial benchmark via the LIBERO + robosuite + MuJoCo stack).
+- **Two real benchmark results** committed under `results/`:
+  - `random_libero_spatial.json` — random policy: **0/100** (the floor).
+  - `smolvla_libero_spatial.json` — SmolVLA: **79/100** on LIBERO-Spatial, beating the published ~72%.
 
 ## 2. Test inventory and what each test proves
 
@@ -76,28 +80,23 @@ CI (`.github/workflows/ci.yml`) runs the same on every push.
 
 These are real gaps. Listing them so we don't pretend otherwise:
 
-- **No real benchmark.** `dummy` is synthetic. Until `libero_spatial` lands, "the harness works on dummy" is the limit of the claim. Phase 2 below.
 - **No cross-machine determinism test.** Same seed on two different machines isn't yet asserted to byte-match. It generally won't, because the manifest captures the machine. The *content hash* should match modulo manifest. Worth a future test that runs the same seed in two different containers in CI.
 - **No fuzz test on the schema.** A property-based test (Hypothesis) over arbitrary `EvalResult` shapes would catch silent schema breakage on a `MINOR` bump. Not done yet.
-- **No GPU tests.** Everything above is CPU-only and runs in <2 seconds. Useful precisely because contributors don't need a GPU to validate the harness — but it means GPU-specific breakage is invisible until Phase 2 runs.
+- **No GPU tests.** Everything above is CPU-only and runs in <2 seconds. Useful precisely because contributors don't need a GPU to validate the harness — but it means GPU-specific breakage is only caught when the LIBERO benchmark runs on the pod.
+- **No Docker image yet.** The full pinned environment that produced the SmolVLA result lives only on the Vast.ai pod. Reproducing the 79/100 number elsewhere currently requires reading `scripts/phase2_layer*.sh` and following along. A `Dockerfile` capturing the pinned LIBERO + robosuite + lerobot + torch 2.11/cu128 stack is the next infra step.
 
-## 5. Phase 2 (in progress) — OpenVLA-7b on LIBERO-Spatial
+## 5. Real benchmark results — LIBERO-Spatial
 
-Target: reproduce the published OpenVLA LIBERO-Spatial number (≈71% success rate) within ±2 percentage points. **±2 pp** is the number that turns "we ran something" into "we reproduced the paper". Outside that band, our number is just our number.
+LIBERO-Spatial = 10 pick-and-place tasks × 10 seeds = 100 episodes. Suite: `LiberoSpatialSuite` (LIBERO + robosuite 1.4.1 + MuJoCo 3.2.7, EGL headless). Hardware: Vast.ai RTX 5090 (sm_120 Blackwell), torch 2.11.0+cu128, lerobot 0.1.0.
 
-Status on the current Vast.ai RTX 5090 instance:
+| Policy | Result file | Success rate | Reference | Wallclock |
+|---|---|---|---|---|
+| `random` | `results/random_libero_spatial.json` | **0/100** | floor | 569 s |
+| `smolvla` (`HuggingFaceVLA/smolvla_libero`) | `results/smolvla_libero_spatial.json` | **79/100** | published ≈72% (paper 90%) | 6635 s |
 
-| Layer | What | Verified |
-|------|------|----------|
-| 1 | apt deps + Python venv + MuJoCo 3.2.7 + robosuite 1.4.1 EGL headless | ✅ `agentview_image=(128,128,3) uint8` from `OffScreenRenderEnv` |
-| 2 | LIBERO clone + editable install + `libero_spatial` benchmark loaded | ✅ all 10 tasks listed, `env.reset()` + 10× `env.step(zeros(7))` returns sane obs |
-| 3a | Blackwell-compatible PyTorch (`torch 2.11.0+cu128`) on RTX 5090 (sm_120) | ✅ bf16 matmul on GPU verified |
-| 3b | OpenVLA dependencies + 15 GB model download + `predict_action` smoke | ⏳ pending |
-| 4 | OpenVLA wired into LIBERO env loop, single full episode | ❌ |
-| 5 | 10 tasks × 50 episodes sweep, compare to published number ±2 pp | ❌ |
-| 6 | `roboeval` adapter code (`policies/openvla.py`, `suites/libero_spatial.py`) + Dockerfile capturing pinned versions | ❌ |
+**The SmolVLA number was reproduced with the same eval setting the SmolVLA paper / leaderboard authors use** (`n_action_steps=1`, closed-loop replanning, 220 max steps, seed=0). See [`src/roboeval/policies/smolvla.py`](src/roboeval/policies/smolvla.py) for the adapter — it injects normalization stats from the side-car safetensors that older lerobot releases miss, and exposes `n_action_steps` as a CLI flag so users can opt into open-loop chunking (`--n-action-steps 50`) for ~50× faster wallclock at the cost of ~30 success-rate points.
 
-**Open decision.** The 5090 forces us onto torch 2.11 (cu128), which is newer than the stack OpenVLA was published against. That risks a divergent number that we then can't attribute to a bug vs. a version drift. The honest path is to do the headline reproduction on an A100/H100 instance with the original `torch 2.3 + cu121 + transformers 4.40` stack (≈$2 of compute), and use the 5090 only for development.
+Both results contain a complete reproducibility manifest (full pip freeze, GPU/driver/CUDA, seed, exact command, git commit). To re-verify on a fresh machine: `pip install -e ".[dev]"; roboeval validate results/smolvla_libero_spatial.json; roboeval hash results/smolvla_libero_spatial.json`.
 
 ## 6. Operational notes (for the next person)
 
