@@ -1,0 +1,1 @@
+"""Visual rim handling policy."""
