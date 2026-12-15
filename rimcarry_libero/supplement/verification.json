@@ -1,0 +1,5356 @@
+{
+  "totals": {
+    "all": {
+      "n": 500,
+      "success": 500,
+      "steps": 79570,
+      "capped": 0
+    },
+    "comparison": {
+      "n": 100,
+      "success": 100,
+      "steps": 15857,
+      "capped": 0
+    },
+    "t0": {
+      "n": 50,
+      "success": 50,
+      "steps": 7122,
+      "capped": 0
+    },
+    "t0-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1416,
+      "capped": 0
+    },
+    "development": {
+      "n": 100,
+      "success": 100,
+      "steps": 15888,
+      "capped": 0
+    },
+    "t0-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1431,
+      "capped": 0
+    },
+    "remaining": {
+      "n": 300,
+      "success": 300,
+      "steps": 47825,
+      "capped": 0
+    },
+    "t0-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 4275,
+      "capped": 0
+    },
+    "t1": {
+      "n": 50,
+      "success": 50,
+      "steps": 7921,
+      "capped": 0
+    },
+    "t1-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1590,
+      "capped": 0
+    },
+    "t1-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1568,
+      "capped": 0
+    },
+    "t1-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 4763,
+      "capped": 0
+    },
+    "t2": {
+      "n": 50,
+      "success": 50,
+      "steps": 7087,
+      "capped": 0
+    },
+    "t2-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1418,
+      "capped": 0
+    },
+    "t2-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1397,
+      "capped": 0
+    },
+    "t2-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 4272,
+      "capped": 0
+    },
+    "t3": {
+      "n": 50,
+      "success": 50,
+      "steps": 7008,
+      "capped": 0
+    },
+    "t3-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1385,
+      "capped": 0
+    },
+    "t3-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1419,
+      "capped": 0
+    },
+    "t3-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 4204,
+      "capped": 0
+    },
+    "t4": {
+      "n": 50,
+      "success": 50,
+      "steps": 9680,
+      "capped": 0
+    },
+    "t4-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1932,
+      "capped": 0
+    },
+    "t4-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1939,
+      "capped": 0
+    },
+    "t4-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 5809,
+      "capped": 0
+    },
+    "t5": {
+      "n": 50,
+      "success": 50,
+      "steps": 7345,
+      "capped": 0
+    },
+    "t5-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1474,
+      "capped": 0
+    },
+    "t5-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1464,
+      "capped": 0
+    },
+    "t5-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 4407,
+      "capped": 0
+    },
+    "t6": {
+      "n": 50,
+      "success": 50,
+      "steps": 8537,
+      "capped": 0
+    },
+    "t6-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1680,
+      "capped": 0
+    },
+    "t6-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1678,
+      "capped": 0
+    },
+    "t6-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 5179,
+      "capped": 0
+    },
+    "t7": {
+      "n": 50,
+      "success": 50,
+      "steps": 8733,
+      "capped": 0
+    },
+    "t7-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1732,
+      "capped": 0
+    },
+    "t7-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1768,
+      "capped": 0
+    },
+    "t7-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 5233,
+      "capped": 0
+    },
+    "t8": {
+      "n": 50,
+      "success": 50,
+      "steps": 6892,
+      "capped": 0
+    },
+    "t8-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1386,
+      "capped": 0
+    },
+    "t8-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1374,
+      "capped": 0
+    },
+    "t8-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 4132,
+      "capped": 0
+    },
+    "t9": {
+      "n": 50,
+      "success": 50,
+      "steps": 9245,
+      "capped": 0
+    },
+    "t9-comparison": {
+      "n": 10,
+      "success": 10,
+      "steps": 1844,
+      "capped": 0
+    },
+    "t9-development": {
+      "n": 10,
+      "success": 10,
+      "steps": 1850,
+      "capped": 0
+    },
+    "t9-remaining": {
+      "n": 30,
+      "success": 30,
+      "steps": 5551,
+      "capped": 0
+    }
+  },
+  "result": "sha256:253a45d812cf7b88045dd129cbd672d800fc7f2fd4a2748fde3e49256ccdac4b",
+  "comparison": "sha256:7a8d2514194754ac83913dd71d273eceee1af6dd864ebdfdff86c02d9be39563",
+  "cases": [
+    {
+      "case": "libero-spatial-t00-e000",
+      "state": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "obs": "3fd54a2715aa894cbaf685df7fca5c2899dde5c7939c39ea1c0ba5780140b31f",
+      "trace": "386f06f07288bb0c08755f3fa08299decaa2635043e00d0f29846f23cd07079f",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e001",
+      "state": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8",
+      "obs": "3f4b29f2d9d3a4496b2a89ffefbd2fb80843856ff1cda6ab3adb17956a99f615",
+      "trace": "56e7ab81c9d7ee54aade24bb519b98d19276e2a5f4859fd42211537956ee0524",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e002",
+      "state": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0",
+      "obs": "04355102c06b1fa606d1c429d34943b61d6a47855a195470df81656031b1f70b",
+      "trace": "2d9572ac8501aafde96038089187e906dde3f951ee6b9f5f4e74436d7b8adba7",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e003",
+      "state": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588",
+      "obs": "0c43b196892f131bfe17aa845c77fc21d24d7cfb86fc04fd840ae285115d5d8e",
+      "trace": "7f02d6d61d684abf27c8f0a8cb4049a8969be81e4f36b051000fd7fb9363f857",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e004",
+      "state": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536",
+      "obs": "2dc49fb6cbfe25dca1712302054cb3964c26ddfc48640d066995f5f4a5de962c",
+      "trace": "51618debceb0851ae5c67691f05924630993c766b821148dcec8dbe684c16c7f",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e005",
+      "state": "c9c2f8022034e9a0705daab34a7f5bf9947ac939dfc5cf5a0ab493a377028a02",
+      "obs": "8fe7af0cc995d3cb02569cb7f86ebe005a92af37cf628adfc802efaf2ad051db",
+      "trace": "a4b712983280198883cfaa81d609fc68e406014d69b19c5aa680c91b40576847",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e006",
+      "state": "784dba596f01025199c62c3e262748c68f1f3b6ff92df2fd36aab8b5263bc0ce",
+      "obs": "b7c9c3f8b3c0af8dc943387fcdaf903a9337fc6afc45d1a34ae964d7bf47b922",
+      "trace": "f4f961b06e0f9f85aaca80ec9498af738e770b3df88224463cd282eba5fbfd1c",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e007",
+      "state": "d297dd693cb3e13a607d16f211730e28c50b463f597f066ef2a424a8a036186c",
+      "obs": "45fa1d21e407ce0bb95195dbb607c3421335dd2bf6fae8ef8a2caba61b8c2a68",
+      "trace": "3f2efc2e932ff6ccd1c96eced6062e107062587ebd1b64ea97c10915c9166539",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e008",
+      "state": "3f628d77bb395ff9ff2b248e18e5dea19d9b1103ed48b55df4eafa29188bd9f0",
+      "obs": "8b329c3a3ecd29d369c1f75a5a46c462d1ce04302a6631fa74a796c1ca69db57",
+      "trace": "5c1653a51c3d33297cd25bdd1dc82e24452424f590df3acdb0a10a49f26d13b4",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e009",
+      "state": "6ccefe4bd69954c98ddc32f1acdcff81b5a66ed4304391089bbc027172b66d64",
+      "obs": "0ddf155dff47808aa5f06d18dffc64bfe2d314b2194bc127c6c655d62f4e0461",
+      "trace": "7b782592d33f5d127009bc79c631500545ec9731c69330e5dad93ebc56764ff2",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e010",
+      "state": "f6ce6f7f25326bedc23933bb436b5f6eb4810cef61184635c75395e557e1808f",
+      "obs": "b2f886cbee9979a0ffea62fc74b3eebca81da2586d75e79e593a6e538cf4e82b",
+      "trace": "9460b9ae1877f64c11fc7c3e1ce6efe7eb20160c0cbc5c9d5c748eafe74751b7",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e011",
+      "state": "f9b377d4c4ca5e3bef55b3eff2599229c22f2d944cd5df22c9a8b68882d9dc11",
+      "obs": "2ff3f0fd8d98faf42c1a4b8fb910c162c7ced07f95367bd464dcb68801813281",
+      "trace": "f06244c0980c9a433dae152a7f1a63021058f236d67ca3d0ee7520007f4efe21",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e012",
+      "state": "504db0289ad1061538940e63d39bcfc82bf536dbf5f9083a1692a0e3a2852d79",
+      "obs": "f9058cbbe58ac8747340a8d18de4c5ddb86884c116156a6f1fc8a28dbacd9fe4",
+      "trace": "d0d0b0fc2ed5b95bc2fd034eb8ba0919bd803cbfe125d2527328b3fc68786925",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e013",
+      "state": "2fd168faf38ffee7943a97f4f9589b8e4ed4acb89670c3004a6541dcc4925bc6",
+      "obs": "7f2597942eb9bf1cbc903b27ca8fc46df8d7fe70f80bf443a606e76127e4088b",
+      "trace": "39437e59851aa54a7dacf09d96a7fba8647cd4f0a85dd3f3270feb84b8d4d8a8",
+      "steps": 147,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e014",
+      "state": "a695298e9ef752b05e4d30c817ab1e2061a6136d65242dac7a2cce63f858b9fd",
+      "obs": "1abb0134791844de4926f90acb6df869e38ad69156ee47c6882ccff22c8fb09f",
+      "trace": "418eb26c0353e02c9da5bffa7f40521ba8ce9e5c537eda6c78c0f941d2c6bf84",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e015",
+      "state": "51f7d2ae92042fec16a54dd5cd6823eac63f9c096a04bae00a5ec737d8db2cd8",
+      "obs": "066a825ccf4e7ee77dc851dcd81d9768a5a2fd8a0c16d6555a3a8a2c93a7cbeb",
+      "trace": "7371dbc4ebac4a77dfe7dc976e199d840905c800f67018d61ffe5d4c7a619098",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e016",
+      "state": "db2c9ab25c6b23526efa6be860e4bd8330fab9a84131628f2dea6fe4062f993d",
+      "obs": "3eb8fa8761c65c8f772c6f65360059ccf481044eb858227b99bcf44b95000499",
+      "trace": "222c2de8a41ef5a885eaef3c5c10d413358c0a18d7b723bdf7d2caea60f27b1c",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e017",
+      "state": "cf9d2825f843308d0880ee0d5e3099a43ae2395e616351f6bae4c046dd50198a",
+      "obs": "fce2421340047f62e8e260d16912c6effd463261c64b8275101dd474160fb5f6",
+      "trace": "9f123482c3f78743e707980faaf1d7028f49367f59cc74c3f0e8aac739a5210d",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e018",
+      "state": "1f130e9178c4924cf8d24e175c2f0573a5e089299ddf6984b71265abf65bd4e0",
+      "obs": "3b4a57a83755ccfd899505915e07bcc2e7bac1a2891c2a3c784c493d05b266ae",
+      "trace": "0c4a9c2165d905d5153eec67de9554e6b50727ee6b782582b1561ce548a77eef",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e019",
+      "state": "18f349fb4d8b52566befcd2a80723d533717d8dd5dada90ecd7721d512b65e32",
+      "obs": "ca93eae9682c1e2e98c734860c20d1b135ecef916ed237c4fbe0d67b4dcf1930",
+      "trace": "4a3b6e62c7b0e991c8400bc162eafaae58399d1e0bf6e6ca652f6863c5fcb060",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e020",
+      "state": "79a03d1a76b0b6beb5e3ac797dc63dcd4f8deda96cc70100fd352bf02b8b62b1",
+      "obs": "6ed520ac0507eb00664f46dd305546ceb14387ff46772e91c73f2a76ac3db6b9",
+      "trace": "01b056da30d74bfa188042704648ae6178d427034d4804b40741b06f62003a7d",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e021",
+      "state": "05b91b73c5da09660bb91c279b9ed5a13be98f07fdf979ecda0ec92640d9e331",
+      "obs": "7379e293347efb445dd74349f3eaa750d3023f92cd5a6444093870dbb2011c53",
+      "trace": "efcd5ead5bad629d21171c37864214068d28460291f8f6e574840428ff3c6c57",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e022",
+      "state": "e7a1daaec3d35b65f3dbc4b7b981500c8247a321d3c1fea60f245589d7fcc345",
+      "obs": "d96fba7dfd6082db1ab37a93c65fc8d82baff8ccb73d2a3209366b9b8df1b735",
+      "trace": "6e2f0fa082b346474bb5f88bd516055398c19cf972407b99af0d233d812f6c12",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e023",
+      "state": "79cdb8ea384ce01c24d656b80a89d1dff625fc8259e77b68d4e206df1c397939",
+      "obs": "6f30ae3ae3b4f2b36c84865276645c6df6156145cafc3b96d307bf6a250732a7",
+      "trace": "918d9bd5286594f4197e12946258875c7a35fdd5c565f2101c62f6508d2701f0",
+      "steps": 134,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e024",
+      "state": "58fff4a2c49c751e36ac3b459a980c981c8eee95ff4bf8b51fa3f778d8caf6c5",
+      "obs": "00f87dd1125051ff4a6ca2b76c33a33306d3876858370ac45afb8f895ff759b8",
+      "trace": "f7e62b97cdacf517839680a03b7d8b6b34315e54a9ec76c3f944bf9999eb8384",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e025",
+      "state": "270c59a4982faf1124a068e1ede6ed6a2e2c4b782d6662152853c8b37308a777",
+      "obs": "057f474821421f59076b8d3e09dded3716042bed958c963c42c0dc67bf1f11c3",
+      "trace": "9ce6c9dc0e6a3a1e76e0caf3ece25e400ea8b683a0026e7d76769d0638347e79",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e026",
+      "state": "abcb7b355a728397586ea87e3ff7a8922f27d1ce87137cbb7fad7519c1c8da0b",
+      "obs": "bed2b5428f15df298fb1fdfcd35570c82e5fec9c50d0ef771f405b97c4acc366",
+      "trace": "7a69de8196b2133e3063df8c31a2b44e0f91162507d9ab19b9c062bddee76924",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e027",
+      "state": "87a5c5b1f34db4f44115b14420e64b69ce42fb10bdff86f6fa7d3082cea7030a",
+      "obs": "1f7cd6d7cb57096d771280e3163371aef84678971eee0a4caa3ff47fd0701638",
+      "trace": "69b62e3ba72edc1ae985d4fa46a55d3f0a5f6f39ff7fb079bbc382432020e001",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e028",
+      "state": "9af4a846b8a8625eabd163110d717eb1cf99be156cae4a8ea5f8eb55b6a7b7ae",
+      "obs": "2cb0e48625ecf902d98eedd95b468fc48df9d992b46ff7dc3bd02b2fccc0ef87",
+      "trace": "433aec13101fcd0b2515a941050885d632bed6a805002fbd6aae94327225f84d",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e029",
+      "state": "aee904d9b1ab6993ed2d44907c9c93aa6d66f37bc12863a849e8f1608c824304",
+      "obs": "257afe6d3b20166cfc3d3fc6d62c8981afdeeff2dabf091eb828d3b5a2a8694d",
+      "trace": "b093a0c5408e3632bc7787efaf534de18346dbd8f190a8d7d9eeee3ed9b55def",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e030",
+      "state": "60373ae3ea0f921f6e0e7ad9b70c93086584c0e40e2c729d198ac04e6f4741d1",
+      "obs": "5d22c945dbc450f7c9716f87c3c8684ef2b5f7ed6780c4659240db0fc0d89cbb",
+      "trace": "8227378d214f7fcd14950fdb19381d44a1f4d449b7ccf9be03735e54fff99a6c",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e031",
+      "state": "dca9d9879195a74cffd26499d9ff1d6f566adaf1dbc1b9abe412d55d8e9c1782",
+      "obs": "a402d788d731f2cc6c01d14b3c97602d2b8c136bfa1dad7bb7941b85c3d8e00c",
+      "trace": "125504d739af583ac664647920cb8d0d1dce547b79d30d8c02754c4856acdd9c",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e032",
+      "state": "a13fabf87ee32c1993174729953b7a47b46aadc29474f109224017888d72fa80",
+      "obs": "6b2be9206f2044eb89271a1aa58d9a1a3d23d7940491044645765556319c881f",
+      "trace": "ab27455d641bbbcbb501e383f79151d32afc297a601186afb133df54f6035804",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e033",
+      "state": "7462d09856ec150e6403873bd1497a818d36d6d9175cf9c41697d986fd971fdf",
+      "obs": "f1d26ad12b13a30fab8939a30af88063091acb898239e1b77d1046b5ab9f02d6",
+      "trace": "df7db0609d2cea81f56986d25dfbb245d02ed20a5fb10a729d0a72c6d32d5814",
+      "steps": 149,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e034",
+      "state": "0fab22e4ac5a4f8f3e5380a56d03d7f2d26c9ed14d4ddd15c3c401ac2756f22b",
+      "obs": "9e4b394ce1e119de3a7adfa1eb58487f1a06a9b6247dc1e1286bf0f44f8acbe4",
+      "trace": "df8ffe3a483ad2a17da60c69b787f9d5d98c0b4a8dfb3312b8b00989b03e2bd3",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e035",
+      "state": "da423a72804324ba67dd5ae2aa9cb7e5142796aba92c25c0276ecac12d40f41d",
+      "obs": "7f864aa8d387671a81f1bdadb00f5831c6bc6fec58409e9f961c4a8575712b87",
+      "trace": "929f24367db6648e1ca07bd95ab48e9efb8e09780d8a7b7c9b3544862efe3d32",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e036",
+      "state": "fe0d28c5f781190e1a52e36fa525ac2eeac39b7ccb9b5baf618c9215bc3e68ed",
+      "obs": "59fe31775212b815347b87d021f660bfe5faccafb0a005535a694dc046b7dccd",
+      "trace": "c49e08b6b0da31352ad8a86bb74c4dc67c8f666aeef56ef85313057de728f98b",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e037",
+      "state": "8592d46aef5af2e7a2b3b3eefa2116104f427465cf06e6408a4f0b61392ea283",
+      "obs": "77cbd783cb1e100a4f28c2925cbbf8fdae974fd88468e9c13358ed1ae55fbcfc",
+      "trace": "8657e77a1f22f5d4ed22c4ebdd44c391ced88909c858f41ab10d4ce5e34d59b1",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e038",
+      "state": "b9b135d04e69e25d777b4b97c5adc768214d09d4c7752f86468896170603f859",
+      "obs": "5e82dbce5fd0cc3bb0605d2a833438dbafcc720a0d0fec4c45b4f6c51ada3abd",
+      "trace": "d24c04bf36d865d4b327b24db986713c58f6aa37709290122e20315858c40397",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e039",
+      "state": "efff0c45548163d49a2f35590a4a24d26115f4dd8a76ba412dc8e60ba738ce7a",
+      "obs": "9cbc93016449e787f09fc0e44fefc64b72aad9ff15c966b422b015f9fcc84bce",
+      "trace": "976afe6b36694c2060899cd39a8be9657e503685d10f1c25e6cf98e3c0f7339c",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e040",
+      "state": "bc6923b7fe71c729548dee2786142701ea693c2393518b193fe72736fe21e3ad",
+      "obs": "cb0bec691a2e3544dde6413518004d22dc90dd2a8ddb9976c119d2b076fb03d0",
+      "trace": "ebb3508aa537a99c9f78069fa052764fa8c28a0347dc3cbae0df0ffecb05e77b",
+      "steps": 149,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e041",
+      "state": "cbb7e020f73c995a89981cf99c92ca59344493183d4ffe6ee75840444eeff19f",
+      "obs": "fec5a9ab0d32065e5cc34368745f40005e9748566d78fb2b1a62f4d634b7a3dc",
+      "trace": "73583ca4815bc0427f43b565d6646280d7e6fef8bf5401b88eb9a28968e4e11e",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e042",
+      "state": "82a2bae1656cc86cddc631b84746c5baa9eac8d87f1168ed5b813ccbbb7b8605",
+      "obs": "08a4f87440ebbedf580ced2d168da597985ba7be4ebab5932bee5ab124077af0",
+      "trace": "3f0c9fa0b5bfd63d6c1f2978854fc24c1e9fd4124ee2161042419dfcdb108407",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e043",
+      "state": "73edd1cd3c0667f1be358d67fcdfc4b560825472796bf6aee53a762ba26a4c66",
+      "obs": "b211eddb3b15488c8f20ffa9ef34b35744ea1e22e74fe2d0bb66a9d115673473",
+      "trace": "87954b75c289611af262ca8deb8a0077ee881054a6b7e8570ff951e043f00805",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e044",
+      "state": "e5e5740072f7787db30d3b6108e23c17b2ae6e372c2bd441579d8674e4cc2b2a",
+      "obs": "8d90625e2298057454c86702091e8b9e90a577647dee85fa69f0d3fd3e561091",
+      "trace": "282d6374ab8890c10abfcb07cf441db8fbea185a606b014596b8182cf6b9b46c",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e045",
+      "state": "aeed457c3aaa84628169ec809ab31fea7d3baed43d4e0e68970d01485d8b4987",
+      "obs": "cb015047b086923687ae7592f9f1b5d4e68e40bdeb5dea771cda94c429b18511",
+      "trace": "e13b82cbb75855ee145f53c7698e354b466943704d504cb0b36773ea5115777b",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e046",
+      "state": "54b3e75ce4b8126c50bc354ae6c534c6e9c2f6180a86a8cc97100a598c8082f1",
+      "obs": "7d265d13201c5645c98df8a17146b7e4006baf2621780c553ebb256f6ba5c6c8",
+      "trace": "5f6b4bb44925a7ba4f5a2a7278a48ec77c1a7a98558d589bd91de29fc45da4eb",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e047",
+      "state": "4f5e968e3f8a21ea074562fb9ce67e13dc39cfba572b37e5cc18e15d8f939a1f",
+      "obs": "8912ebd4e56aefaaa2f3994c222d8b21217068a77b15018c398acb5272feb1b6",
+      "trace": "937f521f337433dabad66c345e20090885929e51e193be7e0cd3dbf8a226e9e4",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e048",
+      "state": "14331e45a001f601d1a68e2824d6d749ce477bcb0c29f127b12d5ac08087d57d",
+      "obs": "79104c750f7d377947c742decc45c9bed46653eb75225a37b9c68f939a82cbf2",
+      "trace": "ed78de7e118c797802cbf2d1005f2c8c84a9a3d32ff71c798a4986505c4b7b78",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t00-e049",
+      "state": "80d1403d4b3f6adeff4ed42fe0f4a5dc70b570e6d59ae52aa7f0afd3d91944be",
+      "obs": "d504a5804b307a4929103d0d90ab27d5caef172667fc9797fcf76034161e4c8c",
+      "trace": "25f7f9b59ee972adcf2f1dce4fbbf3f94f29bd61393e351a846f5a63c6ff3038",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e000",
+      "state": "d116842e01703fbea595511db813a3816c8d9f2302b4e979ebec4f15b7a750a2",
+      "obs": "30cf61c8a02f06a2385c1b999b907ddad39daf0927cfe6490ff7c15623747c5a",
+      "trace": "c7c1f7929c83c56e240a733dad21f6edaa0c76fb731b40d4e0ef8de4fc4ec5a7",
+      "steps": 159,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e001",
+      "state": "b8757ca36fc25bb010af8934ff98b8d3a221cbd3a5e38e7b07cc8055c3108a0b",
+      "obs": "06fba1457621f1740324b97f19fd5654155457b8d34a56f658b70521bc6039c8",
+      "trace": "420c1c5d92ca68e51975932f3a6c04b5ae7e30a6518118054ee9a4684613451d",
+      "steps": 153,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e002",
+      "state": "d45a8bb759e662331e34b0ade8f7a4ca847993b682d3299aaa4894b340c845a0",
+      "obs": "4f40e1c6ef25123690bf4afa7b4a6bd414b6e35fc35832840920a6f0a775324b",
+      "trace": "3557cc0985c298341feb6f94df8bc8374403a9ed0ae643715f4fbfe5fe5c3628",
+      "steps": 163,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e003",
+      "state": "9cdfce0fe3434dc2c261272bc32dd3b56956de7c14e1e6d4c8a76aa7323e0f4d",
+      "obs": "b0becf4f9aad62b4a0c8c58804d3b2f7571acf9f947c6ebb998ee7fcb0d7a8d2",
+      "trace": "bd81322a32f831a39f7316052eaa54135771fcf6b197bf4300d6758279393f07",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e004",
+      "state": "97916cb27d2a1b9650016b93bbc33aa2855dfbdd11ded29650da8357c5c418e2",
+      "obs": "500ab41b0e478ecbdefb91bda997c6e5070c3c7620da982d1dfe4af1ca460969",
+      "trace": "89445601c7b9477feec821768672aea8842161225b4135e28bc311aa66081075",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e005",
+      "state": "d0345028d24b7dda175db33c7eb0e5c1d4df2fdf5620c51dd3641fdc77750964",
+      "obs": "4f7e085b1e43991f77a96e02db1d3d03e825a5f1466648d0b1efb15644ee9376",
+      "trace": "9672876d1c40904f801a1fbad90642b8dd098a31ff754e4556fcff05354a9acf",
+      "steps": 165,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e006",
+      "state": "74548b977713394a062b37d064eb857cc795b1dd9e3dd6f72236514b2f85404c",
+      "obs": "a9077c6acf9ab05f0f3cc7d5ccd227e6e014a4ddfd1bef48bfd5c0b8e34568e1",
+      "trace": "9efaec0d76dcbaa5180211ca0568b6c186ec3add5da86700bb54972cb86a0ab7",
+      "steps": 164,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e007",
+      "state": "a45364f84a9e141a83181828fb6b8fb37a162e7e85d8636fa891064717f1f95e",
+      "obs": "f621284af704b53e9171deea88cd7d43e5ec35bc97a7418c0a2388918196cdf6",
+      "trace": "289021b62596f0b140cfa3de38302f16f49e4943357af737d4a94e93fc5424eb",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e008",
+      "state": "dec62b7a7f186620b39af37c3354071d3b720a7c93e5de1ca14e54f28bc76d41",
+      "obs": "77626e9310c563dd422ec06abc4bd3adf8f4c93153189c2fdc9e10586173fce7",
+      "trace": "6eef4866b802e929cd9add60c1abe14cb177462d86a7b8a6df9098201e4db333",
+      "steps": 159,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e009",
+      "state": "4c98afd093bda011d941abba6e2d53d57d3b258fe56cfdfbc4dc74d50260f9ae",
+      "obs": "ee526150ec34cb5649d2b5de86dd39a6fa6aeed8a28755aec5b8715621876d8f",
+      "trace": "94408b1db4e0fcc68b5b48b4509142f5c3683f3891427d1a033273ba6aff4233",
+      "steps": 164,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e010",
+      "state": "b0c9ecec06f999784b644016624af927deef020c8c7afee36946fd439c9f45d3",
+      "obs": "dce6d6b16dfe24b59fe29c44a7b565f3a869857a15b107efcf931a873987d5db",
+      "trace": "e02f6aae76139f1dd7af494460dc7ce611da50bf99ec427bc3b9002b74c1b923",
+      "steps": 153,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e011",
+      "state": "dbec87b164a53746107bf8c0d65457de9b6c7b34eb033d5feaf6484af0b336d3",
+      "obs": "e8e0e727fc19562b75fb6e8c46e9c97ef5216cd6485a21e4abd34057854e4c96",
+      "trace": "9e76025d6e2af6a36aed6979da77982e6e1951263aac615ca138da9c24b379fa",
+      "steps": 161,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e012",
+      "state": "b006cf551055a36a035803ef84f01d8fd6a00d1d5d2683ce2afbe0ae4b71ebdb",
+      "obs": "cfb1bfa915c252a7b94e7c5bcd2d2d8bba4cb6fdd832347ca5ab77ea9f11480f",
+      "trace": "742006c3b1f563d9767ea4b3e7f091275fb4cf8541ffd1d74fa37b2ed3035452",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e013",
+      "state": "6f694f45d065ddf64d33eb4fdcc791477ad36584a304eea9d83b0c054583079b",
+      "obs": "fae681cf8cd93c2252968291ecc87d9c46d1d6dd9020f928b9d4c94745669dcd",
+      "trace": "965a527db4969a6bdaed5dc96dfe9aa0eeba0872ebb7736eea9bb88cf2442ab0",
+      "steps": 162,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e014",
+      "state": "0525c9e710afca2e894805d74ab6860315c289ef216629f858714d595f16499d",
+      "obs": "f1518d7e467a180b017906cfb213d439f4d3a63d38aea02dcb2ea44a7afe632f",
+      "trace": "8ba1d6f314d0d74bafca7d13ee4aeab8b51ca7f1efd6d8498d97ce85e3d0f4ee",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e015",
+      "state": "e066d2a2b83106d42b1ebba4879b77a4206fe243c2722620df89ddf2724112be",
+      "obs": "7e306eff2342798c874612203e311e8239e631c8c0cb5156621ad393aa7dc02b",
+      "trace": "c73640a0330a5a7f31cc8510e5fbaa59cde9325d362a4feff31af25ecf76ce6e",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e016",
+      "state": "4f194fc2e167205fe0cb404ac38fc61d19637e9a22a914c4a59950813501bc4f",
+      "obs": "949de8a8dd988be53cceb642ce4fb307e4651a3b3df03a775505708d87012244",
+      "trace": "ec4a302bdd7628d58078b11d8676bd206dd1e0bf4dc852b8587daaf18fc8f9d3",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e017",
+      "state": "d7e0d413dd7853419fb3d2c740087d47828487f25b21b485447376ebaf1946ee",
+      "obs": "4cd43b661acb794317fca9ef1f5a1ced7c556d8b71ede25e02a2be88da8e44c8",
+      "trace": "6cbbc3403839e6b6a983267838de93e9554740768ab7bdeea356dea6f8367d32",
+      "steps": 157,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e018",
+      "state": "b7a22aa591d638c864be3019d088fec8a4fd1460d74098f0ead3193c5bed40c6",
+      "obs": "015cad341407be37e6da4d7705cc8fca44bb18d3725dee9205ba10baa57e54f8",
+      "trace": "f8c979564fc35aa9705e2d21df13ba522edebd72ac3c1d8c06b3d38316620b26",
+      "steps": 166,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e019",
+      "state": "7ed62144c063138af691f12437505b3fe5200d7e464743f57ae599fe238e6fcc",
+      "obs": "613748b627cfa2b5f35b6e3821731ac9df2287dc97a876de0a7fc7b356c2180e",
+      "trace": "421469aa43a1785917676c7c4ddc49f29fd0273d3cdcfe57d10624105d8c9d8c",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e020",
+      "state": "aef97da3ecaba0f853f56a30e620566abeb607173e7ed1c51b969771f193e427",
+      "obs": "08d3e6c3150de15a2089beee5711604e20f87dacbaeea33e05e136babf92147a",
+      "trace": "6b8d19af8519c9b2b8e4fd83caaba6ffd18aa31a2326a533e333b624946a1c58",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e021",
+      "state": "204f240ceac0e1d55281d9f5760d5810f02fe9bf2db5c259a4cdd3b0d696ae07",
+      "obs": "25f3cbdc987b0060e4f8cabfd0601f4f36e2652607615a95101beb2a880473fd",
+      "trace": "0a119e1b793d6dbe91f1d173189ac5e8af7246472b4dc553f3a130976b6c0131",
+      "steps": 165,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e022",
+      "state": "f7b5b53bda496b303d061d6235521c331ea773edddeae4915ab9e515d1d9a946",
+      "obs": "46cfaadb3a9684105046c3d72df8b4d4c38d84ac5ae63d7a69aeeaa05339cd3d",
+      "trace": "c58c0d0e1d751e08b8799d4136a8e4e240a94537ae1705a3c44a42ae0777f87c",
+      "steps": 159,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e023",
+      "state": "9204c3a8b891069e31537d63dcd72e2a7607111c73cf8a4f038495e4b6d5cbfa",
+      "obs": "ce682402ce6edfd1f71e173a49fa2a7390e8d2e8a5b267361d6055d6dcb822ff",
+      "trace": "38b701b71d7e6c8a135e2617ac51135be35e3d4d5602769e41e2517d0b668eba",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e024",
+      "state": "d5457abae771c1553985928c9e7d8f29295a6d3e391efb9be37ab94de1c03651",
+      "obs": "1a51fdbc48e1f58dafb7fc9d3449af4f8ae881de92ed64bb545f7a247cdab687",
+      "trace": "d08a8c29cd2dd13824a64db57e8e6ae65862c365a89fb4dba7769814b04c3392",
+      "steps": 166,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e025",
+      "state": "d39dedeb4a7a1d5f7b937db9c174463a89b5019e2b2e3fb3cc4256d2eec8f1b1",
+      "obs": "efd35e9dbcb5c2e8af7bf60d13892512f03dd29b0bf099cf30f858d98fed507b",
+      "trace": "8a9f057cd2ad08696974295d130a75e946424f1c9524e59cbc67a46c0cc7ceec",
+      "steps": 165,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e026",
+      "state": "f71d05cda4b40bf08846f79046760d7f190ecb9d4669f439190fc099b001bbd2",
+      "obs": "9b790bd8416f8dae965c69cf1a7f621681500f5fa64e3e879b79b4b68884211c",
+      "trace": "b384ee0de5621ca2125e504596b95451fbf48c2e380cca441041644677e3b013",
+      "steps": 150,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e027",
+      "state": "957bff2d8f541b8cba0c7c5365aa706023c2f9b09a0cd498029eaa4666328024",
+      "obs": "42d6f77dac69b7fd0e9559d394861d2d190d49a6517b99b36fa846daea7aef97",
+      "trace": "61a1a1587a9675ef1bccee14c5089c59284b785d1fb8618c42fc499d320ccba1",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e028",
+      "state": "73c4de51f7a3d44d0d1ccdb2180f85923de83e1e730e34c56d73e94c53d14850",
+      "obs": "84788bb53d43ee248c80889911d82eefbfcf01fcc69f13562a10d9580fba556c",
+      "trace": "2217fad98dc2dcd629c8fa89c89eef12e75cb40f8a8ee76a32580a9961c0f76c",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e029",
+      "state": "f12a50bbad24f97fe53ff1f8f08405b68fb52fa59a366a7273011c74c43682a8",
+      "obs": "0fd5535dd10fe4e3828393b8b2c2b1c5dcf345ca71e384aa3e0b7abc1cd82f5f",
+      "trace": "0d1b43d3cac1c691199144cfe9bd56db8fdabdb5406c7cf2d929223ef3b47c28",
+      "steps": 163,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e030",
+      "state": "3036089344aa3de23f7a3661c4881337ed5e278d98c5379b950d9cb00c3ed13e",
+      "obs": "a2f22dfd4ea04d412be568caa4438c7647a6c76c029266758f14910d8d140024",
+      "trace": "94ce2c219d027eda0eb32609abf36c54b1542fccb7d76053a3f28d46d832872b",
+      "steps": 158,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e031",
+      "state": "8a60a693678e7959209f6070471a12fe613bb54f61355402f19eecd32db53e29",
+      "obs": "270962c680b4b9ca2919f58807e1d81b36613b9cd71ec10efd5964e5eaf87a09",
+      "trace": "e378b189d5f97aebadb25e023d539db02cf5ca780ec8c25f572fad51986f4711",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e032",
+      "state": "c86ee635d79d02e4d33c5aa8939999f827d85099b2851d1178bd9f23e231528b",
+      "obs": "69c3fe270ac4bdd16f974e66d169c5f4dac9cf09001b52945ed7cb372cd2dd25",
+      "trace": "4edeeaef67725243fe99717d7798df7e1c0c7c7a5e14320c71eb3045290833a1",
+      "steps": 155,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e033",
+      "state": "dc62576220d23cd72d86cbaf994459d768774c160c3c7605a7c7822de55e70e6",
+      "obs": "9393c5d30f39552bc94ec0a16fa147f5d027d18234dfbb56b5a672eb970113d6",
+      "trace": "9621c187757156a4a096d9b6942e54ab5c4e8d6d6ad297d81af3891b1e373565",
+      "steps": 155,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e034",
+      "state": "63821e171711e8b17ce30496fe2d02a5b1e39cbbc1abea294e7558df9e3db1e7",
+      "obs": "7bd133900365b3777190d5fb07faedc838b7a1e95f3d79af3d5d831b5588bf60",
+      "trace": "43f7d19508293928633728af0b08118f84c71c8f2911d74e27ce4923b3f81884",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e035",
+      "state": "70c13ed9b72e4a50a457aa546114435b5a37cf32ed8343de02d45226f5553387",
+      "obs": "72841be0ea24d97b1700c26edc52e349a90ce6a3b774610ac0cc5d237e548369",
+      "trace": "0e467dbbb04e7be6eaee7ac4de0eec12d70faeb3e327b0945dc22d1b2d94709a",
+      "steps": 162,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e036",
+      "state": "2d46859e597481982403d4c61db844c29c05f16c25cb9d79197100b37fb90831",
+      "obs": "58ee9e28330c7fbe86340457347e047fad986792020b78e519b349606302edd4",
+      "trace": "2edfc3f02dba07a26569c02dcd155cdc6aa96539e7c2c9f7874a9d16dfaea602",
+      "steps": 163,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e037",
+      "state": "f968e145d8a87892b639b752d6d8483e6b81e0fe7e110ef823a2432bd8c56554",
+      "obs": "0fef6becceab0939c90003276f58b7d4b4fad45fd98d9f64af99b57e3dda188a",
+      "trace": "7acf5675a70f48f1b8519ba814066b180ca3f3a57514914809e7b05baac72172",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e038",
+      "state": "6c1c5cde9ed5f8c2af0fa723c42b0ea72196d0a9e0bdac692d95f4f1cca814ca",
+      "obs": "b2e59a0c88c4bf3f00fbed99777781b706c1c7497a6db6b802860e9a77c49ae4",
+      "trace": "121327bbde41738e1b937559111cb46a0642aa3f99dc6389b6d41fe13536a72d",
+      "steps": 170,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e039",
+      "state": "0a95a68f036442d14f81a27c286dce0f5a9345a1977f2ad5d225cb1184d26411",
+      "obs": "97407870ff5413a448097782044c96355e601137e583668463340717a78df6e9",
+      "trace": "5d4e8dbe2acd2d9456572325c4f5d57e7191a730b51d47256a6504b20167df62",
+      "steps": 168,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e040",
+      "state": "670623563d5211c7992f4e27249a223da74ea355a474318bc68e0781804a243c",
+      "obs": "5104851f1e9146a8bd956fceecbe173707314c0560237136b2a884089e93eb3e",
+      "trace": "3e0d5dbfc06c4e3f769aa0cb34cd60983ab8c00579820f2c916ff8bfc020f3a1",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e041",
+      "state": "3f434992f45fc6db5024222cb297fcfe4fc616be7e693e2f5874bbc2259980f4",
+      "obs": "df7e254360c7b48518fdd7c3715d67527687cf207b938670bfe3e3c01849f374",
+      "trace": "4d99e4eb33b6b8b6a4170fd505f8778dc7045ba94702924bd74db1875ab715b0",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e042",
+      "state": "641fa7949fc2b6515971870f3b6143fc51ee8028556bc57c69236ed3a7634126",
+      "obs": "04de4b329b857883c1e6d9aae68fdd51d66b0c1aeb52106d18a6ef451b3d78bb",
+      "trace": "3f926e1edf218a29ad19e3081e4f06d2c54e44686be04e9bbfd094371c842543",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e043",
+      "state": "2fc5db2ab789cc349a32c9c42c0f2ea45d3cc27c6019588cadb68ba540ac1e0b",
+      "obs": "a18a7115e26184784006e0ddb92164a6bfaeb71533f86146abb70308ea8effce",
+      "trace": "133965d015319bb4778c8618c0167f6db714b8a677cf9411fd2925537de067ad",
+      "steps": 164,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e044",
+      "state": "5ab6edffd41b7a7e81423febceb8249359fa8f4ab3fcda862d11607b13ed0700",
+      "obs": "dac9e9c8f8d81fca2cd46f26053407b1afca977ad1e6c4b06e6e2affa76cff40",
+      "trace": "26fbd3b4bf2749c420bd45d9eb6b0dfd659e01f7d9141a4a28bc1a353d4fb4c1",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e045",
+      "state": "f79d4d21159c657a528a4fb0c9c10bb1d473e2595f8d5ac0780507a157185eee",
+      "obs": "3116c459b73239da5dcf5d78d77ada554c34632fa7dd7654ff39944803bd8b3e",
+      "trace": "9c144d283ebf16bf26ca83d2447169ab3fbfe4d6fdee9215c28ac3eaf45a0135",
+      "steps": 160,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e046",
+      "state": "c8b9606909cd34025dae7bcbe3c11df89f26a6617c1934e98b9c49af7a9b559c",
+      "obs": "81f03ae1fdbbcef9a25eb77f838d40ff605e862c88bad5723e0ffbf2ba54e0ff",
+      "trace": "ee0962c2f1b2e8fdbaa11f8b9d35dbce28b79ac6294352e90b833a8e23cb943f",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e047",
+      "state": "59a712c55409ee2c49087d209aab4ca1474a7879e3071be37b1c762e45b3bffd",
+      "obs": "62d6f0144c99f14da46525a4916ffe6eeb8f2da09833c2de6a94120d55955c90",
+      "trace": "02d9fc793cbec085ab71c33c119db0794f26a2bf0d0c0bf6188531e179488114",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e048",
+      "state": "350bf488c06f0918ecef5cc9dc56a163821d4dce5b9e53923f6b8f5f46c48213",
+      "obs": "96855d166b94c0f2f6044de6645c0d1066123e9e1b70906ff2289913b1f7f36c",
+      "trace": "2d4b57d2b112aa7c461286299abbd87fc65ee15e88b0c2ab42fc8076adbec365",
+      "steps": 166,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t01-e049",
+      "state": "5a5b6913c479b18c86010683d352060eb68f382f2de75e6b68ac1f3dae5e11ea",
+      "obs": "ba5c4826495941f40d9a2897c8f58c746c1af65b64db3b54994b01e63f6dda04",
+      "trace": "41dab685e18db44a1cc98fc8de3a222a112e3918c33098e88ee6089cc51947cc",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e000",
+      "state": "408c455fb617e5320060d643ef80ec2035d4e98600659cc3deb5a1e85482bf76",
+      "obs": "f407412e4b4528daf80cd237003b2337b211e512dd03ce2ff6eff247b172ae1a",
+      "trace": "a4a48f16ff56047ffe01b7fa4bed1260b7a445180df6376f88cb5d0242731eab",
+      "steps": 147,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e001",
+      "state": "05962fe9baf173d80806225d32a331fa8eedcdb5c14a085ee5354715380c0f8f",
+      "obs": "d2168ecac2af67f38075e3b88b093ad190ea9c5f5c391180af3b3c36fac1e996",
+      "trace": "98298f9d2653b297dca4b44a317d511688edc6030aa87b99bd015cedb1bcc15d",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e002",
+      "state": "111971abb8f2e699872e68aa0ed445287da5c2ed642a5da083a9c9d4d90a6d12",
+      "obs": "c1311d21f6817c76ebee03dedd7c673ca74a615208fd6ac0a1f147a8e020d214",
+      "trace": "2cde2fc1a1bad5b00326d665433140d27af46fb05f5f15f7cbeb40feab9ab0a7",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e003",
+      "state": "8e240fdf6a9c939b6cbf573f7e07a29d3078fb53d22b17dc595b730c0de21fd4",
+      "obs": "67aebfed7c589bec919f627002a349133b9af4095fdafef54c49fbaead4997ae",
+      "trace": "09133accd171e9b952b1d6468e1f4e3ecace6b9fe650a884c5001fb09cb366a6",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e004",
+      "state": "ec0ce01e43aac4b4465f6d7932a486df948ce36a096fe5970b677623505673a8",
+      "obs": "434079debd57b6a1e3c99d2257d2b3fa67cc63ca52098aea0c1fa2bd880b3ae8",
+      "trace": "e77e66c91408ff4c379f8ff7461ea19c57400089e8e9c971d203ca8b753882a5",
+      "steps": 150,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e005",
+      "state": "244227d010ee2b731b1226316f6f51ddc0b589941068f68e88e7778eabf2e302",
+      "obs": "fce16f3e01625ab2494363b0819bcd3edc4b2ba22f14a0dd72c268896ca3496f",
+      "trace": "44dfa2f41cfdfde4d2e6155dc7b47d52c1a0912b0be1ca723ecb728d187ee06c",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e006",
+      "state": "015663b2e58bace14677f65f8871f622d3c7c24fb3938114fbacaa91ff56d38b",
+      "obs": "105613610d6d0ccc75c4bf2661f3cd0e23d1cdaff51ab1d04eaa331c0b9a1d16",
+      "trace": "6dc5b0f96831e3cd909f9d6fd04817219e2cfad87f7c2e47a1b7e1547ec30f65",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e007",
+      "state": "3e05dba60bf1a41c0bc853e8480cee4f4a7c58fc86ae62cec40fdc9e5f61cbe0",
+      "obs": "474607b2c79a53772ba63da3329d9f71c0c49e463b8f1f326ca132f7acf33561",
+      "trace": "2244ee3fbcc5c91924593853924cad1b3a157e00685f3a865cc526d628f17a09",
+      "steps": 147,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e008",
+      "state": "10d28a829243d7c83db659e2c66233f7bee106f22cfe5b2261f9f9831ebac708",
+      "obs": "84db81cbb22f9342a75b4e6d0609153abc892c5338691012bbe3ec7c79280a46",
+      "trace": "2ae4be6ef89e305f9606b4e2c47637198d5224de6b964d7ad712f52c8a59da26",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e009",
+      "state": "864819f19088c1c5f38f9b06923ccebd4818892a4bb231cedc71b892d2a2bc67",
+      "obs": "ee30ce53d9ec08869e2a743c7c085ca7136b03cfac5f770f5b63619a0cd69108",
+      "trace": "09bafe41f284ac181fbf791f0dea2816ba4da06860b14093c433a4fcc21b8aa2",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e010",
+      "state": "a5783c80f66d8ee9f612b35b9451f4d856d51490248ddfafb528e325f8e6764c",
+      "obs": "4a52e33e6dc299fdc366808fad4f253780a10f3aff6e59e936808dc4e0592241",
+      "trace": "6d654ac9943925fe16e92ad3f127a7ac84fcb1b244351945855824133b1ef3d2",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e011",
+      "state": "47530669e02bf233026da635b8092163537080a7031e3a43201feab9274a9d04",
+      "obs": "e344b62e93a69eeb00b3813144e8768a8177b093d82b301d097de6318c303c61",
+      "trace": "65314a2d9d8e3212ab16818d4d326ed131d051ea40026e35ec5ad67c688ce82c",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e012",
+      "state": "44c095bf575781a707629ff0af5acc9e80ab7ddcf2ac9c9fb6245249dec6060b",
+      "obs": "1ddf1f70fc185d143ff1a42d1fad115023196984e7bdc0729b8186d0def0ae0b",
+      "trace": "bf15087119f3ca0bcf47f7e8936276f8b898410ef3c6c413b781f31d44e2421f",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e013",
+      "state": "bf439eb9bbf4ded8477d245ff49e8ff00c520c79607cdc50d4238c46c04414af",
+      "obs": "ac051a61ca06096452de0c864c0260bf3444334fec90c986da60a9490750e212",
+      "trace": "a37638fd9c0df4045f20037d1ddd178d375b160e6e41176ec9176ee8a9efd817",
+      "steps": 134,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e014",
+      "state": "fa7608e3c09171809707e8ea49121debab0c56c38b1060a676d295fdcc633928",
+      "obs": "54230a310aa1821e397945cd04629fc27ee27a94c2f0e0a94157b8485d6ab070",
+      "trace": "ba5b777e232e5091f6a9a2f62bcbc4b62c9a59811235976ddb30fc4d5d6e3334",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e015",
+      "state": "45770514fe0b8e43809603f66532b15c29966b8bd10e974ac4934a32bcc2c94d",
+      "obs": "5a236de26f8104f31db5ef671e7b807a4d5d2bdd2a3fbd4fa41c56e302ce923f",
+      "trace": "188a0b1f4fe590e94f479a9f22cf9d9afadb839590c2328fdadd9c76d4207c45",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e016",
+      "state": "048497d9ac994d7efd126ba1cb5794d350e266ab578ecba687fb31b9d529984e",
+      "obs": "3b6e30e78aebb95d0e1d114c440f78cb5e9204157b65a1bdd3968258ad5ee6c0",
+      "trace": "eaee096873177d6fcbe2ca9dcb66315522e439e200bf79fafe3502534f9c3b23",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e017",
+      "state": "d3c93a325a74c6fb997498769e0608ac9e40c83950ded8f9dfdf6eb0e187f4ed",
+      "obs": "720b45a1df853e09ded11583bff7094a1c4d3bfadb8698747fcf5ec6eba9ac13",
+      "trace": "0dc8ff716b8ec7d2d888d9f6e6d2df1451921e144c89d34cc42265303bc9af90",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e018",
+      "state": "c36f01f74b686f82c83b3ea55dcb018a741cfefe09b6d120ae227c9c21faf2ff",
+      "obs": "80ffc0f55bfd38b22211f770fa50876b51a0c60060ef4e597c28f5d32d31e39d",
+      "trace": "216a668f199bc0a935c5f5a06260b093253ce217e9a77742eed71467732dcd32",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e019",
+      "state": "8b4a7bfbf0fff7d6bf560b38e4cf156bf967a1ee574e0e8b90944781ca52c664",
+      "obs": "aeefeb9f1e81eb63c4b9874d7ecdfad4ee9d3ef8ed63656672ce3188a98d2f4e",
+      "trace": "15e02fbbe8936c0be2757bd0381031a4c1db970520d825da35c154ce8e98e885",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e020",
+      "state": "86c32e500c2d681050de51b451bf325b3c8abbefc58b02fc198edea233d4458c",
+      "obs": "af5e6e11afc9c94a27baaffd1abbf2d3d21e56f2e393681f169d1718397b0edd",
+      "trace": "3afb8b90e1175a56aa5543e7000d393dd6270968bd56ec2825aeaaeb8e9bfd1b",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e021",
+      "state": "42f7d963fbe9577ac9acd3193a0079e75915573d0a52a13ae5308d594ab2c398",
+      "obs": "97a4a71489649bff3f5f81754733691e6c12817a03f37d4bad7bd939f55d8673",
+      "trace": "d98b3cb93e29f4017c46303993d6886bf5dbaf2b89293a032c966bbd78050e74",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e022",
+      "state": "0e39b547c3c98c40b90b7edc9f466ee2e05beceba75f60cba0ced4f3af6cc3bb",
+      "obs": "26aba650cf27f9de720840546d7ff07f2bcf369100738b9cfd6a3703cb879932",
+      "trace": "79813a5fba51dfeb0f38bc274bf23a67ba3a181ae5a4652f392a4db43300f52b",
+      "steps": 149,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e023",
+      "state": "851c8e19199bcf8e98e54b540bac566c6e151dad452b8db80428591474e76851",
+      "obs": "baba5d42a34db8fbb0a6879b1c8619ee4657a71560564c21b42f4fe7ddda27b2",
+      "trace": "12d6e71ab10484a898349f5148a4305fa7932e911dcca9eb13bad870ffcad2e9",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e024",
+      "state": "18a6352b98f5b15f80b7104e38d8409d29a30b7662b378404ebadecc4e6dc256",
+      "obs": "ad61fb6cb693710637a38cae4415a4b0a16816e8935e1e9e14e25d5dcf9fccdc",
+      "trace": "8743c21008d24fa4639e6b53ba489c5d9cb4afcbce452fbbb806c129b764bace",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e025",
+      "state": "5d5b2450208eba54e1581541d9ffac4be1569c97a5384845afc00b526fa2672b",
+      "obs": "601e94797249bb0d77f889f2179d52648003116880a1c2dec8c1b04cf2f91b95",
+      "trace": "b11efa3f6c37dd492308136601fd62888f75a6ee0f27af61b331ea9d1acae533",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e026",
+      "state": "be6662154a0d0e253ab8a4b6efdfe69cb35ce9c940b925a4de07ddf2c7c9cbf7",
+      "obs": "9132104b37d6a0d8b4cd8df7c18eabb3a0155311ae310483e4004b81537e9232",
+      "trace": "37a801370580dd28ccd3cb56b1c5458d613c16bdffb98a904e22ed779c697187",
+      "steps": 147,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e027",
+      "state": "854bdfcd51ad77834b2872be857a610c949dee635c402d31fb482ba8b0fcdabf",
+      "obs": "7f5dc3aefcde0356440865be923489a78317220a6dee6637d86da4f5880f89eb",
+      "trace": "806c7b226fb5777fff652f600321ae8ccc1851a8efd236bc9b4ed8c45862587f",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e028",
+      "state": "d342a333056d9f2b9db652157baeaa6b9c00e3d4b45ff819a1d3ead89d4c2848",
+      "obs": "96570c430956fe822e26fd4fdda041b628a1369e6ca88364c3881eef02050a79",
+      "trace": "f01054c7b2995b17454a5ce161ffd728213e715cda0a644762480219cb68cb1b",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e029",
+      "state": "a5ab7d0571112cfb7d130ab437587f8a8e7dd26b4b9957b030b1b1a734719749",
+      "obs": "252470fc97160b49af0f4585f1f91c13bd55e6bf2dbf5ae10ba06e17c9615ce6",
+      "trace": "89bf4cff7a4c1f4f8f6282b08da2d5ec15deef76ef5eb3031d9e17ba24263ffa",
+      "steps": 158,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e030",
+      "state": "54acfd0b97b5ce95e16fdd601862cf604f66ad922e4e1f3fccdc79c05bda087d",
+      "obs": "7c059a9a70d83f47e81268082501c637ab864d6f4f9766a910969b0cacdd6bc2",
+      "trace": "5dc4eb9315106d6b23bbad0ba910de4872f8c726e8c245d56c2ace2ddb98bc69",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e031",
+      "state": "c976c7363518d54a34633001b7207956139afa1061ff6a217ab65eb24fecfb0c",
+      "obs": "9acccaa5e0e0911ee4ca6cebb7c367c1dd01443ff374644bedf7e0a891b22c57",
+      "trace": "2a18521234cac3a913d00d2cf2554e25f7d559cada5be26a5d92725eba9f1bc4",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e032",
+      "state": "b7ea348f4b1c978f8476504e79de2a2c661b881a8961aa4ef59500598eae84bf",
+      "obs": "3718471c1cd539e086274d998453bb90d1ad7260616f25e59a142dcd21158134",
+      "trace": "bad5c77c8297605c424eb1817833367f8849dfc4b3b7eafd88c994732b68c335",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e033",
+      "state": "6be1ae79dc28427bcaf62fef6d406f341661284652d3c60117ed1ad86e339e70",
+      "obs": "8ee2513a2eb2a599a1d95ea5ca14097c15b05f886154168fe208e90d2587e178",
+      "trace": "00c5227bb1a7e785215bb1d1d6dfd5b8384df97c18eb64c982498e2434cbe092",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e034",
+      "state": "886ed201e403ef7ece6e8b3461672186ddc2bbe2576905f887a13718421796fd",
+      "obs": "7385f2ce3ac6460506d435376ed840d75b7adfbff38158a5ad4bce009e1ad510",
+      "trace": "45382744107f170e10aea5c840f633ec3696a09cc89a46fb540cb0601ba5a019",
+      "steps": 130,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e035",
+      "state": "2ada1866e53646f8f275b5a1559704d46a2044c63cbd6632d2649341a94ec593",
+      "obs": "1472c10784688a349fed8de9eb3ee906c20603bde4fa7dcad229117f6e82c6da",
+      "trace": "46a8fa098e7015b3239d832a3f5d6a5538881aae574d46382763eaeb7a27c0fa",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e036",
+      "state": "2f82f1f21c3698a59e4e57101c16da738dc169941e3b9026f0795cb1f1de1a90",
+      "obs": "0006026cc8b9f3b004ef2ece01183b6d5ffad13affd58bab8f20f68cbf389aaf",
+      "trace": "3502f93f68d05b20aed32a03c2e0d657bcd11cdb491f490f70d726d3e8683d51",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e037",
+      "state": "72800350719936fe650c42cd38f5415a156b2bedc4903660bf0912d850434a61",
+      "obs": "9c09bfda8f689fe8ab4430177412c519f18c5bbc46873bb683da4227a57210bb",
+      "trace": "213a54c001327452b3a40035e84134a9bc16e2b61d70550044871df654c467ef",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e038",
+      "state": "7954755ba559e17078dbc53baa9ed07f4dda0dd3e75d7278f831ba8f2c6b8ac2",
+      "obs": "12da8892599f5b220e5cdf2450d0c98b43a5dcd9eee00cf02cad7f15ac0eaf63",
+      "trace": "985a9fbeb46d3a2584c287bac233072237fcfa3779cd251329e80df6951ef2b9",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e039",
+      "state": "43da41f66bda661223e66438d0d71d0f450c5058d1f206a7c98f4ad1f0da2b15",
+      "obs": "da0cfe44a7f3fd8cd054f5d3051c681776ebbe24917b81e8ecdd050306bb8604",
+      "trace": "50ef927d5386bdf8058ea7c3331d46c6eca06e346aa5c71325736329b5ba99bd",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e040",
+      "state": "331aade7c83ff9afadeefe292e6ae5024c222c81908b2887fc74d51d40f4b147",
+      "obs": "723a1c0763d915ba4211786de1f97d32b8792c196477a7c05e26c38d7af0e04e",
+      "trace": "66565915b89eb0aab3f66bbda07e487b0c5f0f30b8cd3d6f6323357494ce1fb8",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e041",
+      "state": "42be1ba84bc8aefda6cc515e767d667cb5edc84a3fc1cabc6fc5c16f34452802",
+      "obs": "dcbf19827a1e0299fbae6012a3df2c1de37133ce8c32ce88e4502f3dec60c47a",
+      "trace": "3484ade7569b818ba4df4c7d0269a8d947c9869ad6a94896e79e9d4eefe1e0a0",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e042",
+      "state": "e163c8a989a23ad63861f9ce95b7c32daa2dbf6a778c45341b89b8811a8e41d0",
+      "obs": "dacfeef5917a4a7a018ba15a1b4c33644a6ce180a178094062cb6ee78f88d569",
+      "trace": "a3b4bec19045cf99fbd044155e62f48daefbae94b64810e8b5742c3b101dac73",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e043",
+      "state": "49e8f18c75d2c5a118b7eb1eb8b00d65e0c31dca64b66e83ac3a21bf4f32cb97",
+      "obs": "377f1941e1224df45e0341417b9448fe06b88bc058a9b2ee5b2246d108761b05",
+      "trace": "e82dbc633bb5724a866c59d79930c6e54f5b419ad2a70f6edeb925a29130d403",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e044",
+      "state": "1a28afe01b6fcc720bb64f8f8632fb32b1124d71e4c809ce4ec116ef8e513a58",
+      "obs": "2228542d36d149965ef33a6097cfbdc965b5caf182198d1009ecc523c20d4fbe",
+      "trace": "1a1ebcc4ef8a887f471af9afb74b68ce7551f4739e6395df18505ac1ad01fa38",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e045",
+      "state": "918a0f7ae544673a763398420d1a7c15c373ea38695ca38f52ba4996c43e7a6d",
+      "obs": "423fe2e2f3fc8866d6751d7386109111c7d00e151c333351781f50f96d6949b3",
+      "trace": "e86449f1e65624aaa5005b433ae4ee0f95e78f783e606e1bcf164eec5f0d47db",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e046",
+      "state": "3427a168ba24740f56ed0fbbaa0c7f684391154d9759cd326301dd619ff82618",
+      "obs": "8174f7ff8c1f96fe139cb2f55e0860caafac452bf2a5d1e44609327ba678276a",
+      "trace": "034aa120fe516982ccf7fa242beaab9a4eba95cf5c6a334e2c3c78f96c29d0ac",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e047",
+      "state": "a6e64088e298a32030c8f152139fb732bd77e932b024716ff6203cc133bb0a0e",
+      "obs": "024c2b3e92f4f82a134f7bbae3d7f80016e1cec15ba78e87e667854c6fdea27f",
+      "trace": "e2ff13f96e13bff5c69753912f420185dab8b31643441da17b884267f93c4420",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e048",
+      "state": "48f0949b13a759c3d62bf38552278515dbcd69a6216b32b340f86271093446f8",
+      "obs": "ef7b89f2644b3beeb3a33fee76025fa254974d55d009cf63b4df241752e79dfd",
+      "trace": "62a9bbe2de33dacad90556cfcf6881b02dd06112dc4c1765f11580042504e2b4",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t02-e049",
+      "state": "d76e44f29bd43b5fd70783aaff1471066fd8ab774311c1b298916b60a728df1b",
+      "obs": "a3a7e99a0844ab01053798a6a72a7f117ea51628956af03bd77acbefcf16764f",
+      "trace": "70f190b2d546a9db294790e27d852b5c388820066e58e575e7d1f4f5f9b9090a",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e000",
+      "state": "36424fa758f0e72399a35cefa285d0658e4b5bd17bfb3e2127f85aa2e0944517",
+      "obs": "2db555499a79a88803d17a604524492024f9e57ea7a3a198f237f3d42075d1af",
+      "trace": "23633de4517eedd5f026eeafecd68a5166ffa03b666a41d4b585ac7cf4580fad",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e001",
+      "state": "3a92ca9cb754b9daca5db603179f05e323c01209edfaf5d287655d5998252f9f",
+      "obs": "123081d2643d146b3b798a8a0b84e9b137c5c6741752b03a0cc3f7d8ac5a4d49",
+      "trace": "975e0b98a2f95fe9e706a469fc050b005d04c37cafe27e0d820eb7e0913e015d",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e002",
+      "state": "1b7b03eb038b60bd3d265226a1f5832c44ebb968731ac264f8983ceebb1774e5",
+      "obs": "e3a6bac8fc7e43a520a4c3862782d2c05a4119f40c3ca588ea11be11ad8e7291",
+      "trace": "34fca7c9a374f521142bc151f8db90c86f1f859534a6c42ab5391443a87a91da",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e003",
+      "state": "904c8983a02abc68413c2b0c2b1863f9b7f97a5948b718b9ae113727777ae23a",
+      "obs": "b574fa61cabcd790ba85867ff81d6f70244485a97f29fbdeb343bf73648f5bb7",
+      "trace": "edf45b844ae5f4d65516bdcad4ffb3d281dbe95e3d8dabd5be82bd0a66ccc57e",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e004",
+      "state": "6aac318bd2ff7b4e940c094d4d4eb128449f99e34ce1fc2fb6e3bdba1c474b95",
+      "obs": "c2dcf1589b1aa2c98a94f0ce33c843a84d39bb77849e4c97f3e27f1bf5519049",
+      "trace": "4580232b2a2c3d91db115977af9fd72d96cf7fddecb5fb49a82c4b01c9f0142f",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e005",
+      "state": "6dac57dbcf0ffc62ca6a37b1334c61683200e4b3e944c2de2eb98563b1c6df56",
+      "obs": "44069e2828d7a7f2ed79ed464d502776a4363910e4fbb2cfb05a4402a70617aa",
+      "trace": "774f6ff7793b25d53a90c5bef4e114f7d8e2afda596df79f069aa818dfa92d39",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e006",
+      "state": "cc809ea238ea9d71bcd0fa683f60c51f7d2a3864963da43149e4df35d0eed85f",
+      "obs": "bc9ae78045432517605c7e3eb2c40d8675c1b39b173bd58178960d7964a1fe9c",
+      "trace": "754c101d81c429e6cc993082330f46ebafe79981c6f8ffcbb82e6408532c0c04",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e007",
+      "state": "b58022b980ae6497859d4ad985cfa89b16832f4c7f82cd2abb8b03cb2e0f6119",
+      "obs": "75d4bd15e35157ce07939268d69859e24acc32af1adc09e33620714b4003a507",
+      "trace": "2fda65ae5c7eaf4e3c77a176ee32a0e2ed0d4492d13639f4ec539fdf3da381f6",
+      "steps": 134,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e008",
+      "state": "7d5f3b9821665f85bbf943b1da3fa03d53b694bc8751b4503a39a7351734f89b",
+      "obs": "8b5b905c1af8e49c0f898ac69202a3b2392142bc3d08cb6610ef81848ce5644e",
+      "trace": "0944bcda73f460db2d72decbb3814bb98771a4746e6607a8256e07f3f14132eb",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e009",
+      "state": "d60041b13e4f125b32f1d55912b939701a3ddfc2815acb15484be856e2943dae",
+      "obs": "99c336a07083f73f6bb04ec3e71d4ca34aaa238ba6641cb53d30e79d2343c386",
+      "trace": "e80115c288b646690e04d7d9cbff396cff886e0c51589e00dbcbe660015e1404",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e010",
+      "state": "769f3a08b75e4357785695fb7985920bb2e312d05b9b99ec76c182555afab656",
+      "obs": "0761ba4db425b0d3976e9dd989e680c78c2f1695100b6441c5b9961cdcca6458",
+      "trace": "50b32388ca519ef878051ae4f18f00d87f9864c09e409d260fed2090a4105e6b",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e011",
+      "state": "9ede7c34efdb378d99cbab23cf7a1c5160188fb17e2f54308ce3b4fbb6712d58",
+      "obs": "44e4d74686bfa2d75d84c6658c6e3ebcd3592db77e38235ab6a8f6e3297a60a3",
+      "trace": "1203832e6094289378b5310fa505e2e9902c6d24d56d55e72d25f22265bbec67",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e012",
+      "state": "0a03f52fd9b04847f49d54916274b6c8bac86898e31b582cfd7b5b3c3fcae0df",
+      "obs": "0db3aa73be24d6244ac8311ce0d396f065ffc200e09924053ccdcf6d8e132c62",
+      "trace": "79d2389215135a754edf9239ade0219c7ab29f0d966db004b80de4bee4bbf1ae",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e013",
+      "state": "796c143330826bb9f4544037bed5bdf85fff4e5d92eb32bdfecaf382ea948e8f",
+      "obs": "2ebf46ecd76bd2801a4bda2ea06414d648502e3b63f69b8c4e55a05924c43479",
+      "trace": "b0b516c59eceb0aad6e373984a7ac9830474bc8c6277d59f99e2ac4376435df2",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e014",
+      "state": "6cf18c532b8185267195e43178fe22383f03c14c097cba540e5d20f1adc0a34c",
+      "obs": "b6c67ec0d69c3c88a7c46a75f7dc3f4b0f148b72c3baf1327c60842061ad8e59",
+      "trace": "c76fad42e35e79c50914834c9f2a661ff802ffde0f294f2569b32e21cc375b39",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e015",
+      "state": "52361b17e964ee6de88d5cacda510e638cf084542ea78d76c70a5d395726abd5",
+      "obs": "6270aa6a088118c66b5f2bf3b41aee1d61ef8759fdc91f8986eab0329c30130e",
+      "trace": "259beaeb053c26ab34e40c78d531c65ba31bd189063d0efaccc0802ef42d3180",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e016",
+      "state": "423931bf6a388befaa73aee6d7505d928643429025cfd78629d28fd20fd85227",
+      "obs": "abfa5368f2a3225e5f6876d9b31f9016bf6b4af280ea9a03f72360f866d4f4b1",
+      "trace": "e4d44d8c74ca61dd825ead51feb830734dfd8032e68359772a605885d3cf2d1a",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e017",
+      "state": "afbd7079d975f031f72f9f86d4f9b0546bb5aba956165e546a303aca82f6b006",
+      "obs": "891c8ed739bf3fd230efe92e3fc1072fd7cd98cf222116372aa33e2dccc12f28",
+      "trace": "f7b1b0fc5c0409917345f9e99759777a089a59799bb6bddd7e73538b89fa4516",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e018",
+      "state": "f8f9fc0451830fc655416dddfbe161dd478fe1024e89da2515d3f11d5e324d58",
+      "obs": "574d6acd5f0fde50a9a7794887bee256f4caa73d6845ac502500e5333ebaaec0",
+      "trace": "263b9d29745a106c9b9b048493b04d1d84808871ca5b02f8bc7cbfd86cdcd54e",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e019",
+      "state": "506d45d3efe3f6738675330af8d19d16069ff0ddf8470ffad2306e592c3b48ed",
+      "obs": "5ea710a749adc12686e55c8045071274b68dbca97e47d3ba31435b634b044976",
+      "trace": "04382c0c9b556601bd9561082654f831f3053723359ca40982d91161e0235d08",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e020",
+      "state": "f23e83808a0fc8511f8360b41b764ceb71492223a8f646094087ed6a6241b6e5",
+      "obs": "dbbc0c7f4bf7dccc18e2ab111652998ad9a8221643b86a08fa1adbebf01b5db5",
+      "trace": "a92020e5f29efc458b89fbebf9fd85bad33e293d5d5c2bb97f55c56362d6e1cf",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e021",
+      "state": "5a225f422e1c897f0f3cc086530d18bf555b87916b9dc53511982099a452baa1",
+      "obs": "9cd1cf9151b52ac7f2161b8bc8c92aaad351830be558e3c7d6ab1535f721ee16",
+      "trace": "aa146eebd3d2c3fc9f911c0a8610eedfc20c4a5285f30a61ce48ceb30717bd45",
+      "steps": 149,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e022",
+      "state": "23cbe8d139063c7a402eebde0cec2e486ccb8cefd6ba08b0dc1fa55917ba79c0",
+      "obs": "b475b1a4e386ed2c3d13f086b296f8e3ef25393b90dabedcc2340e22ded67453",
+      "trace": "25447e8cbd80e0186308aaa670a56c1dba3625d381958d1a1bda4be8e7160caf",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e023",
+      "state": "fa88150e97cd146fb482f33b8d99e6245ce3aa11a19719053a2de455235dc62d",
+      "obs": "fe84396f98d00f31b1b70dbd8eacb9609f526e1f2ed54ae3a598fed79cbbd86e",
+      "trace": "f0faca6d58cae0fbebbdaf81e163fb85190f6efb9d82fa5ae159e2ec52e45b81",
+      "steps": 149,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e024",
+      "state": "8f2f7a03f736dbd1696f28b14a1f1ab8e06fef15a4be7ae925d975605c086b68",
+      "obs": "ab957a1a3d00457e641a647fcd6543b0536fb70a868932f2664ad32230994fcd",
+      "trace": "1791f5bef44217d82da2c4074cca6bc7391aa45939c9401022efdd364d3a7155",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e025",
+      "state": "b3cb958c8ea76d267a5d54ebe4b34c21d625f8ba184f90dc4fbe3c06aada8b2d",
+      "obs": "f1163b0a5ade9b61a5f793c4ffab5cdf04810445635ef4a14a4d505dac257de9",
+      "trace": "9e21a6eebd2088bd6debf0293bde452e528460941c943af575b4849e9084e0b8",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e026",
+      "state": "3215e3983a35e04d336484f1af05ec753b0d3f58bb1c7c4a97530ed8f9773886",
+      "obs": "1ecb6ff288206181258c4535308bda42684ae5a67e124e8d381d97ef4724acbc",
+      "trace": "c603f9501dc1bbbf5ef09ed4f3c2b2a760e432bd2f883504befa4f399e624917",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e027",
+      "state": "eec7887f489991d9b015f2b8ef700a4646d6d1856f8c8d814f43a84f051f08a1",
+      "obs": "4a3ca668b2be533a19e34b4841b8ece3fb99d2719a9373a748b9387c3a7c1140",
+      "trace": "267d818676d2a80cf6c890f01f295770a91ec345781e7b396629a38ceebfd6f8",
+      "steps": 131,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e028",
+      "state": "7c8bd743586f0acef34692ff70f845451d73e1eed874752fcf874a2c54a0271c",
+      "obs": "5ba82af4245b69d49a83302b36bee7fdec504f5baad085c1b532151a214d5e51",
+      "trace": "95d75be10409e310ede7ee9c51f83961f81d94069fb05ddf5ffa621216b1b7f4",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e029",
+      "state": "d1bdda12ba47e7f29beb1a6ba20b3804d2391e26dc962bc84c01bbdcf71f3a6b",
+      "obs": "2ea30f18abe9d12ca03da8bd4a63bde8b5644e8c555d25b22815fcd5a81b7453",
+      "trace": "0456b9ab999594ae0246ecb2ca2eba8b29a6f229c447ae40faaede3772f8c2f2",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e030",
+      "state": "c8f6ac536a9738937dd62b03558c47ab581e0153936b9c98452a519f21195672",
+      "obs": "3e50f60ae508d782505e4636d5cfbc99d649860eba9b999e8f2dcd0908ebef6c",
+      "trace": "5adf1040530183128afc8dd38dc629e40d64a0afdcc61cba89fab440f03e8582",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e031",
+      "state": "fa32f8fd267af8197d89c23adab4d9512c5c40f170e3451c47cf1d5c51a52816",
+      "obs": "42a4c32026bb3c868d81f26e8136001d27696d271d0aaf3854e9125ae9363e64",
+      "trace": "5bb94313988bc90c7840d7fa8a7a34d3a9d9f71b1fa5867124b40cbd9e813b2d",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e032",
+      "state": "f23ec4da8824dd14187ec6b468d57b8dd8c645f5ca693562a5154b9597eef22a",
+      "obs": "1e5775b72114620c0406daf48a1dacd83e985171d5b3ea31a2b5ce7c20e1ce83",
+      "trace": "e167cb71634146c2cbc9ff7bee2a3399253497657a23bb7250803a3f5400c44c",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e033",
+      "state": "429e55bad968feaff73d88329f524a35ade9d7e203b4168016963b8e591a55fa",
+      "obs": "63a3168db8c6e3e7511c310bfd904154edd22dadf6db0c5f419ec8e721794038",
+      "trace": "3d36eeee856cb27b022615a5b9b096747f570478fc101b025364c2cbb636adeb",
+      "steps": 134,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e034",
+      "state": "bbf8d1e321fc5519c9ea447a4a08bdfb52a87d882ade0807ccf9d86f492215eb",
+      "obs": "47a45a921318741e888bc7a0ecc0664dd5b169e40d6e76c0e519a50622ab8bb3",
+      "trace": "4eb12257004d00c3692c7d096597a4b9d22d04b0d1e82fc48b70b1dc2e566716",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e035",
+      "state": "f55c5e51f01ca6bf7559c299c7e3fb27d3cf29cf399cae771e087cfcaec9ba46",
+      "obs": "a32635a2e3240fdab4912d20c990ebe24ead9f4a43d1f26de881ce95eaab056c",
+      "trace": "2b134dfbbd699f1929d718877b19e05ed930c1b70d21c5201ba1078856fded12",
+      "steps": 132,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e036",
+      "state": "dde1535e84d97fd635b176fe8062397324afe0a7990008eadf466459bce4f4a4",
+      "obs": "560a762273359eee663c2e2c09e3ce4de5c0652f3e358cfddcb4a9dde2ffd75c",
+      "trace": "8d39c2274a63617c87c29be12e44882040da0401d8a6f26524cc5219453cca5e",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e037",
+      "state": "f8c0209fed2dc87f2c6546ec96e5197747ff61017256b7db4856b91c955665e9",
+      "obs": "2c970a02853b37a25dad749e257f54cc15a5937dea41dcb4969317e07eba7a2b",
+      "trace": "6fd590c91184ab2b5a6ad18f4070b8be1f383daac46080537c2767ef636591d6",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e038",
+      "state": "517a0f9e30018b2db8e22f646bd57c793cad27c16014e99d5e607d80936b8cc7",
+      "obs": "9f6e078d53fc358a4ec151674fc82fef4e462087bc2f56261632858068ab3262",
+      "trace": "2ad3b03eb7f310dd8f83a584e47003abd6d8a5532a747d047a81cdc7fefeb042",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e039",
+      "state": "ff6b0a3ad81c4e46e134af6492095ec05f0570215218f195768ca2640aed1f01",
+      "obs": "f4a0e9d058604f4a3dca5b878305af0d4f7bbce4e557ada878ceb9153223b7fe",
+      "trace": "a53399589c9383b8d3a37e17c385fed93661fed3561020dbad37c1eb61db5dae",
+      "steps": 149,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e040",
+      "state": "b3e627d26f03251ec85c9bde01e7c4201299ce29398710422b2d590d08b18fb4",
+      "obs": "5d74df85b2ab75dc6fef6d1ca5bab7eea1c297319f2ad9615907343ec276c227",
+      "trace": "598de0a955002b490453473c12d3f60d5f872583909a17a314a0f871fbdf5934",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e041",
+      "state": "0e02cbdee0437e61c30dc14f1282a79e5654cbc127cc4182f388123cec76188f",
+      "obs": "af11c462bec480ff0c2bfbed364090d8f56480efd013768d03d35c34f145b036",
+      "trace": "0931bff58c58c04eef1cfefd8c8c98c533632db72642ce73a4a30e2f091f4da9",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e042",
+      "state": "76baab81ad3a52f8f53427b392fe39763a7f2b85a9445ea84f30d25affd10b86",
+      "obs": "159df3069cbeda0b75e65400211b495e763fb4001d83e553fd45160a3e01dbd2",
+      "trace": "2278156ca25bbb7b2241bc44fa4ffcaa0c1a08993a87842dbca112f860ce7e24",
+      "steps": 134,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e043",
+      "state": "161886d30f365a4e7835f96972847183b8566b40bb2dccbab3691ea52317723b",
+      "obs": "ea77e82d2eb74b6bf8e176d4198f27fd02abda648dd6e3e40fd800f7728dceca",
+      "trace": "9931f2219e65abee358443960c7e2333cce819016c7041f5953be3de5d87c8f6",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e044",
+      "state": "1aee406422e3a6836f0fa274fcb72b489f2038ee56c0aeb335e88d14fef8d6ed",
+      "obs": "e8b0a3b1ca5fdd8af251c3924d271f5283b2302e5cecf270feb596118b42dabc",
+      "trace": "a8fb022afa386c89fcef09ad27eb4edd4c4a6ea2a4ca5bf5d57f33799f6ad533",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e045",
+      "state": "c0c1341319bb4ff603051411661c71cdda11b1577d4bf36eedd8015bef231c20",
+      "obs": "12b1024f1e33903a9c901b583fde93b147b540be4417985926cef630b6a8289f",
+      "trace": "4395554c0d9046954feb76262c6764877a1d7ed8e79f5036501af909f8592ab6",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e046",
+      "state": "fddd2fdfc1106380989a912c32bc2822120797428604773abbb3dbb496393ac9",
+      "obs": "58bd5b95c35a5fe79c8c3f3d1b80394e61bbae6aa38b920b02868a84af898a32",
+      "trace": "d20f02e1efc6b28ef3ed8231811186e327a6b71059a542bdb4aa34b4e670d512",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e047",
+      "state": "ff6eb7a3e2f731455339a4e18b95253fbe3d637629b8a420d1ab4ab862b14c2c",
+      "obs": "3d842fa84a1d88bcb8c36e8bfcdaf871602af6e490ef7cec8be9eaa63ae5b497",
+      "trace": "aa3af0db0150e6b1d8972dee00c36aefffabd12343346c8bc12bb0c9dd8b5778",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e048",
+      "state": "1d510958095b4e025666708756a278fb42c249a651924a66baa2799f069783d4",
+      "obs": "a08dd85e87a6ccae33dbcd59e76a14044845c2c7766da4e7b75de181d0a92756",
+      "trace": "f0dc1fbc2368af9464ba4055fd54332034fe405029e9e0fddf2b7249eb09c18f",
+      "steps": 134,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t03-e049",
+      "state": "ff1ccf054cd500323a4baa963795dd7dea85c785a0231a6541bd33704d237be3",
+      "obs": "50c74157d327a1e48e77b2aa2912a9f9aaa08e5bca157502dae99d6dcaf4e872",
+      "trace": "0b86bf4a21184368ee537996c153197a7198e6a8b2c03fcf707362043ca7c634",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e000",
+      "state": "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4",
+      "obs": "fda58adc50a03936bb50c4930687b2c4f4b5efabbbd4dc572b6ff12c12f6b365",
+      "trace": "e126874d11f133254d41ad01c9d4b1cdff56822c0acf7d4f3560966e546e29e9",
+      "steps": 190,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e001",
+      "state": "d1f552d41794709fdcdccf886e4be6384f15a50c1d0e6227a99e08d86e19e23e",
+      "obs": "477fa6997adab5e258e012d10a5a0c5e2f6a6d3b946fd652ecb1544bb81cfeb8",
+      "trace": "5d5c22c962fbe8326c4f6e56016c7b17234e1bff0613153978d623e962813743",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e002",
+      "state": "d5a2a728be37ce588fd1326df08b48cb9e1913b333c6719bb7059308783d4731",
+      "obs": "781bb7f5cebf31019c58173aad1ffee5e5fd750a352c0a5cd538e18695fcd7b3",
+      "trace": "4a03a0002248dd3a93ce73ebfd2453cb17af57528bdaa191634a1f2f47fe5da0",
+      "steps": 190,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e003",
+      "state": "7e950b4903eb62f247605b60952d62aca17222446e05c299de3d8b615756a2fb",
+      "obs": "3c171e88b8c453488ed08a2529fc7f68a517bf0c96782f39bef51c1f985d1cf6",
+      "trace": "a0d6546005f55a4e210d868b366c4f658444b62014d601a829531ae209b3babf",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e004",
+      "state": "eacc257cf75be38a89bdf75e5300cded0aee0ec1d0a2ac4b91d4c4cdb11c763b",
+      "obs": "25b99be22223f99ad8b172fa7217764b0f78d5113d193699bb8726f92082d77f",
+      "trace": "cfce7b2ab331773b7bea9d7f84c33f3aa8527434be1f0fcd200a94f335e73a10",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e005",
+      "state": "b87346216738a7ce42130dcd154c43380035d684b66a383eaa412aa7d7295b7c",
+      "obs": "f719fb8268c132aad2e2e5711c56b44e2e7a6ac8f162005a6ffef48de485b75f",
+      "trace": "4611fd7f1256187ecaa5e85e2a2b5807d2d002a8b47833174bdd9fd91aec83f4",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e006",
+      "state": "58efbae8fa8cdf03edfa2542dbbda4caf806bdf5268b8320a00f1549b00bec95",
+      "obs": "e86b7b875b40ea7eaeb8123b521fa7734e61624cd3346401ace953664d49cc82",
+      "trace": "48ba658b8d2807777e7ef708bd0cd1566c0f427af2616b4e561f631d426cba7e",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e007",
+      "state": "f90125fb43ad6d5983af928adc76f7ad7520f2ce624dbd25bb45e1888a5a9e56",
+      "obs": "d10b61d87d57293d97844e272dc4d71aadedd1dc41e2831ab18f904dd584a36e",
+      "trace": "798739b609126f34a1e83f7576f3c33a324407241cecde940eba9d58a3612ffc",
+      "steps": 196,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e008",
+      "state": "2b61811f6b6a9a61b89a236fd0b30a5b10539a70b67c34209624cfdf52af4e5a",
+      "obs": "fa31f902dd3aa178b09d6c04750ba7c169e08c417bf55a407a5f38fb49a8e7cf",
+      "trace": "4a61f34de2524f2275e58b348ae80bb3028db777ada255a6f1a7506934bf4697",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e009",
+      "state": "6a71ea6e55326efc34ec666f301a018286ad06f19222511f0c3af44896801580",
+      "obs": "31181a55d360415dd163e76d3bd33b36f63ce7a8a0ab7ffb17a149ecb6f1d319",
+      "trace": "d64c60d16ef4452e71bff193422587e9d9cd7d2841ee8840666115fa4d4767f3",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e010",
+      "state": "7bb0de6b71378924db79db6837d31679f6792129b7d9861f58532ba7332d6eb3",
+      "obs": "9d94d5197193324cec1f210f9896d01bca7421e1e73d719146826b9d631e1e51",
+      "trace": "127e47be7147df65c493eae7933b76dfcc60a080cb6aacaa74ec95a2bf35332a",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e011",
+      "state": "7ca087b8eea266273cbf99c09f51cc5cfee48a1e6408b367fedf168fc1c9cb15",
+      "obs": "cbc6e79ecb838583568780bb72bac56ff78a66f16931582e6e3fed0c46f749b7",
+      "trace": "28848853c54f8a40a200233a21e84f951935bafc61bdae613ffea5abd692814b",
+      "steps": 198,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e012",
+      "state": "08c27762b56ead1630b15d284b71f591009a21d824139674181aae9060b98920",
+      "obs": "45762e23648a6290f9709734a7a9eabbf1235409a4b62f3ab64019017fb63788",
+      "trace": "399803bb73fa2f97c537e6cca1d3f6636386957e9eec3deda51c4aa98977c488",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e013",
+      "state": "066159b34ab7fd2c9a3292b11143f7a8d51f697aff2ea00ea90e7eeeeb06e2ba",
+      "obs": "12aeed4ad5626a6d8f2780680eef8a20e3b852757ff49838446498825cb5b8ac",
+      "trace": "03da6d0272de0af92f32664bf77340f8d37185e96ce6b03c3bdf3f6e6f0dd8f4",
+      "steps": 197,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e014",
+      "state": "cf92dad8abe4770b520ec4e6bf4a9c074cbdc829e6c7bffae73060682dee7d69",
+      "obs": "192c80e89b48e550bebd0325741de23024177223ddba9df6faae138972485b5b",
+      "trace": "11684957520865e73d2a49a26416630834744ca3ab9a72dc93b94b86c45ca2b9",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e015",
+      "state": "cb5e701ddd05a14b73dade2a434b1ce1bd338ce61091f2e5c21eef2af3c91ce2",
+      "obs": "c13c8a9a8a5cf751103932da84f6bc80ced8072da092041b0fff7cc249d1e783",
+      "trace": "98a4e02ade4f11cb044b48a6f6b76aae42bb573af25918dab5d3e2da0867c1f5",
+      "steps": 190,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e016",
+      "state": "2fd6bf6a9d7196b0c22521e814d89983b55b5ee584b68a3de0ca6ff4659cfaba",
+      "obs": "057925a61389d7a7ae1a80ef82e7de5cf32e58051e8ee3de9509f3e6603c4486",
+      "trace": "20dc36d246410569e87a22322ca3c9583493cc67ca6c1c2a08b84bd2a6392faa",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e017",
+      "state": "f5d465f187549523ee7aaedba70bf6427cc717feb1cdc5beffdb576b406b6ead",
+      "obs": "e225d909994ce303462ff5cded9ce7f045b2ba2e0c26593593450849c939bd93",
+      "trace": "668a4b408bfdc5d9849bf92caa2aa56e9efecef6498c4435785ef15a33b92265",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e018",
+      "state": "aa414e9c1b365ba49f5754f04a6d22fe76579e537cc0532defd2b143c8162449",
+      "obs": "336bd8b890662ebf1526abe1003dadd6463323d05452ab7dd659cb73099ddda9",
+      "trace": "ff7ef95684e9b099b085245836b47b6389eb834f86feaf335eb67cd462fd43e8",
+      "steps": 196,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e019",
+      "state": "c3c1ec2925956850aa3e3a52f63f7b6887c58e2e6cd4900bb07100abe491a044",
+      "obs": "64c73c2dbac8a8d210b036190197c4cdcf429bdcc39ed0c3e7971ee47fe0db05",
+      "trace": "a78be8067c21fdf9612e32e89f291d6d4ee44f21b64e4179c28cec27847e6eb2",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e020",
+      "state": "ab224edee886b131234e99a0f368026164c95d0cf66b86e2b8e5d57f4752fd0c",
+      "obs": "24119459671a0d4a8b007a78f79226cdd7fdd4634aa3f9cc354c0e418720b151",
+      "trace": "a907c509625a796b9d8bcf23a0c543da013aeebc72da7123fb45795c8f3da305",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e021",
+      "state": "a1cf613529a200d3bb91c110552437fd8ca22808593bf4ac3474e3c045b972f9",
+      "obs": "6a2c80c6ee60a713a5e1ba773142613bf9972b928233f23d3f700c984660ec98",
+      "trace": "7ebb620cf306ac84db629263d3dbd48e7da09029b8d1a757c74983718d581798",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e022",
+      "state": "186efc26523a1312fad0cace8e20b362c572b5ea898249e5414147fe57593fe7",
+      "obs": "72a42d5e35da73ac2df784d3ccdcc09e3b5b7054f6123c78640105924ebfbecb",
+      "trace": "9cec9a9b9386157c2ca3260f3027f8cfa069107fe907885a7896e2a9dcbb437f",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e023",
+      "state": "a908a6adf34b19db8ca2aadf44af35f23b19800ecc295882d55df41d51b3b9a0",
+      "obs": "53ff8592baba5c58104037dbb9080648abb6bd317eb6074aa4f5a5d03ff661dd",
+      "trace": "ee38dc343e2ab0ffe066c8ab2ea4e726d0fe1ee6a39b9af41dfc64e53e49d151",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e024",
+      "state": "beaa5adbb4f8eb5f1f7ac237eeffd5d8080fbf29ccefdd280b3a85edb7ebb4a8",
+      "obs": "a63d274812aee938ad533968f574fa4017222ab314c359553c4d4187964b2ba8",
+      "trace": "19719e4e24df68dd76d4c57a157aabe9976774f125bc0f1b9ab29e34f44174a4",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e025",
+      "state": "b5100aef09b3d87b2b93b58bfa06cbb5c61fda7364b64dd7efc9d70e3bfbba81",
+      "obs": "ebc1ad09c376922c00a30a243ab0df4b92565507e28a34a87b1d21f7a39a0e75",
+      "trace": "9c5389b236558bf45e8923770f6cdde1eef55913ea725540a0d946393abe45ea",
+      "steps": 189,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e026",
+      "state": "9fab525b2ee6351067ed27aaed745583c3c6b0cfacd1a5f8bb6dd21194a2a722",
+      "obs": "de153c89baa3bd573a0f9605f4b9d32de75a25815b1ee9eb2901eead4f008043",
+      "trace": "0a04501b4f2a45f06bf64350f68cc102eaf7e1a3e3b5161ae1696499b9ec9fa1",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e027",
+      "state": "1c0fa0d900d58a6a0efbe318c135ae37ab90eedcf2fa24287e9666303ea0c46c",
+      "obs": "72a8fdbcdb4bb9165daab641a98fae37cfee316abc8f4726a4b82a6e879e4aa2",
+      "trace": "3e588756552ccfdab1512cc832a5b7ca0a05a5f71a56030729dfeb0f30bdafa2",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e028",
+      "state": "c5bba3de534c81d5f9a204f86e2c0a29b1be669c46019016301232383e65f0a1",
+      "obs": "a3d10c882e8861e7cff3dd2a4b3aba3ca2665c9c79ffb491bd541bd409edec4d",
+      "trace": "50deb101bb7d277943f2a3e9bb292115cb7e9e573ab7be3aadc7485ef361c85a",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e029",
+      "state": "e1d2890e5b2b1750595cbdbb0b1f2ebefee3d95af09f8d76876e753868fbd943",
+      "obs": "404442cef73b243323c59a8e3f3d2177df23fc1ea5cd28d0fcc40c1932cb51af",
+      "trace": "72cdee9d5ae54d2a6f5a19ac5b3098e9a325d47199539093cb20e1d8363daa5f",
+      "steps": 198,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e030",
+      "state": "ee926cef9c7408f1360d1fc83dee60af20751b6bb6ed12a1870819c0ced8552c",
+      "obs": "8f6b13fe1ffb054efc8dd252b5e8a7081f8af39bfd9601c697cd6ca8f32f9f1d",
+      "trace": "95dea9f2d4851cd0e32fb69aee5e0b82f77d3ba916dbbcfe8b5fd443a89a9b0d",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e031",
+      "state": "caf7ad508329331a10ccfc61fdcee5d9be438c13e250c25763736a544d7c109a",
+      "obs": "887d80935fcca36000740c81bbcd140b5b5178206e2366c0dbfbc98e43346535",
+      "trace": "7e9949be09ab2f42d63e73c69004e3f0e09297ecf5588b5bfb417a6fb58482ca",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e032",
+      "state": "bae4595249c3121a21a7ac5ead939c4152d5bf453cf68308fc55dbfdaad17b2b",
+      "obs": "671fd7b5d9eedda2b166fbfedc7fbd1ba9c944af2a16e88cf1c8748c01689811",
+      "trace": "2b47adbca79ff69b8f1a0973e2cfcccd3a6a8b9c98ea9c97b14f63bb05633986",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e033",
+      "state": "e9ebf57f6d40206ef42640e22e18982888c07b9d89aca2bfac172fea0dda89bb",
+      "obs": "cd2a84192183379d94da334c5471b587b3be6476f3c546ad3dbdc743d629b2a6",
+      "trace": "700601fd6b192c1dfeddcc53c8e541e36e56dc857a3d60e826d8be95b8f795ac",
+      "steps": 198,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e034",
+      "state": "4900682211a5db89178d5c6d5fe17a2f8387ecc13a31b4683b74fd7829dc8772",
+      "obs": "59ff923e4efb1640bc0c06f6503cdbbedb53ea9318acc8464dcb072c1c4a4ae3",
+      "trace": "c5365504529f00c49d142bc52fa93be216b9f126d0d4ebbfd697347f264671e6",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e035",
+      "state": "a7238facfdff29124305c5be4b2979e0dd56fb53aa7d2a703904a5b2fee9601d",
+      "obs": "31cfab43c420b84b9d07e8a3903cb016972323d5eb7cf26a3d498185df4418fa",
+      "trace": "0c3b00c798c18340b22f5e382f85971838976224d2568f48dd2dedcc84d681e5",
+      "steps": 196,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e036",
+      "state": "f24cc47b571058e41d5962625453cb0033aa041c9597a7355d27771f4bbb85a6",
+      "obs": "043015391daa8b5ccc16755be6e11aceefa08e84d3162c29901670162e9d9d5a",
+      "trace": "b24bc9fc012f66913c311d8a49d590764a1751f0d374a278d03ca5866440cd24",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e037",
+      "state": "83b3459613e796fdcdce97a98cc904636b70e983c367b8f6e9d99880167b6003",
+      "obs": "73327994451fc891deeb4caf90e8beac7c128f7e3be531f4c9f137d05f8a2fdb",
+      "trace": "75669850e8d65c24419c19f21cb87f4a1b4e8161fc9b811846a2f1318b014382",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e038",
+      "state": "5b87f8233f2a90f7df82a59b76388edd8178a139b13e282b695b24e7b1998948",
+      "obs": "ec1c3b004996f1c969a953df93e80e01bf662ab11850f5f00e50d7a790acd553",
+      "trace": "bf0a3f2b2762f59f2c016712fcffe2b4fd5e2f0433e75c98f3e01af3505850c4",
+      "steps": 198,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e039",
+      "state": "20be1f17ff694fcfdb8308ffd11410850a57da98cd59df52ed1f499a94e52d56",
+      "obs": "cec9f07fd789512655d7a9fd8a02b8932815cf3946e467b06d0df5c949b35609",
+      "trace": "11036bf1dae9679c9144ffbf5146d1a2080b352d0fcaa0657e3e91e9bcd39611",
+      "steps": 188,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e040",
+      "state": "493a22fdcd25240861124092d8546ad413a25b1ce25ea6fd54ff2a0a84b24556",
+      "obs": "177d4049c3856109be09dbf2db2b103e3270f9ec483d8c0f12ef9a8cfd198862",
+      "trace": "559aeefea19abe61b704e1e3fdc8cb0ce85f930d75098d7ec85db4bc46fda4a2",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e041",
+      "state": "9c50f85d3dad92653245505cf965992593d2ee45b897c2ed812c1f80857803bf",
+      "obs": "41023c4b2790cb95ca2616d9f3798a133add9c99ad67848329d8db8d98864eee",
+      "trace": "eda675a36cdf1744864f7edbd78b9210cda62355fd45fc368ea823f5b555d51b",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e042",
+      "state": "1c752bed5941b93afcc683be399eddda2ce8b861685f6d1d849d680d69dcb504",
+      "obs": "15a0738f68612ed0e69d592da227b550b2caff4f17f349e3ad78d724b72a6c0f",
+      "trace": "f370c311e8e8be539ecf0009070c31fcc92aa3e87051691da6c6b0b9ad3bc0b0",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e043",
+      "state": "7159279671f11c14a72b5b529afdbb8858120e0ac786ed2ef6482d697bc7ccb5",
+      "obs": "28e71ba12db885d2c6cca76dd7795b2c2bba4eede2eea0264a044f59c8f1d2c5",
+      "trace": "3b3170e45822b25add8db5af8fcd691f6e8f0a987fb437fcc90a6d0b7f70f3f3",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e044",
+      "state": "3216aafae2d386eb58eca97b8b51ad5d23c963ba84063ed6c0ba68623987b371",
+      "obs": "f554aa5a1d085b6a987ce57952d7d2334a8c26ba502288f0f98257ce5b6cfc52",
+      "trace": "84707fa5d952d302696ea268ee0b42a0ba5da54554886395949f6afa44022214",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e045",
+      "state": "d12e3368e6ad9301b7d632429171be9b23b9fe1b1ab7b9062159ffe46060f664",
+      "obs": "96a9c7bda5b92a70fba55ab4ec9d965708f47e944055088722ff73213c0fd155",
+      "trace": "ba4131b95317fe0da8b8c9bd056caa8374a0c65d511f5af101573ca366781772",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e046",
+      "state": "5b09daab114e4d3af5d84965400e51bb5e493a6b9ce78c8d04d12f7bb1bfabff",
+      "obs": "4976b17db2ccfe8636480b11074a5a988996cb63862159804decea991d36eb55",
+      "trace": "c27e007d7dfdb94171c7c7ae6f88ad71ea735099066a0de8bc71f5a300ab6597",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e047",
+      "state": "eaaf7fd0994b7998df04e31ee01d27dc01a586bc5f6ef0f65480cf20c9afb1c9",
+      "obs": "1bf18ebce2c0f13c4f80b921503670de9f7e528059e06b6082498b6a10c29f26",
+      "trace": "40da832cca0f6c181a144a34e9bfb056e1ec5265694acaee0775641cc7e50bf6",
+      "steps": 200,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e048",
+      "state": "c08b9f27005bfbc13c50875b0b17884fe186bf3cde0d95be7a5e2b801c04a652",
+      "obs": "0490df0a2254731a7ab3903ac0327cfa32179e10227565627a8e4f365a773d8e",
+      "trace": "caedc59d2d68198be97c1a02326b08c609b45b9d9a683030562a457730fcdcbe",
+      "steps": 196,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t04-e049",
+      "state": "c6a4a780eee1b9319e2bfea84e870963dfcd46d0eb1c1f0c1aa822a7cbf81d62",
+      "obs": "c3537a5c5d1d11f22a4d3b35ba90a3e8be41f5bf7cb3a9bc7ea97ac723445158",
+      "trace": "1ecf1a49bb33cc79325689b87b1879e4a17bb56c1c21e7d9fd04a8871b7ed252",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e000",
+      "state": "63f019944e240d60a5770936f1eaa3853e38bbfeb1c26c987826fb004ed4346c",
+      "obs": "61ae2319bc7017e45602e804598b4599db217243c41e992498cd4cf7c6fbb76b",
+      "trace": "5e77c06d692d8cea73de704dbd8b9206fabbba89beef145ade981c82e8d8f9e0",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e001",
+      "state": "7e74f7975ea3899ecb94c8bee1f302127d74c600d13393826d7537db89bf9cc1",
+      "obs": "ee28c5e96877b07d67ee5130a4185a820b47694796b3a72e10cb2d44eccc941e",
+      "trace": "afc8ba105c09dd8e694a1665c4d5e006fde26284daf8342c46f35a2ebc70f2f7",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e002",
+      "state": "56ae454858e60cf316c3e75237109ba85d8808ab2ef57108c3f9b96c1e839ff3",
+      "obs": "90882009b41a5ef8e0a37159fee9fd7587ea8c2a2357db2c29badb1d99837901",
+      "trace": "01eceec721e6a7670ad15fc40edf0743e86e818fb38df4e070d9e80a7eb672b1",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e003",
+      "state": "316d2aba39523fa1219e5fd61ee263535f5d42fa5b34541af5397ddbb4de0f9f",
+      "obs": "d6283aa898b65813cb1bb07232d8900f406e5f9f1eb3d8347a0db9fa45717f94",
+      "trace": "89dc49fb5e15072b5e01d888bf6407c4a67adfd8d7db38c82880dce4d7a23442",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e004",
+      "state": "b41c19206da1db4e005476e6a4c4e077a5511aaa69cf52614dc483a9bd53773c",
+      "obs": "055eeb7dc4fdd541f0d72ebc0187407b5d0ba215c17864e70e2d8ff4297f9b6c",
+      "trace": "9196697c9ce9fe0feca5ff3489afa20ea33eb73a9f9e1a6add9203cc2ef747de",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e005",
+      "state": "8a66e26dcb5684fb06268d8558ec89cb48b496d3ba03c491d620ac3d37bba6ba",
+      "obs": "67331e361f9de033ca7162336635feecb6d38979680223e4f4572c8ebca7a3aa",
+      "trace": "59dafe4306a3cdbaab1e312dc48e84e35b049b035d35ebd30e29543251fb0c09",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e006",
+      "state": "a9b966c9cf9cc8d424d7ae20f2e72e57c828aef13f172c2643fa7f7d3b194181",
+      "obs": "eb06620f0911bf03d5435cb6bb0dc134a971927f01a4f0e5e4e6175592159f31",
+      "trace": "8e14da403e5bb6c40747f02d8795739baf14001376d727939c965cef88ef7ede",
+      "steps": 149,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e007",
+      "state": "987aabd844775a9b57c09e65ce787dcc8b38ef6f8b0c5565dbd48c83ba6ced2f",
+      "obs": "cd56190a84a51e880ad8559baaed7f54bf6c7d7fb820ea0d8b8f7d803a78a325",
+      "trace": "62566eb28293040e60092158a61a254bf92f2f6f43bfce1e593f7d04d1788a9a",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e008",
+      "state": "d6c4a596a6f3f6e5bb1b2366f1a4598afaca8d263b0a4e50652479a1ee117ed7",
+      "obs": "ae574e5c29f6fd885d3c1885498d603b1fd2ce8a2c6d28505b557d4a58d12a86",
+      "trace": "f4287806516faed18144d86132b353238112213ad34b5dad53c017ca7fb9cb16",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e009",
+      "state": "b97e853cb653df09c54d36b06bd56c40dff4222ea2f6c4a01d6847e1a9b607eb",
+      "obs": "4419d0573ca36469f20d81cda329b80653d9569a34492db293d34861a7a4ca0a",
+      "trace": "3ada3b474ebc35d822451d728e28c41cee1159ed41485264f7020da232685414",
+      "steps": 153,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e010",
+      "state": "bfaff55ad30b79eb4f16c1791d3353527b55561b017b783ffc10277aa26494e0",
+      "obs": "ab98a5eb27c37a1b24e3ffd0312a01219eb3b7e9b0d401c8b74cac2ecda27d77",
+      "trace": "d2889d21c2fde19c7d2bad059ac9e37a08f0ecb62fd20670630acaa8ce185e4c",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e011",
+      "state": "ff39aa05adeb3467ae4e7003d9b14f9f9d307101ecb6ef43d415020975ee3ba8",
+      "obs": "a96482d31b5e26360951228531fd233ef4efc671ebdfd4b755dd078b01c7b7d5",
+      "trace": "6c6c6a3a7094b0b6c99c5d5c0a312598f2efb6174c56b58851a6241ad3fb7bbc",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e012",
+      "state": "1035069b81bb91a6134b4ca623b29076df3a99387db6110fabbe0b7aa70d5437",
+      "obs": "f594f495b7a2eace7008045b77a5e98d9cac3ec5626d192c81611a3fab489954",
+      "trace": "1b93a9282d457b2ffa4d6b3a04df59dc4a02f29e072d920cfbcc2c4ded84a02d",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e013",
+      "state": "3731069406dc50d234dfc8e8cdff9b2a4e2e00970ebd0d000af7dea9884a4236",
+      "obs": "f22bb5bb4ca80b50d5a046120b8a4fbc254439bd102b3064421f67024d4a1595",
+      "trace": "8d8d5dbf3418bbc805db0db703080019f7766ef063e9427838931caff4bf0926",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e014",
+      "state": "a5932cf3fc7c1839b68d324f8e724108874c30a15b7936c821543aaff18663a6",
+      "obs": "436977ed3a0ccb961fec495103cfeae16d5448db90399cde45eeb99d0a49a325",
+      "trace": "51b98c376f2eb0fcd2c97ba0b870d118c9293a9adb6facab25f7cd82dcea1752",
+      "steps": 155,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e015",
+      "state": "a4deab6566eeb86430ab9f1e5f4f8167ab666fecaf318188b9ce5f5d15999921",
+      "obs": "0ffe4af380639da5f7a3e7217897c791d92b53f632e04108cd57870980e8f6ca",
+      "trace": "bbf88da540ab89cdf0c6a5ebe9e52d2cccdd5f683b5374251747bf05494b20a7",
+      "steps": 155,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e016",
+      "state": "7230223d3b36c289be0dc4cfbfe916bfe65e2b20c4755b123504b97f9db19e76",
+      "obs": "b02ec36c824ddd038f11b7dfee1e73b1d7fc9917f9ea482c11c38f81e23e43ac",
+      "trace": "ed0c8c20da5e5b13aa8e2b23279a693c43fcf5de6a198594af6f1858b5cdca19",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e017",
+      "state": "6fd8ad771d6691f57d4512a8036552c7b7f13cc92730d96e1fe04cf10f19f622",
+      "obs": "de2515921770f19e50d11217ad30b841675f7aa0da9e9c227e71738ce9c2b2de",
+      "trace": "f11714bb2e875823596b8c8a2f156df48c940b4ec4d7510616f95f319545ebff",
+      "steps": 148,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e018",
+      "state": "bae20d83cc8f5698c74606627590ca7a468ddfcefb40d2b14e88f856ead59dac",
+      "obs": "685d1c7d203bff52c87126a526d9d43dcd75473d8ae4bba6e94227e08602c9c9",
+      "trace": "f0d962f661f139a2a31b97929085ca1c043769fad9b4fa11ef918c154cc4d891",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e019",
+      "state": "abdc5421f4dbbe198b856e56c8808bb94de1984fbc206990666daac8c48b94f9",
+      "obs": "c452ecae2bad3974b19f30593ab93a398128b63322a369afc10447722808c0ae",
+      "trace": "76b89125070d26105de7ea415439098cdb8f7c34e9fa05182a6cbdd988a2e2d8",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e020",
+      "state": "7a3297ec1b170ec45b15af3de0e9ea7980bc479cc017842d7e5d66b3362b2134",
+      "obs": "f4b685c96bbfa230dd0726ce9c79ac43e7b5e83b89f0a66134718a37ef3ba31c",
+      "trace": "57e84a061cef90f2560bde59979723ecd2a94f5716e5628f112ad705f2b4c4aa",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e021",
+      "state": "87f12a540d751c063931039d6c667170d2175b401711b1dafd44f04a4cce37fb",
+      "obs": "ee47958bd98f7571801e14a1684ceabf2b3a90e7d12e50a85c0ab9749a4a4b7c",
+      "trace": "34808a6a236f8dd88a7db29fc8a11443cc585dd3b5c7c8d1449c7d2ac1ae818d",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e022",
+      "state": "ee8e4157331954c562a92ace1d7af51fb0099876a4eaa5ff8926374864c8164f",
+      "obs": "d376a51da8d77ed1f0af58cbef1f3955a4236ad64dddb09f4387d60f7a71ef04",
+      "trace": "ca27aff152478257cb8a32e292e3ce5a6e2b08f418e16361c371433ddaa8b8e4",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e023",
+      "state": "bbef69f5116f7dfa488cfd39df356f328a5ba440318fcbbaf9e3ae64a27fe76f",
+      "obs": "f48a52685bd7ffe6efe8a59ae1dbbcf786e34067ff29c2f1fb802d169e9faa05",
+      "trace": "3d80133edfb363e11e2e229a62caba57d0727bfa410990be281ee5b47f58f9ec",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e024",
+      "state": "8999f5cec79ff0e9ea8952dd394f2d21a9f8b9f2243f389090d970761ba500ce",
+      "obs": "f6babafcb6656d8b05d597fe33a6d7161f8c90a8a270ffca184dd486f501a7f2",
+      "trace": "3441cf6eed4b9db67405d76e719e67db90df4e811d08e6358595e93a9d9f1136",
+      "steps": 150,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e025",
+      "state": "d8d91e52f2e9ca98ebb9fd1b3b7978404fb3bdfad0308e35a45cfa59808e184b",
+      "obs": "63cb5e1b7e49d8714c97a60946ba27a9d2e0a69e4f367613892ce9596ec4f815",
+      "trace": "020714cd21d7ddfdc6a0fd9f9a06dbcb7866964762c4f3d20fb34b5c15d41f16",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e026",
+      "state": "641c9a051b6e04f34c64fbdfa8f3a9f26f1a88d2f0bd175c75f9e0065ae40258",
+      "obs": "931d5ee2a64d3aca73d2c407cfc3ddca80348e3fe5a0ff1f3924218b80ba18ca",
+      "trace": "e5b583f272eca2a99c2ecd3b16b0a39ae0bf2d1461a59868b206ed4d24481292",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e027",
+      "state": "36966af29d69349d848a32aa0591e7740293629fed04712075b4169eadda314c",
+      "obs": "effc4c15e273c053435d623f16bbe15eb963593b39f2183f6c618b6bbeb4a4e5",
+      "trace": "cada6cea4823fa0bd17b09d398354bb0e371dc42f148326b9dc70fe6179ca789",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e028",
+      "state": "128214cd1fbbedd86b42babf956c09b574fcd7954fcf00e0b0d3842cfe385d31",
+      "obs": "e00f0ca98a4b2bdc498f60bccf1154a87b30dec10dfbfbff446fddbabab23880",
+      "trace": "890407e0de331679fed84cb5a2fcbf97f5c1503a2c1555419f33858fd96bcb50",
+      "steps": 150,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e029",
+      "state": "07d76b98db72ec16f25ac6ae0bb5be5c828d8b744e208014233e5130dcf74133",
+      "obs": "d5efe8191673d6a22c00d3c5b1bab5102c342764df0a121dc8af1fd514f2dde0",
+      "trace": "24a6f5570253cb5f8b6c39786d4a3a7b091a002322924374cb00cb6c087e0a2d",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e030",
+      "state": "64154536615a439824870c8cf64e89398b68ef06f23a5fd4a530e65cb8cfb0b0",
+      "obs": "83cebfe964721daf8f8adb33a6612a9fb3adf8709fecba47336de5923e649686",
+      "trace": "bbeb483186fe9c49decc803c8579d64f664818accd5f6d229c8c362a07cfb119",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e031",
+      "state": "b35f68c7d99cca813baf26e7221b52e2797fec4bcbcedfcf6ac8951171ccf6f2",
+      "obs": "68595e1a3446b7e0071baa23c46d4dc43bd3463eda63e8f7553932eeca3dea5d",
+      "trace": "6646b9a9e0df29d4644dc60436718a014e6df950df2fbc1a357429b92a0835df",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e032",
+      "state": "ccc7916734b145dde26e79cf75c17eacad1a5dcb831623fac7c9c95100413aba",
+      "obs": "c3276d93d82e2c4a9de817e56973db18803ef1745b9e901df56fe8c36e328a9a",
+      "trace": "a181a37cb2fee36eebd7a40b85fba4f1c2a43003dd3e3556ee5b8f50e90f3a97",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e033",
+      "state": "88307025691a0e638e62ea5ddab825e8cab81602cfb015f7c2a0dec2e5357899",
+      "obs": "ba81b35b8fd80faa7012f958676c05dafd729c857bcd1665e455771882550aef",
+      "trace": "568253930354dafab59a8ec6669b89e27067da63f2eabc90f93e11b8f2b5e1e2",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e034",
+      "state": "376b74124fdf64c56fe887e1da504a380f66cf19a34a53d8d88d3c3a96a0adc9",
+      "obs": "31a1cc2af2619a65259e7742cb559ae35768b43c1fccd20cce352203401fd5d5",
+      "trace": "864b997af1e3f8fdd9131bef9b5b6dfaafc8371c9b9494791c3aa9ea50d98480",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e035",
+      "state": "f70104a9c4cc3671c4d82c9d580aaae2523f99eccd4d2c5a16862d554e5c2dc9",
+      "obs": "503f18f31eecb3139573d157a45d9a973c92e2a223a310b9079e81b46a290a64",
+      "trace": "b57718c69be6c0c065bdc25daf0cbd06fadfcb168ef78b66f97af9bf24f3381d",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e036",
+      "state": "6751c83b8ee7c3018d678f8e9f0aa264fc34139441b7a5510d6704e48552e9f5",
+      "obs": "1ab3eee7bfabd1e7c3ff3f6979b1924fd38bd17ba16e3ca30e728b48841f2bde",
+      "trace": "12ce4cbeb4047f79a5f7e957874213124e66b6799fd5b43ede92482916342f35",
+      "steps": 150,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e037",
+      "state": "a14d4912b8b4fa61d5e73b2e2283556e335f03e7cbb03cad3b54625fc931e37a",
+      "obs": "43c5199d7a007af0247b716b48124ae3661af67546f573f592c5f6554bc257ac",
+      "trace": "00c35a9ac458343679466ace27126f148b5ab15f123f5cf5eede8f362ad3c6e6",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e038",
+      "state": "31c8df345a5636602d00e3f3b2c307ea7be2b8ef9eccea68336b7563495651fb",
+      "obs": "2f5b07ad160fed5e2b05cb47814df8a1b578bc22b8fdb1f443c9e1229d3e73c6",
+      "trace": "0305259538fdad6288c7a87b75e8c3d3291036c2b69b3e7c41704d7263608a01",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e039",
+      "state": "887a4032d21b66f49f5b80ec84abfaf391ea123f1148bb1cbf585661ac122e78",
+      "obs": "3e320a67fb04176a648f9902a00913c45f384558760aca75856ca9f5aa165791",
+      "trace": "9fff88c955738111c18cfa2e03e0cba9afacfced79eddbe34217730875c0ee46",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e040",
+      "state": "fce301f2427b1a80b3fa2e9024076abe5552eb66a87bb1dd097adfd36f2b7383",
+      "obs": "84cd42a998fbe5e9f5e30446d2d2f5046da8c7fca30a951b41cbab2eb0fc1e08",
+      "trace": "2009779a3e93ba8f7ef6bf6459bfe55131207f63769dead5593f334ee8016ec2",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e041",
+      "state": "00a6f816c49d836808e36e55ba2a81999288d8c9dd92542b3712debbf58cf465",
+      "obs": "9b895e515cfc6122df0d5274b85efdcea9a7d1576062dc785b269b54ea5e6fc5",
+      "trace": "1a35ad814ba97fe1de2215a47e843f9eb278fdeee2e36beefca3d10fb1724654",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e042",
+      "state": "3b3246e993c93cdffc20a60bd2d13d3adaaf4cd403a61c836b079a556af36882",
+      "obs": "2fc9abe40b3bfd418f5852abb136e526b749ae784f19a1cb336bcc681d695118",
+      "trace": "8b42d313fa53c887d0c5348d6afe568c939eded026c2c1cae9d9630f0befac9d",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e043",
+      "state": "9333835594cdf874264aba8d7a9d4ae9a6844a166484ea16b34112106b86c163",
+      "obs": "61bed5e3fdf636943b8b6aec7b4ffbc0a59557b46257883395f7ff2e4341fee7",
+      "trace": "8782f701bf8646cbdf7cc5ed609916e33ad0fea806d74e320025bc28936e99a9",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e044",
+      "state": "84677af495fb719d06a2d6d35226638c380f8f3f5eb0a1a234763bc991322087",
+      "obs": "f6659b5af5e6d42f2af776809f233d538e46ab99979c1d42956a335e4a8a9eff",
+      "trace": "ee16acea0e128e5fa62657b9de4b6d7e4b9b4b3bb32f6da7e14fadd2b8dc5921",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e045",
+      "state": "c42d0bcb3d42923d97b8f0d3b182fa4c58f251b688e78502491f9abdbecc24a0",
+      "obs": "fd727cebcebd89f47abfa3b44278a516efa53295fe28277ddb72cd9a0cae5418",
+      "trace": "3918b737433f275cfbcfb4d6d7340a3b523911af43a4ced36cae0e0e0f9a529c",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e046",
+      "state": "e7a51f3e006d762b755017f9ec395ebb9b272e716d811f5f4e22980251ce9e0f",
+      "obs": "02468b057cbf7e7690c2ae5399294d1d97022739b6f7b560a2a3a9b87adfde6d",
+      "trace": "1145710cc623a955ae0d86e4fed93d542591dd998b370a7f330443147c7b86ba",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e047",
+      "state": "29a92c0348dee75c131fa0beb9c77611224fdaf778c2e18af95b88cb0b9ce57f",
+      "obs": "77e45b3b16d9e11c73e468ff4ea2b896455e1297f1be7e1ec12769e4af027a22",
+      "trace": "54f34ff84eafac2e9091dfb69fa8c88c87e96afd1447fd9de2cf7c355c0f093d",
+      "steps": 151,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e048",
+      "state": "351c182d153de42923ed58162f88a7c2e90587a54073fdda3fda66e1cb7d0903",
+      "obs": "4c0995ad12ea08c247928286deb22ef7d31a3308e0552583f88ba355453ccbe1",
+      "trace": "f7ad0282b6d7ec4ab0efe1496929db27cc82a7c6cc2c14db4d6a0952a6ff352f",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t05-e049",
+      "state": "8cdf5e442c27c558616896aeee60f5b45b8e965e7e732fddc02e6b29ea7faa49",
+      "obs": "78e01906bb02375c41fc2cedd10df87ca68df5a0c41d73276a5d9160e8fdfb75",
+      "trace": "50155f3035b367d51f6e89bd0f5d2e7f859a361bf9e70fcc0139506fc7cdb068",
+      "steps": 150,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e000",
+      "state": "d81530779b15be6bdfe4935a7a802102e3e3883823b29fefd40a2131e50fd515",
+      "obs": "0958ace75bc38875f5c4e5724cc962b6ce66b731aa3b372448c22dee65c19cd3",
+      "trace": "5b34687c2088b5e690d12099bd954e9bace65b17ba2ffe064c3ff20ed0696af1",
+      "steps": 161,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e001",
+      "state": "1f2318d9cbd670217d18ba98020fb95f9969550b5cb30709224eb6f2d08319cf",
+      "obs": "774be56b712234f873be04497269609fe98c3450a448add168544850ee8066d5",
+      "trace": "2d7d2f08fd9c55af53a0c97c9e9fde5a651337c06feb316ae2c8bc4c66d6c39c",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e002",
+      "state": "f6387456ce397a4ffbd6700d00f37cf068df8df4c085350ecd576be0c06fe838",
+      "obs": "095942f314d77d5416d202467c5581649f513e767a2b692aaed0ba146a48ba57",
+      "trace": "fd1d94f90e781f50434f1a38ab446d4befbe3c3425884ff726feb8a43300684a",
+      "steps": 163,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e003",
+      "state": "d19a9fb4d0ecb282facdf60aeb779a54566f6650fa8886721c253c21e5b4411c",
+      "obs": "15b4e1270d9f96dd858f44848128d897bde687b1e0221fa409881befbefff524",
+      "trace": "119af469d9a4455bb7a99eddd3f2e301c21591b3caae201e1405e46e01dea2c7",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e004",
+      "state": "62a70d2032d8d785b0a4afedbfce1abf35ff393e9d918b5aace7a41ab50ba13d",
+      "obs": "9cf2a464ca0348be52eeba5ceb20c02a4851b0d8cf3b521d9cdb0ef3bed50038",
+      "trace": "171ee5acc73289af4beef9b382d9d7bee902496f655870ee1b235b9c455192f9",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e005",
+      "state": "5a499b730ad51bec1d7a79a787b43dd62eb4c99b34d13f92a74cafebf7b6f9de",
+      "obs": "713d0746e60e785bc1606e49b127ebc212e12729cdbbd8cc1488843856339a67",
+      "trace": "cc74f73d5c37e04b9bb0ebe451954813d14de2994560da756226891e5c4f408e",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e006",
+      "state": "9fe1e2e5914a33d82379a012d69199ead3e5a7248d4ca37da81786863dbc643d",
+      "obs": "6f0cf2b6b7f770d38db0c73fc7b317ae40d7f3e621825b72c742959810e1692e",
+      "trace": "e6c01265a6a67301110e50a46485b8b522b75d95b0ec1544b61556a59b3bbf16",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e007",
+      "state": "f0dc954a7059fa3185a63ea648be5fa5fac395b27f135e0771adc594f837b49c",
+      "obs": "cb978fc802f163b6a48f3dd8c1c68329fa4b2460caa8a62f90ea4d15bcb3c285",
+      "trace": "c12fecdf0d25fbe7529e772026cc576f5dc4c189b84372c878432e998b2e1ad4",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e008",
+      "state": "949373f1f909d26e57ace693cadbd21aa658d89546cf2f4ded0fd3e17a4606ac",
+      "obs": "4bff83c32c72c736563d378dcfc1d42901b9915d101f8c3dc6794bf446c64749",
+      "trace": "22bca7a7f8cb31548fae47dd9c8a3a9c4cba907c6d7ea987f612decf28e06efc",
+      "steps": 166,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e009",
+      "state": "0ffc5da6f449cc4be5f2d6fbe4ea569c870e80a127d9aef2bced08e1407e4b5f",
+      "obs": "3f6cf131b0b155b644ba161144a6acdb230e13e0dea5bbe251629106af5af2c9",
+      "trace": "2c688e8099cbed856b46a113a9915d5f3620a9c140b08538141bde1f65771817",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e010",
+      "state": "eaf7293a6bf87fbf51f658f8b9f3041bb271b943e2b32b84852f939acb653f15",
+      "obs": "1b27414189e4a32f6af7a229fa3fca9b05e2a3654a2ec23b0ece9a50b888a498",
+      "trace": "aa27cda0c9cd974bd4c672ec82b25dd849b6975a06707e2f02f2dd8f319c8746",
+      "steps": 165,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e011",
+      "state": "086d92098f70b4304ee849a551a8841bc5540af72329890224b8c9d7eb4269aa",
+      "obs": "1094a999990a92b28a2b3bad1817f07579af6bb8c1ec0b2eeffa49524e9c1c96",
+      "trace": "ae7475899833194e6ddb066341e0ba9a38e680b6c2331c5b763f338e5fa6bf76",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e012",
+      "state": "6d69d364b3ba6a780de6a6b553be102a7076031abb03b27e25d10867efcaa40a",
+      "obs": "3fa3d248ed0b6065da35e3019c7429bfa810505a19f4e6f6aec3463182c15a77",
+      "trace": "0ae9b8faa81420cec85b3299412cd2d8efa9e0869980b130492b4d9e6887b1c6",
+      "steps": 160,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e013",
+      "state": "5b5f5be6756670be320c90d8ddc74a90debb4c433c896028bac1169196d00f26",
+      "obs": "9ef9559c1ae0da4b0871657a409c087abe963887fa2adcc69bf0d81ee20d9739",
+      "trace": "4bb011926251388974374ccddc4a6b99e93eec64a4f9adf516588504bb9dc220",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e014",
+      "state": "42f14bceb4a4442495e345b5e2cae5a449eaa30105c546c8349a09bbba379d34",
+      "obs": "6d176a26bfa94e22c7b8f267e9fac19b75f3a69b76135a254a9667d7d6d36923",
+      "trace": "7836fa5c2529fad5b94ae9338c2ec7ff75b947c9560e03ad4142ab1af9820057",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e015",
+      "state": "5ac177ae8b3d5faae0f96018f1a10c896aa28c50cf164f892a63ace956e84d67",
+      "obs": "4961b4ee987f1394672b9dd2e25496048da777f851cc863c5817a3dbd9109f1d",
+      "trace": "c1462e0333161a80b50be702704af5bf76962a65570e99890196d088587cb17b",
+      "steps": 162,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e016",
+      "state": "2d63eeddc4973f63b27ea3eedb94aeb27091ca0ffca689f19f33f469304ff547",
+      "obs": "2eb67b696221f012951fa4fe329b23e12bbaae5c38293f15f0b3590b74696652",
+      "trace": "b4da007420105e14b201fb4ff69ff02b247dae1d8044416629c7ef288a056a9a",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e017",
+      "state": "cc6c84732e3358311f9cfb008badb2e680c95edae0258090dc72ca95c7ecc6d8",
+      "obs": "1e6098f400a43977ca92290f4475b089fc51cd13366dc8ea5b9289d23594208b",
+      "trace": "292f7fc272f2b9e946eb89c0c8c0cfb4e5b7c4f7fb1491fd9f9c858545ea99d6",
+      "steps": 150,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e018",
+      "state": "cd32e37a9f4452ae643216373cd731097bb26b2de5b4179c598f449dffe7883c",
+      "obs": "d57f066d480df08dd38beee88d92ad18d5d274ef277feeb71504d87a47277625",
+      "trace": "c52212c49dbd5e06b4794b5df1da913381f51a46968584bb89e531b145c3dae1",
+      "steps": 153,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e019",
+      "state": "83c492e3e060153644099b67cfed0ea3ba076f44b5c1d483cbe93efe90266de7",
+      "obs": "75925c4d9e9ce5003409af30f25e4404753bb19f4947ab9267b8e457209a4795",
+      "trace": "4b78017c9c9d438086f58b103e44e71733bd155fca8c381fcee95d59f64677ff",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e020",
+      "state": "23c3cb4dbeceecf92d8d82905228c346e4b0ce5fad6d11f08a0686fb85522a13",
+      "obs": "21783ed9e616f25ac5e5a91a46041c5a026963f46ecb1f436e457aa91f48bc35",
+      "trace": "f8de03320debf1d466d3fee8205283d0c31deb356781cf32b99a20b7eee1b194",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e021",
+      "state": "37374a758b8fe00057b18c282c0e94194cec7b1a2bc416563b17b5bb65f390dc",
+      "obs": "4bf769620fa158a97ffdad9de13a316f8bbdb90c07bb446c09bae82247e72ebf",
+      "trace": "25f842b0853cf4eeb719e9b01dd623e589d3c576dfe9f03750641f66fcebbd83",
+      "steps": 166,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e022",
+      "state": "9394427a6abc248436e265d430b257d6d6a812904e6cf5101d21a90694a3f052",
+      "obs": "72b84dc7159551b2c1d64bbc39b06383c38dd47052cee576d9ef4ecec44cdf7d",
+      "trace": "2c6e7c71a0729f449359f12d414bd7532657afcae4f49620f80bf3fd987360ed",
+      "steps": 161,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e023",
+      "state": "fea11f92c738a7c7314fd30344e0b8232d2e12c218a1864a26d47c6b81f16dc4",
+      "obs": "26a40580c4212f67ea8a704eab22df2d4e1979590b7d292590d8cbfcb3bfe9cf",
+      "trace": "30b03b0f9975ab6436c8049d675ebf45c5ee96af56a728acbf8395b52c06d4bb",
+      "steps": 165,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e024",
+      "state": "0e049e58bca8daf06ea4d88e13b2c2733c2c4444894717ecba36cfa5d1fa0d12",
+      "obs": "afb93d5577191012ba275e26b2c08c67efbcfd752bbc94b90e4d5bbbe0ad645f",
+      "trace": "ebec5a32fae3102901862e8712e3145c1bcde435ef4368a7117f6b90165cdfd1",
+      "steps": 160,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e025",
+      "state": "e122617d9fa3be784e0ca60cb2e0a6d375b6a5ea54b59c7535b8d8570c5c97e4",
+      "obs": "3bf767d124d953422c8496c17437e414cbbca68cbfee2da3aa24b8feef22ff04",
+      "trace": "e1fa263b7b3ed38daf76af3984d0955a167a6e40bde329c2bdb81e68935bc6c4",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e026",
+      "state": "5dcdcf0d1d2ac2bfafb4f0f83366b5d3d358136a224843d8ec54d3d8d4c84945",
+      "obs": "4605bdb2cada4c81069611e0e593e8548b0404202c9d1f3299a599fb4cc7ef85",
+      "trace": "4a22c42d917d33e93305f682148dda6850c1da89f4aaba1286f05097179fa3e0",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e027",
+      "state": "c43a42745192e830675e6248a2e5153319513279add1be7f67a605059e505794",
+      "obs": "a14e56b294c0afe632a985b89d84f2f87ea918a77f2e2909ffcd2460fb810bdb",
+      "trace": "4a04c6e50bb8a4d14aef393941a1c40b0f424ecf8a4c3b74ace43d6270432b9a",
+      "steps": 192,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e028",
+      "state": "cb9b814a7a6b13be388f54eddef7bf1ad500f6f3c7f40a3340fafe1189865d32",
+      "obs": "c53059b3eae07c7db4d39a3bbb28a29df128ce38b0d48832bd6ec25487354c10",
+      "trace": "fab15039940dfeb14fccf91736f8025f224ff39d25495e6e581353b9d47bae7d",
+      "steps": 189,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e029",
+      "state": "11724f9c314c93c6eda96cfa722793277ecc7da9251f709a052035e672d26130",
+      "obs": "a8535d59a36a975ca7a62b7f76c737379e0c6323609ab7b5c02fb4e8521ea842",
+      "trace": "1a8cfa71324363bfc1fd379af9571967320366d952a20a812759992970063fa4",
+      "steps": 154,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e030",
+      "state": "c47e7ade03860cb5bf009d563ff70af43d1415fbd3d34b05f770f719b2dc3c9b",
+      "obs": "2328afaf7091a6fca945762cbbedaa9f2cefce20bc78edb72f934e132a5614d8",
+      "trace": "c4dda905c4971c7fba07bbea5fdc878685c644d2ce557299f8839d1aba29dc0a",
+      "steps": 157,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e031",
+      "state": "6ad396a15dda3ae18c29134e0f4dea11f92a2176292d9826050a957d0028dd74",
+      "obs": "692de110447754aeb92881d8b7932bcf1fc1f250342ab4afcc8912c6b58aed8f",
+      "trace": "cf28054503c21360857cc4deb9fbaeb198401e84a31cabcebce23133de16e274",
+      "steps": 190,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e032",
+      "state": "c6bbb7ce6061546e8a21ed6abaced470e118caddbff73f431f2e8992992b8128",
+      "obs": "cecf04f56b9a536f13216de7a69e8c69920ef16937382b5e1ef41cb6346df7fb",
+      "trace": "5b7ae51e4e18155b9f0b7d4b38bd66dc8fe89c0b5ad449feaeeb5e93daf89d1e",
+      "steps": 194,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e033",
+      "state": "5677164d19f6dff7f4bec822888d089225c674da7991296d639f3013ed7cd295",
+      "obs": "b12f97005bf449a36814caa862f663f4a2f8c3f1f941719ecd6ae1c05d423483",
+      "trace": "fa54b79cf98c71f1665ddd361cedf15c1055085bd29f34828590d7fa2e76d987",
+      "steps": 157,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e034",
+      "state": "d77fb589b075a79e4988ca368c4b31a1611d129ec282fc2bf03e50dc909a92c3",
+      "obs": "e464f7936a470b6d37ebf436206ed8394b07e19e6372d971b53cb0ddb29d958d",
+      "trace": "edbab2efe37e1457b4f2b635bfc1616d8cb0adb8dd169e9ef8d00be3d35a2493",
+      "steps": 160,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e035",
+      "state": "0d4bb4a3c1075a5d853390878fbb07885c89f2a06277de6bdbf80e83010400d6",
+      "obs": "3fb3a641aef65beb0fc551be049fee0c88ea3af9238f06e694a22f953e32270e",
+      "trace": "efefefa18567a595248805facd0d7084f62f261cb30dd2cfb2097c42ebfa6ab4",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e036",
+      "state": "c9ac368b6f0df99a323ba4fa26c7791a4c5998413f01171c7725f436a6292897",
+      "obs": "8f8e06733376f19f96c14ec4ba57dba0d2c4f4355af5ccc5f3660cced3596627",
+      "trace": "b0ae331e133caf2daa12544bf7f94d8ddfb5d4a00e96404a80e2ca14203af825",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e037",
+      "state": "3f39880e9a2c7a1fb5ab8c5df91675362754b7cdba01380c08b4a0c7020f4e67",
+      "obs": "1a8efac97c82d1da72e107a826b8f01cba8ee410fe75fbafd87c471fcc2a0e63",
+      "trace": "26117978dcd7692a2a2414e014f3d75a1d61dd725ec9f864e571874895eaaf99",
+      "steps": 190,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e038",
+      "state": "34b2cae54e001a871920420ba5fc17ee9a3752786aead9e1354e0d15e91f8720",
+      "obs": "14e95a63146968ef8c8caa32aff2d8d6249ed2755e9d23d79e894342e23d8f02",
+      "trace": "bdeb10ed67c0dc6b0397dca7c5f94397801becbcc0fe941f3d7305bc98caf7db",
+      "steps": 157,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e039",
+      "state": "e04805de25e13d5031de0fb8dab7229412116df7ecfa8ac5b42fd5b6fa5aa7d2",
+      "obs": "4b24c1ef9d26b72b69f777b81a45e236e3f36f079169ce21ef8f759dd25fb3c6",
+      "trace": "aede1d54f1768e48b4b2613ce07e97e8314eda07b26419118b59cea1fd9a98a5",
+      "steps": 166,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e040",
+      "state": "4d8426e49ec428b97007d3aa28e663a133b3596c05bc190aa38f858ff9635de3",
+      "obs": "55d597f84adba6adb9fc0a74f1dc706e23dea68b1ff55cbfc04b9a4a176b35a6",
+      "trace": "81e650763e8680e0da63ce919848137604324dd8da3a39538106d2165c07b05c",
+      "steps": 189,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e041",
+      "state": "c4e1d2d630caf91ed514ed222e2278d882b2408a892c1d7ec27524684919143e",
+      "obs": "be3468fe1d4d634c83304c8209d3902ac534f3cad5fa25a68bd4b138cefa8566",
+      "trace": "c6b6bc5699f19750e6d882ecb30916cb1e018bc95f104d657f351a6d3f02e52d",
+      "steps": 161,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e042",
+      "state": "a29feaeb773e6670acd538d81283f59c64b18aec0ff8188abd9a960e160e546f",
+      "obs": "e89475a4e7fc48b836ebf6cbc4dc89fd12513377b7bea6b5c00858856613fe50",
+      "trace": "25f966294db9a009437e7cc983dd95b931076266d076fdb8b0d08b637fe0c6c7",
+      "steps": 156,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e043",
+      "state": "784d6b7f4af78c93684ec689685c4189cb8524c1dd7187a72d9e1f9d8a95ca32",
+      "obs": "b3081a4a0657abd66cb05a1cb5912466538aa53ca53cfa72706782bfd7582cc3",
+      "trace": "cf113e7a73c86ce4be5d57d46558d0de5738889f1bac49c84ca0d31f2f9b5ddf",
+      "steps": 189,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e044",
+      "state": "7e22fff4325587d5faa4fb37fd03299da778594382f3b45374672645ff0ec3a9",
+      "obs": "4d29819ae9e0d59fd809aedbe4a461f5ea51928941fa93aa611a6d655fc64e35",
+      "trace": "c224a39a03c8f7588ea31de516ecfb40be7a85882aca55e4f98b599c85ecf5bc",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e045",
+      "state": "1a69936d7667002d0f9639fc59707a6dd8a522a9d5d0fc6457165b8e4951e87d",
+      "obs": "6f2eec047f07507a27af32ff684461864afbb1934c3df705f84c189210983ce8",
+      "trace": "ca72bc8cfb4f9933ae5fb840c94baa93c5e0030ecd39553874eb6bae9dbdfb44",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e046",
+      "state": "f5e40a343e382819bf45003eebc2bb909ed5dc124e04a2f01515664a03f871e6",
+      "obs": "b2210dcf093af69df7bdd2b7cd8452752d33875ed98523b6cbc21e69b0b8fd1d",
+      "trace": "812774aaa448e86726ae3bc60c5ba25d93716af193aec6e99a48b37d853f82e5",
+      "steps": 164,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e047",
+      "state": "ff2ce0348bbfc80f7d09be07a05e9f04b11c41ba280d6f2587356b4434f23b95",
+      "obs": "5c852967691bcdf62d365358b01141e9a388c33d338fb610707058ee92e810dd",
+      "trace": "92ba4ae8c4982f2619b21d93b482213c29c149b928f0c6c05a91f4b9c0b77d04",
+      "steps": 153,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e048",
+      "state": "124743d27a771973786e97ccb89ce98d8554be780a10c6ad7faeb6150af09d79",
+      "obs": "d63485d9bcca240a5d6ca3dc32ed61652612bf1a39408be5c6db014a6576e862",
+      "trace": "2b38d4c63c1626842b7eba4a463a502dd6b4faa814a6933157bc0f3431ded949",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t06-e049",
+      "state": "3a892e49c8d9eed6572b7712beddd76effe0a27d65b6fb1572e40afe5e3bd0c0",
+      "obs": "1bf27a4d8d51f43b52634cb071d6b2ebd71482567abe1531afa1362371be0e8f",
+      "trace": "225abafc504fc389ec64fc9f91e62ab99b7eec19ba07c929947bc2b6a4138591",
+      "steps": 152,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e000",
+      "state": "501105aff4e1897d96cac0d0ee69fc702ad209e317511807e27df8b421ae1f2a",
+      "obs": "07a4a1047a9ff5ce88ab669cf11d97c37e9733ec39a765062cb79d17d5b52927",
+      "trace": "c40003f9fe3ab04f0c213ce5721f410e7d423b5009e1553043f9316b598a2b38",
+      "steps": 175,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e001",
+      "state": "9fb3287b9233e63f3c25de74a5c1697d6c3e3ce33d71da6cb975e98884df7b65",
+      "obs": "a6ff82d6cb34eb68d355b9de04a4b4dc8c9ee51a5f1879caf59f2e01233f5659",
+      "trace": "e4579b6428d202a7a391a5245df989328bc5e1bf3f86830813c14664971a6d12",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e002",
+      "state": "055ebb922514bbc2796db6201c2eb1f36c0f2dc6d3e906bdfed720d9d67f25e1",
+      "obs": "1b566654750e7ca07a114e93bd7a8fbadc45ad1e85edd7082be597df3dbb00ca",
+      "trace": "e8a5872fd7a79656c49bb95db7c901132a85183791731e32e9253f8ce203c65b",
+      "steps": 173,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e003",
+      "state": "fb10b9a998805283abff88cfd066b7f6b4130868e2b53e5f6def7247f72b6c5a",
+      "obs": "50baa3ae8d494207c6e3b863bb344ee497b562040e2964293d5cb93a491c302e",
+      "trace": "ffc6a7c54319b56ae0384607d475be25899af2246a36c4e6509182ad8334a4d1",
+      "steps": 179,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e004",
+      "state": "3caf9d7ec66e840dd915ee960dc5e226df2aee678fa087f77cac918e4169531e",
+      "obs": "e7a4b720f18bbdc735998123df5be116c9041b852404d43a4dc1de256d786e78",
+      "trace": "ce7e22740ae1529030bf4969239a42b3520810ecd696f68cd8434f19a7bbc83f",
+      "steps": 170,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e005",
+      "state": "b887ede88d157e4e55c6c31aa79eec7ea0c950034f6111fd9f619c423469d483",
+      "obs": "c87990cb6aa51ebabcc543d2078c4db7d1fdf002d4ccd1be06088cd0d7f55c12",
+      "trace": "6e16a1df16cf97854b996f0b2a4b839f7547b1ad86ae44001f35e457559c7caf",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e006",
+      "state": "583801d2f7fa2816c9b5a290cd4e954a88c7b5a43f9bc4c7735ba26633f7997d",
+      "obs": "199125ea55b02def976050fccce00f963fea4091d9297d4b08aed38ba69343b4",
+      "trace": "c98589a39fe159ffa9a1f59a4cb4047677f529ffeab505ae0c20c8f6a1ccd542",
+      "steps": 177,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e007",
+      "state": "7a2ae9fdc7b6512f45182c6c1eb0605cfc023075e306c0c5909078fe235db309",
+      "obs": "6f06201a18584a04897ee4b19d43018eefd7a70b074328f2a5ef9e1b61024c06",
+      "trace": "3133a90732ab1f8f43498d8e1625172f76f2fcfad773ae53664a189ead26972a",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e008",
+      "state": "ab1daae4e2f98cfe102420e3659a5e9b27643619d8637f8985b729db38be5b54",
+      "obs": "e07d397b2dd87899d6f2371bd8dd3bbdd0a61c3e81835dc4f06a6f283d6b4b42",
+      "trace": "06e34883ee1414a182317f8638834749e50888f78095c97a844b87aaff7e62a1",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e009",
+      "state": "546f905e8563676df7f13cf4071337c8e75b41ba50d997ad1732d0d666be50f5",
+      "obs": "316e898bb371654d06411cf3f589b9b98e1710dd660a54efa3cdb81d5a68c386",
+      "trace": "3d5880b5d29f5c2c1deb452494972ba028de4d149fee0933e8f0ecca1145b0dd",
+      "steps": 172,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e010",
+      "state": "134b79de0703478113dd0dcff51a78fc95723a65f5bc0ace2fea3a4b429706ce",
+      "obs": "0c09c28477f42cf84e01a1624c1a187efa792fe41afcee62987bda1ad742429d",
+      "trace": "197e76150225fd8542abbec40dc6e53f204aa5c53e1c64d276118c05fa566754",
+      "steps": 172,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e011",
+      "state": "86e1a1699c62958a3e3fe25e7f8a598cd67698b05f68e4c44d5ccfe3a34d2415",
+      "obs": "4309830b58c8d338b7e130cd8c386dcd63cd3e293d5b19e1fc7e4be61aff4dca",
+      "trace": "86a033adfe57ad909c92c02eb7a045a4c6b06498bc3eb36bed3e70ec8b97236f",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e012",
+      "state": "da8243989fd7207ad4188c0b95665984656070c8d5f5c8fe7450de83d3db9467",
+      "obs": "ecc544554fef1ac4f3427d0d456ce80d04658b7d088b1693f6d31d5cd827a74e",
+      "trace": "6fd1fec58be78600461a4b41631027d0e6d9dc67ae5e409da6b48958ff0f949c",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e013",
+      "state": "97cdc22f59d8f3ca1195ffe3005c257478fa743b2edc7427950718b01381a7ae",
+      "obs": "e0bab605aa63857ef286b7518764e9160b4bcec24db148427adf76a714d312e2",
+      "trace": "73d419703cad060ff38f5f0071081f024592d80e76014bbfa6d3ef399cac8c70",
+      "steps": 171,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e014",
+      "state": "ab04f435365a442c36f1fcfaf55412b385fb16192a1abca51fc22276b8f81f71",
+      "obs": "aa127da8d93b4a5ab7b51e9f80aa10b79ad0d86693b891953b900d0bb26b9afd",
+      "trace": "3c3d8bcb614d820b1ed36ad9c2a3286addb8a45e78eabbe1a25b6cc7bc8adb40",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e015",
+      "state": "c2d397c97dff15be672ebc121b0bf6a49522c58cc15164b688b81dcf1f53486c",
+      "obs": "cd8fe00ec40948979e4fbeef0bb69c0ac09bae536e1cab4642b5221a57c9acbb",
+      "trace": "a6e783e969a03b9f355f9d97eb56a3f20a7ece45c4da20604a4b22f4b605bc69",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e016",
+      "state": "7ca0656515f25ac924542e0f9fdc1de90bd8f52c93368dde245b0d8d902b7b1f",
+      "obs": "1f81be31615a96e079c7f57789205c66570c4a3163bfc497339ec1508c5a755b",
+      "trace": "2db0a078006b877cd33954612dcd42f1c7e8ff768efbcda2beed30c447db1392",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e017",
+      "state": "dfefa2e8fbfa660e7ad3f9fe8abfc5f0334de73d23101a02f4832a3e88b399f7",
+      "obs": "f1679a5febc78c9b79a233b24d1e9dd3b54ecdc3310078b5ca25f60c759bfb9f",
+      "trace": "ac891d944a3b02dbdf85468acc4390ae5a805e46e726a9ee692c96ac55330e9a",
+      "steps": 179,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e018",
+      "state": "a8adffa84c6ca0334dbd7c5f04255f37049725d84d1fff85bffd76f24e22a98c",
+      "obs": "0e152af1d3674cf57eee199367151a67d252ccc497a894d23fe241b93f78c5cb",
+      "trace": "d5837838f96ddb97fe79e88e88935c0878f36f8676524bdd34c6d16ebbcc2b39",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e019",
+      "state": "33513be059126ac134cdc4bc4e77077909122fc4e90b908bf8e9f3a149568415",
+      "obs": "338ed827f47c20bef0361e829fe08099250c7e7b34e62a1408ac4a252ac3de1c",
+      "trace": "1ab0e5b32e0f70ad2402bb56400b5d7a0d0a62c1b84418ef45bdbdadb4320a8c",
+      "steps": 169,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e020",
+      "state": "5d4ab17c105939d8824d816e38358ac58c80cf8a6ba520dca725e9597fb18007",
+      "obs": "6a7e3e188d9488efde20972eb53a71d4d280fc7c10b9a44bbacad9ad5b3a2ded",
+      "trace": "dd94a0a2d90f6ab9a250cf3af1dea49c99ed0029e2825c90a934915c21c7427b",
+      "steps": 182,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e021",
+      "state": "5c480ba571a4ea4d1d62571f012b7745817d0533c86b2c1ebbbec5c2cd6e5a64",
+      "obs": "c376118a763b8c3eec4fcd28a4a3b5f996b885b44b4109c229c37fce34a0bbb1",
+      "trace": "818258f3ad333b129fac0b0d8f834b30af34f4653799e47f32156472b2017961",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e022",
+      "state": "82319d1154573849ec780b17a58b14939b058ae16c67beb9957ed1dd2ffd68cb",
+      "obs": "9fbd544bb83fb6ac3206597ff690bf7ae1622bac4df30f3c19be0b03e8084b6c",
+      "trace": "c8cadfd9ba23e40be3bfaeb4c433d45af6234520e27f161a65985eec4240b3b0",
+      "steps": 177,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e023",
+      "state": "384d1fd61d5ee71104cc9fa2327517a8233032c023e67954c500d8089be44c8a",
+      "obs": "40f3573b09bf6320626b1275757379fc6e41af3043bf9267c001f80fe140c02b",
+      "trace": "a911a5e69cd545c48b89bf379a0425b5e07009a48c9c826862fcb72d26cfa201",
+      "steps": 175,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e024",
+      "state": "b95bcc7b8869d8343e98e4533444d7378e1d87db67549954b12449ea0e870a30",
+      "obs": "48347e1086881b9d226ef638f20ec2d3e662386c4f9d09a2802bdaba54d47c68",
+      "trace": "d5c4e6ef020b8507a189581aa2e0748a80b0dc6f6e95da6963e9d1e67c476728",
+      "steps": 176,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e025",
+      "state": "2b579b50672d9baf9acae29e1feddfd03c89f2cb03bfe5d84a8bb0014f423fa1",
+      "obs": "ad9af13210a37a56517936357a6a51325e3beee674c992cfd3ac73f5d484ea66",
+      "trace": "16b66e49c18cc53796d9081ebf8177cd524ea64ec750ba9042a6648d2e03448d",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e026",
+      "state": "82f71abf47a98c811d74a2f6ff617160ba85662961fdec814deb3ef3669a8978",
+      "obs": "e6728aaabf9df2531dd52d45190c941be207902ef78d206342a887a56ca6cd6e",
+      "trace": "38b87902d3c5bce70a52cb078a3759ecd55793972323fa66b79bffd7fb6792e0",
+      "steps": 167,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e027",
+      "state": "ee2fa18b5fe2e029b1fa00443b40969b849c6332d740ea4db06dfb3d015f0c54",
+      "obs": "bed816df3baa8827142eeabe8a9eb95c5c6b33030102fd3f4ea4d2bb99197bca",
+      "trace": "c03039d7c18b3cf85a9a782f885f0a805fc42c6cbfd62d8d5c0fa994110e1476",
+      "steps": 173,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e028",
+      "state": "66f8759612ad75f50c11bf7d7f60f9b9b36959665aa1ca761c678a755bd3b8bc",
+      "obs": "3e9355e30d3c26c1f1eee5ba186b47a71a2311f26ac471582ef2fb3d855c61c6",
+      "trace": "36ab44d379e606034b80b6747ef647f4ab8ce4fec92c6c33c083fef13337e883",
+      "steps": 175,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e029",
+      "state": "5737e0e0049de05b3e65796bd74c4a12d3778341f4186ba5bd307675e61d0ad2",
+      "obs": "c1fc1d36f9cb9b24c70b4b7420adaa9b15561c360ea0e7967b75aaf115439523",
+      "trace": "bf8f77eb32eec73d649103976f328e92746fe73e642a9d41b913ecbf87e36288",
+      "steps": 173,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e030",
+      "state": "cb1e0ed994fc5215b4deeb46c498597a5b0f09f2d4a8091bc8ddc616260e398b",
+      "obs": "c498ea55aa21b504f4cbfaf26f6d93417dfdbf57f75dad669a296e8d54ed4638",
+      "trace": "eb35b60a8567967670b80d6ec7554c88d3869d564823db7c3dcd3c956bd1d6f6",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e031",
+      "state": "05312e1d2a8dd073d6660d60daee7be86b40a4bb5c3af0db76f95818420ab827",
+      "obs": "0c6bbf431b521d5e68253dcda67f744eba94d221eebc4ac1b8c569b2c65b8bf2",
+      "trace": "3a94885fbeff8685e45f0075c46352a06ebd3fa331a0a380f170e5ab2fa2106d",
+      "steps": 175,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e032",
+      "state": "282efe30f2a0cdc80c4b697aa6991155e489aced3c4e14a4e6dcc875fafba610",
+      "obs": "49799c33e979d60e27af28dc3af56f0186f5dfae064c359750bcff3cfeb1fdbe",
+      "trace": "b0004b1e6f3c2c14651e5862f3df8c689f0ed0e81a06861d1d0ceef71e036997",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e033",
+      "state": "925a077ab488c5c4b235e137d519bdaceef419970082094947d834d4c9031e02",
+      "obs": "ec6c2c8e9a4b467ee9901b38f62005056a66db9b0f0d419061de303128aea5d4",
+      "trace": "d180613c72d63f811830e632a49046bb230a6303c55f7b1d6ae9b685eeb81fe8",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e034",
+      "state": "c33b45a5c854cd93c78a0b0072fab82040f099649fa1a8560c7a062d12075556",
+      "obs": "ae3e655522fda661c4d115d9d1baaeedc1ce8db5d9bc95182857b0020167d2b2",
+      "trace": "1ae5c9e489c4659319183a5e74ccc2e9edf0e543f5ca21de7e2932ecabc86e40",
+      "steps": 185,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e035",
+      "state": "34aa218b2adf0d8a60e6ebca53ffb597b820c35a576587de2c428123d42e82a3",
+      "obs": "6c59a7d30838679cedb75ca277ace700a84e304361290dee7d7672bf8c0d7edd",
+      "trace": "06ea27a446a333129fa583eb4ef72d6bf00359cda622c8154d7c73b998b90684",
+      "steps": 176,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e036",
+      "state": "fa3ae3e218e050b022bf87a1fecaa1d5ac408ac8a8a4180a214e2fe827950270",
+      "obs": "45c0191084d496df5e580b1523ec0c77a39fb5287aa606ebfa138fd6067bb8f6",
+      "trace": "c8f8fe51db3b034216afd9c792ba25cd20600c41e69729e0fdea7f931e1a484e",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e037",
+      "state": "30df6afe03bc0610bde2e7782f44c54d70f1df2791aa3bd0a50135121a455ea3",
+      "obs": "49db3fb7736708c5307892712a07a85419742f2198c95f2e12ff8d40eb5dba1a",
+      "trace": "e7be3d7a2c4348f4b9952012ac573b86c29f0e023fcf92e767bb26138450a909",
+      "steps": 172,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e038",
+      "state": "a15fdabeda6cc7f3e7e821fa080c817cb7b8cf2c277076647c27833a80e4c160",
+      "obs": "246b9c0e4114ecffe0a6442895dd7fc441f0f87274df38f071cad14631a46769",
+      "trace": "1bbe6b6bb73f35be72d606665fcf612c41cb1589bc21030f652713f5083c447c",
+      "steps": 172,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e039",
+      "state": "bb4cfacf5861790ae5fc6adf4e5483edafa33d92881121b89a63aacaca15d96e",
+      "obs": "67244ee39dfc5159f9eac4e22cfb7f9c44faa4adba753ed0b7c503a51f4ef6ec",
+      "trace": "6f11ce25e1eddd8013e85197e8d02ef05f5e39fd42c6b13018738f1d640a2657",
+      "steps": 175,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e040",
+      "state": "0f960fd4067c1a2f83622ba7fc4ef5e113a40a1e6efa6ce7cb4fe48bfe0f3817",
+      "obs": "d1ce0a8d1c049e0bc1f5fbccca0d94b323e2e48b91da901ac2444bf2e3b6a816",
+      "trace": "74942ff188a9ed277af96770f910d3765c75a682957173227e5c21d613d048e8",
+      "steps": 169,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e041",
+      "state": "2e659d845fe172789d7f5203ffc231ec5ad87a24d27a566df48530a873a86118",
+      "obs": "830578e11c25812ca4683fff3693c983695b874b59c45cea74bfed08b0deed28",
+      "trace": "84a7d99a157fd46a8b9c8de24f82aa9afc43c32e6e558f691246d1b7474f3afe",
+      "steps": 171,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e042",
+      "state": "bfc79b8f6dd96665273afd33777eb3a9bf8d75e952e841e34679a582a11a9510",
+      "obs": "592551130b2993c3cb4bd1957e9c9515c1a5b179d6b7512ba345641a983f79f2",
+      "trace": "f4e667b37d271559f3dc2c0db3ede82003be7e5bea14e47d4c6ff430fae4d910",
+      "steps": 177,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e043",
+      "state": "556325182705a8ca40f2226c9b0c46ddcbc83d7e7017a24b9a4690feb5926539",
+      "obs": "01daa1081ea0cf0770eeb6f9a65464169d721d6c5909813cc0ad79c1b1d53efb",
+      "trace": "e0e1b954cee517928a613409a7f2f0fa21b88726ed3d3733f7304ddc7c4f56e2",
+      "steps": 177,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e044",
+      "state": "c45776292c48d3a8dd383cbcf01ceb8139867b6010a0056b47ca42fb1180b760",
+      "obs": "22d1eb2cdcca998be9e5cec923f2eb3759ae9409bcd60f12911f6489bb412ca0",
+      "trace": "50a9297ac2afd778e4b8cf8cdaae3f9b9ff2cddaf9a629d0d8d14f57d9d83e4d",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e045",
+      "state": "6830b4e68d19d9574651c79c44be95819fb61f8bdb0395f912d650c32bded9bb",
+      "obs": "ad7971e92144c696f5482a05d417a6bc622b6d004fad707356e71e944af14b7b",
+      "trace": "cc2ca530f52f2829f26cd65b1561dcb0d3d4fb181ce3d1cba2fd818e8b004c23",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e046",
+      "state": "652690e243bfc1d53ca4115864adc4a7587623c127abb19242135faffed8a9ce",
+      "obs": "1dd996f9c3550a1d778259dca3fd8172a254fab4c2f06c2009fd1a58e01cfc84",
+      "trace": "630a81d6392a9e2800f1756a14f17f95cba3af4489b4c9e489832f65c7356406",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e047",
+      "state": "62add5097e9d617e5a0012137a6802ed0bfde98849fd6c58003ae5d7998751fc",
+      "obs": "f973b2254cf0f26480129829e3bbcc826e6f845233fdb978e6e59c8a032628cf",
+      "trace": "cbad0f38b6d85e69eb48876aac9c4a4dc31078e1dd8033effb845d7031d46be8",
+      "steps": 174,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e048",
+      "state": "2a3816644356e20bf708f08425cf2af1aa93a19eacb147198b68e3753335d788",
+      "obs": "c664eaa7c597cd9016f79c2fde1ec944429e7596817c2cdfa28c69a293bffbb6",
+      "trace": "0ba1a81542134d92dddb979b8929f09748804ddd7bee1fc1e48f9d70a9e7daa9",
+      "steps": 182,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t07-e049",
+      "state": "1ded5e57130dd32724935dafa2bb36401940812bfffeeca16980851c31ee4fb6",
+      "obs": "b221fccedf1dab9b4d5be8df1ce099c7e4e94f2c883e53b2832b45e008f48354",
+      "trace": "fd0c358797cc415f84116041adc417af95b88b5e99eb9730d1865df897f42090",
+      "steps": 172,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e000",
+      "state": "aef30979e2ee8c9893c9161c881264362f750a34df952f381e3969a567688451",
+      "obs": "898e89d7c70d6d1255e0d5ab236bf42c72497b2f6ec6b2a257df7ddbaea4f31e",
+      "trace": "879b0e105d2bf1361da38abf42e8b12a4bf913bfd2e8b6e348517e8b9867ce90",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e001",
+      "state": "50873b51eb943c92ce71438551a26675e253fe37622918167c060a16477577f7",
+      "obs": "06aafadf47f2e5545667846f6517f0acce39072292b1b0c89ec50d70a42036b2",
+      "trace": "ee1fc03f0f8685d2d982205217fe5ab42f09e3b6a7dd3b23b78dd2109ad791c6",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e002",
+      "state": "4463e2e153ce61661d48384171f0532d4eb4c45158ab9c0325012e26c0a9d830",
+      "obs": "ccb4f2d5b4b8587b1a3453aa1a974fa960260b3adab198ea02f2042ffba0911f",
+      "trace": "ce77e77a465e554c78b2f67c540265211495e485606374788f455636b826a9d2",
+      "steps": 146,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e003",
+      "state": "8d1fbf0d1785c75002a47f290b3b6d195d3a26b8c9a86cf95512ba804fd36d4b",
+      "obs": "5d6b78b70dd0e758ee40a89d4547ce346aa9f862dfe507529437cd636e65c83b",
+      "trace": "9cc666e1aad573af90a4625afed3c47cb7d8956ce6f68150bdbc08c7039617bb",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e004",
+      "state": "ad6e3d768b047e190024a0a97a7869b0de5c83bfd7079cb2b048725b6c5c90f5",
+      "obs": "c95b616fbc824512ff7b4ec13c57b3800db80a184857ef407cd2a1f1abc3ede5",
+      "trace": "c29245465f7fcb0b4ce5162a06fd4394511af7c05dbc49a8f08ebb5273a04832",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e005",
+      "state": "6b4f91c1a15155e7f0a6ce3085bea10bef88c0cb5fa46526cf7115c56ca930e4",
+      "obs": "65bceac2d65f283dde178369a62a517b5065ddcdc279da344185a927f57abd76",
+      "trace": "8d9c5ac66b660233d53def598fa5da555847dff40e4622123f2f98c23e462130",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e006",
+      "state": "e6c8b330e200dfac047d69461946edfa16c7526af280af94e5f035ca3f04a88e",
+      "obs": "aa6e1289ddbccaff5182b81639faa64e81601c844d17ff2fb1d9308f5a927274",
+      "trace": "1f0173f8c8b9d1e0e9e182bf35e3bf4c6619d3ae0dc8f0b68f1ccc9d6ece08cf",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e007",
+      "state": "b0c0e39e2152058d077abf5025369e5183dc4b393291a638d59a529c54de2a63",
+      "obs": "f9174ce803cc47a86fddbcb419279a2d3f745d71131ec4b1879bad9fcdf112ae",
+      "trace": "9dcdb041971b0e925739fdb7e4d71f22614a29a40d53d6c2b5c3b72c3c6af520",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e008",
+      "state": "5cdf91438b981a12625fd10436771752a3d3a34bc99b3865800876064d71f6ac",
+      "obs": "9d9fa25e3f61fe693d929f70dea2ee70d5fb498723b7b0f0c0f78d53499df728",
+      "trace": "c443018690bcde5a07cde33082e614fdba3049efc942b5baf43fe3ee82ca261a",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e009",
+      "state": "caf2ae97e43664e04a6534a50c176db42a116e6ccc6c963a6646f725ac07545e",
+      "obs": "35ebef6d47a3811153f9ce4bb5ca4a43613e6684be2c3a85354df3afc0d04c8e",
+      "trace": "005caf8ff497b2e49e61e2da724aa6a696dfb8b7a46168bb3a3dda83507e54bc",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e010",
+      "state": "e6f05a53e5845b0332df031c9505cd9fbe0ab7eb64c29fb9da4952f28044148c",
+      "obs": "713033db5fbdb87b5f5f715f15a7cbe7b7aca781e602d42f10c7ab1fbb7ba6eb",
+      "trace": "ce9978a406fbca35e3c47036c202e4e004740a87c813e438cb9a6b84d981eb42",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e011",
+      "state": "a4bd8a6e1ff1837fb1e9464878301e0bb49cc600be2e261e5a749dcd572bb4aa",
+      "obs": "646112f38245a8f8dd1f89b7e90acb63de9c9d194d01672da0836dc5ee176e80",
+      "trace": "aa4fcf8c07568e732a457203ff5d6e27cae21896ba8d620e3d7098744104b24d",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e012",
+      "state": "22d3ac1a1c779c4a9f8249421bbe58f887c47cb7f7dd8302409066bf3074f628",
+      "obs": "014344e916b7c31e2118f4bcc4cc72d7392fd453c128901d1f26b3ffb7005ac0",
+      "trace": "c0993a227b7a109573d2bac224df4be44b81a4c85e05abf033c93203d3280b9d",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e013",
+      "state": "2398199a160896a8388fc8bf236829b9b45f4b05af5c9fc4b30d1fcdbfc46b20",
+      "obs": "66234002dccfdcc8388a2ee0b8c15503e49d3982b75688cbe9da8871617b4f34",
+      "trace": "69898340cb5f1384278fe73a819284f00f5f7e9b9da45b1cb395366e4a65e5bf",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e014",
+      "state": "249d796cf13fea915ea0930c2cb94f5a4cccc0341be5758ea6cc64bf136936a0",
+      "obs": "dd34edeac279b02e7ab40215d2bedb63781974216e7a79e5062f08f4775befe7",
+      "trace": "24cdfa6a3b3d7dd15072e1e29fe34d662ba804554efbbf81d092862b037e769c",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e015",
+      "state": "837065b5d5e92195cc5f9e7b89da3cca12228766cc72f5fcff69ffbcdfd30be4",
+      "obs": "de350b2762d8ee65a18a75e450259e2f0339c9730d73588c420f53545c1ec457",
+      "trace": "1009fe5b4b8d16e6b6165bd2d2fa15e9e25c1f30a068ee43a87b0a8dcf587f4e",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e016",
+      "state": "ba007128ac93f07dae4d1bd9c147dfe1b2793a7b934adee4666212617eccb8ff",
+      "obs": "f54e15c503d3ede6e902f605aaa52ece4bbbf9182a526b5488eee88c1f51823a",
+      "trace": "7c69f677a19ebc786bd609cba7402feb99b3b1ee034b5eb969a388cc17a6d70a",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e017",
+      "state": "be6fbfec818b29b08a928dcc4b6be90ad5a7f2d829cd41071924230c8331a735",
+      "obs": "63ef16b2930f550da6f2f94171edc37a26f6d7ce398a75062c257d0728982f75",
+      "trace": "e98e9e33193619877f45f3c0b0ca08bc02a2ac6da9dd275e00e3a6e057f3a45d",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e018",
+      "state": "21e9a30cf8e0eb3cf2c39deaf2f67ab160c505d26a8a7517d7ec659243f1d114",
+      "obs": "ea3ff5db9bc3866dd1da3c74071a1cc958cae588b0ca48e440f4fc1cad22e637",
+      "trace": "f36fec52a338add6ab92b465322c11e74358312a976d211fb296bb406974c22e",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e019",
+      "state": "d391e42a6d2629a0c03aac61e103e668843920f864dfda9e010698f465ae1805",
+      "obs": "b35ed44b84ebe217dcd402d0ed057b6f0e48a7aa4545c79e5e98587249de3f0e",
+      "trace": "80b0096473853bbae3ce754f1b137673931aaf4e10ca1023df38ba914943a62d",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e020",
+      "state": "47b148cb2752229f0a1533d2d00af3c37e856e444cc1bd9a05d77f221f8108a8",
+      "obs": "3b95f82f68ef31a937c13da4d7c1b70e33e6b53222b874acfd450a33142fd443",
+      "trace": "b4a481015e16bb16790f569ba34e0a97e1a2d9d69c6f4b83c164df3c07ce68fd",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e021",
+      "state": "d81096691fa3b69dbf5ccce36661289db9e3fdc77ba1471ea82f89751742d023",
+      "obs": "d6f6fac7c8de6405785eaafb7babbd88bb22d01514742854c7b49bf943d2d580",
+      "trace": "72c848793c640680c8bac4d06014a78f80c23109087f9cd2b54d9118c510b830",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e022",
+      "state": "e876b55c1fd564acbd8aa5d9753b2ac4f2cb77a222ee0d2ee3b4c4a51c8e6201",
+      "obs": "da920c301715c4a062f71c1725748f4c3e5dd7f953cc1cbbff9a80bdd0e68580",
+      "trace": "6a23ba69a6f5e317f5e31caf65f38b737ab4fb5ab501f3aa74f44411ef8720c3",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e023",
+      "state": "d9a409c02879424306d08896d9cfc5df4446d437190667c3bffa6f6a633e6bae",
+      "obs": "f33ead99024b6a750c0b6d789071b9c06965d8af77832ade56bd4c46df0d24db",
+      "trace": "72375877fc500b71a30cadf6f658e2cc19787e6e84056d4b9dd8e5057907727e",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e024",
+      "state": "5a3616236ad0838dca6ccf0ef19727712c1876e7c16e1030856b6dc6b3bf59c0",
+      "obs": "9507c2003a35d74dab17747db6d2a5a2cc25545dc1e4ead8fccc45bbbbc83a51",
+      "trace": "2432f31d60db332a5c68fb2973f2e3e2acbcbdf64ce07410bed4934585fa9842",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e025",
+      "state": "fe096098d6a030e74debaf2a903dfe806764de660d92272e2bd348ee80abc88c",
+      "obs": "764a392be1ebd5afc5993d87bde8eb017c5ff8ec755bce04519fb7efe4a7edee",
+      "trace": "457e2356eae2909e3d6aa2b87e47ef858f1a1927fcc9b18fea2ee600a25e77b5",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e026",
+      "state": "141a55577c8e4d8997fafc634b9ed086c60729a2de6ec8099b1788c58f391e9b",
+      "obs": "53ffecfc6205c9b7fb10a42943bf0505b51b88190979bfcac3f8d7ef4deb4c2c",
+      "trace": "c02dff4d0fa5da089eb528695614dff4aec3f213c77f27353335750456ef0e3a",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e027",
+      "state": "5cdd063f39f2b0a3641ac13fe7b9181345357a38fede67d9bf84cd452d2ac4d9",
+      "obs": "f6f5bce12ee147f499e2b028b8f8db35247f34557e203abff3c3dfb8e637e0dd",
+      "trace": "095f22d216478f550eb46a49be466e1512ad49172254d64bd981ede216540e98",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e028",
+      "state": "b195c46e607629663606165e5878fa2945831f991267c2c2bfd67ca02490e3bc",
+      "obs": "117fcb484bd97360fdda9ace86649db5a8bdbdd9799e30dbf9ab649238605547",
+      "trace": "03005016385cd8f81c6de1e30f93d153c73b4d1c1317ca5c1726a51c7ffb1d87",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e029",
+      "state": "05b63859ca7284a002ebbd606266d68c1108336c531b270007f3f6f863e93c0c",
+      "obs": "15a004c067a8463de72ad48c7d33cf4e9fb17b6d6b5e651428abe842e48ab22e",
+      "trace": "6d8f48a7d1877d2c2598780aff4cdc7ddc2b5809b0202f2d979845a6a9ace500",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e030",
+      "state": "69f3c2ff71929c95b05c8a0b1c34f160ee4658e562d2efc70380f468cb4ee73e",
+      "obs": "440dd412f15c65ed8aeaa9bd27236fe08f8804c9f4f49e42a680c307a273b674",
+      "trace": "97659919104fa2d3d84ba3edf34a5b7f1598d29462ce91c269ab43d5acdedc58",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e031",
+      "state": "6c1626b5e168565c0f5d999e66e5fae66c8a2ded61c17031e6b49fa63f47c1c9",
+      "obs": "c3888a25e0561cea12913219e0e02c56d38400771dec68258aa6eb45f615e9a7",
+      "trace": "b7ed49ed82e946453af7bc88bb30a3b8b8992ebbd8cc6368ea43bf50349e75bf",
+      "steps": 138,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e032",
+      "state": "834df855735fd4eaa87c11c8f5899f9dfc795a74bcefc8f6c1bb1411a05fa8c9",
+      "obs": "1409cf3332b2a26abe8a0d8ce6b752dfce27ab95068f6b416389a7df84452deb",
+      "trace": "7dfe49192691f44cb2ec15d02e0bb7c70faad7c337c796a68dd6a0fd804f10b9",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e033",
+      "state": "6a2b2180b68de784a078cef544e82ce974744d1b54867a918e8b06e5777d1829",
+      "obs": "b8b5629acf270dbc8d25eeaff7cef27e351fe65322a9628dfa9c6cda6ae4fb68",
+      "trace": "a1757b898f3d9a67fc6bf8caec8dc384c8b4cc065ace03e7f1583f65a01fc5b8",
+      "steps": 145,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e034",
+      "state": "0c3e9ed985b376b83b939b8b84d73a9ca8de8090e325bc44204bb11cccb99ba3",
+      "obs": "45edd2ae7c89681128e6041d8652f06b10ac7eb6be052966ef76b32db3c8b799",
+      "trace": "2537142290597b8a169691f092b622c35f610cbbd7cc78ddf3be46165c3d17cf",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e035",
+      "state": "ce27ff3ffcffaa1d8c82a5e16bb8a331efc6ad494cdb2c55f716988a3786e2e6",
+      "obs": "c3769bf5771d9f3ad1dcab46a0321aa919588026a377b58c55707adaa4a65fb7",
+      "trace": "38c2b99c956dfc6c4ecb9e8cc660eddefd655a5e21af659fd932bbe716319df9",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e036",
+      "state": "e791e850b22a3795f8ec7df396c23db29e6bc087d320adfc114266dfb2eddd98",
+      "obs": "346b76a469ef321935bc818ad19c6388402a510939dce3efc02683ac2d198c63",
+      "trace": "4e217042a2efe0f81e74c349177c4dc3f24ebc2d9d2925c36cd0e6814961bc90",
+      "steps": 141,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e037",
+      "state": "4f179c57d4c901ff1f82c730357d8275d68dc9207f36e84339850ac259ec8cdb",
+      "obs": "47497432ff0a32ffd9c887e0935e807ac62598a084a0103dda9d505d488e539f",
+      "trace": "34d86435f58eea3b48bd64abb3865e61a1e965ccf661ec402999c63c24156c85",
+      "steps": 136,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e038",
+      "state": "c4c6435abb9f0388e51f13ec26c8cf51b267cfd917d73892f2e6a8a80069103c",
+      "obs": "69ad4004eb82eb7e728719fe38fd7e97a27916f69b5d5ca333a5c191711f37d7",
+      "trace": "102cfce1b4a41b93a78250bf987c2f01a00279ce92dff11a31da32c63c3e06e8",
+      "steps": 139,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e039",
+      "state": "5a3d2e588c3ffc469e190972bc56a59d6733f399d0a3e16a8166a7f0b0718f0a",
+      "obs": "1758f2e2954021261a0fa4d37a66e3ef2016cc86ea8cb2583da494d3bbdb80ee",
+      "trace": "1dcae73bbbaa6a8bcc2677f788aa5e8eaffba4678f7945da632b4cf7357d50aa",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e040",
+      "state": "d9d6a60fa49009cd94a9e94c31a0e0be97f9e779c63790e949c5467adc113104",
+      "obs": "ef0f4f2302d42ed28978b9d8ae7551d4d44cd89b9e35211e8d5e59d921edc250",
+      "trace": "13f3cbd62ce8ce4dbaefa4814691b065a827ad78fa7be94803256afbc298bfa8",
+      "steps": 140,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e041",
+      "state": "971b3c143a1181c66654263d2a762635655c74548ed2c53b45434d3f9d7b6fbd",
+      "obs": "38ec5708c737eb34858ad54e002952a11a9c81c6f0cf5d460756c5c7d6c24872",
+      "trace": "4bb504579468a5f6867725fcc93f9eb04bde4496a27599455906e0e7a7122fe5",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e042",
+      "state": "71a148ed02b7d1a30edd1a7017aea824a15aa2f35d666667b5117d0c393c20e4",
+      "obs": "4f8c914aa2ab24cc1b4642c9755546cbef89f9f16c3f85c1486da7a324a39065",
+      "trace": "2dc1ac5757613ccd16ecec64ef6bce88e89a1f1b6885576411d964c9bc1e9de9",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e043",
+      "state": "e39a09cba440d5966ac8ad8b1c404190d7eed8d30db48b25ce2d92c68f85b9e4",
+      "obs": "5a61446d0e42dc1a8a87ea1d1932e3efa9a42da42a0888cc82677ac52ee5c1a1",
+      "trace": "79e193f87d30d48c069ca09abd62e1e4be2886ac278edf682ceac1231196bca0",
+      "steps": 144,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e044",
+      "state": "9f8985d1386b3181771f006bec125c44428502fff1a0c7e2c1b5b39b40fd75db",
+      "obs": "30ffe9ec32783e78d3a226c754b7a5aa73bc93a27dfe62e149637a2230e19846",
+      "trace": "b9b87c41103bb679714e04ffe6ed0f0f2dd6d2a7240bdf4cec4370364a7818f0",
+      "steps": 135,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e045",
+      "state": "24f9cfa1728ed262f64521c6b3b3e71cdc52afa97e4e6ab77bccdebc865d07f2",
+      "obs": "b54ee14ccd8a142d5795b3bb80b15e2032c48d4da1b318d2b40761cfda83974f",
+      "trace": "3f9b26e1264fbda6ae8f393ea52d4e89c0eb42bbc14259cf590dfd07d1e2255e",
+      "steps": 133,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e046",
+      "state": "ad9245178ee8387348b1ea63f8448ea1ad61eda3014722b5d910f822325ed806",
+      "obs": "1a64fe29acada156ec1ff1ca05e00efc803bfe72092e92e9aeb63ec7e061f7dd",
+      "trace": "f8f90bd91cdb549d19a13d2e85a1ad127f8e7ec6e25c45b05724d14907c96e82",
+      "steps": 142,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e047",
+      "state": "588a468ca5f3513b762bcbdddd64b04b84d53eb09639895413e1f4e84c219d6d",
+      "obs": "0db873bd5ff0485d26a58771844be539a8d4ab23e569dcb0f343638bab5c79da",
+      "trace": "eee3082087cca6cc5ba8dafed235c8be442991613bdb51d03dd92799df5ae130",
+      "steps": 143,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e048",
+      "state": "7177b22f02f0cee52ce2a47480c5a5d9a486e259bc536e049be2731c5b3b2319",
+      "obs": "ae06006cf4c7f6c1ff1007a485db710cc5c6760b05356cae675816e9b04d1a65",
+      "trace": "84e55186fab5b926b3d42f4e107295de7d603fe548743400bbfad7c8768df24a",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t08-e049",
+      "state": "037f7cfbd5fa5f9191a91bbb76310d3ecf0a5355bd4bc977d0757a561a803b13",
+      "obs": "3425615ca18e339b9fdb1dad184589a8cbe67f3edf8ac883c28d28aad6508ec4",
+      "trace": "e24e4a44feb34a5103aff117b47507843cf4f882a54b3154bf152a0aa4f6b00e",
+      "steps": 137,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e000",
+      "state": "885cdd89e3d71824f79e4f0ae4711f9ca04367c0011147cb657ecc32be3f375b",
+      "obs": "781f3f9b706f29a6f8b622dd4b990b4253e1d8892ea62f8cc5566edee24e2c0f",
+      "trace": "2d7d20fed4ea88ac87e019c7e0dfde7a5f5d90116da2c3362c2625a0abddf684",
+      "steps": 182,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e001",
+      "state": "9f7e0be6c15a36f64dae1f64c4e89799ab70078be2b9977ab38bce16aee041cf",
+      "obs": "87207b7c699f043befd36564f4f3a3cff955aa15865ebd9d66efa05170dffc75",
+      "trace": "cc9badd4f00d9d7ba8618de243ac35012caf0aa5ae122d990d5c0471a2ecd222",
+      "steps": 186,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e002",
+      "state": "6e3698ba2ffc6e03326d30f3fd411f63e4d5304a967abf515195cbbcc61f512b",
+      "obs": "ed8164c51bddaa82dbd3324aff4aa02295e3fa55e3076eb9d464b8ce18a22bad",
+      "trace": "fcd88772d5227290c7cc2a1038437312cb7279dd5e80a353815bc68856949b88",
+      "steps": 185,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e003",
+      "state": "c886eacbd6a6b3c55108d5e17d8d0f865c08b7841f1c0f0393df6b4da9dc53c3",
+      "obs": "dfe32156a67eac7751ba575ad24691ad218ceaea2a650308575faaf5c5a7bb4b",
+      "trace": "2deb887a9a5feb440f650d3ed89101a1b7a789adf53e97d4ff50761ba4681778",
+      "steps": 183,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e004",
+      "state": "49ada1c8c36ae86de4d6288f08b9434efbd67ded5688382fd38b0d4c95304177",
+      "obs": "951f70986368250ab3ef99c7df668151c8cf29acced25aaab80425182d7c9016",
+      "trace": "0eb9eff697f1a9c260ce2ebed030675ab56f6429cd824dc813e9ca8570539b21",
+      "steps": 179,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e005",
+      "state": "3696f68817ba2c2ce9da0453042f1ba257245c07b7a4a814be58e0903b20efcf",
+      "obs": "4ac6cfdbbed53454c24e7b623dce29e5fdd356f2bfaa4b8608635cf591e5a7cc",
+      "trace": "f934f9a8546490607dbfefeaf88e874cc427636574b4024902e56db650da835a",
+      "steps": 190,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e006",
+      "state": "54598c38c111468114f1ba90bd651ea406747053136212c6e48a29dcecc1d89d",
+      "obs": "418b7c1768a0608ea6befdd45775d348a5e47880602647d05278ae3a0d7aec78",
+      "trace": "f777e765b6c145e8b46e0faae72ccd0087ac77966222f2ba3860be87dc816d57",
+      "steps": 183,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e007",
+      "state": "f4e929cfbc734ce820906169165ff4cd18d641e944a183f686943303751b9fd6",
+      "obs": "281e0b20d2eec6882ea23fd22331566b258483015dcfca2b916bed7cb19d4e4d",
+      "trace": "ad3b1df54a16311490bee8aa3e1617f4a7e692923b858a00e754072827c5eab6",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e008",
+      "state": "b1ed9a6a0930dfb10e2a1e103608cb68bae0f2bff2cf89ed283a6ebe00c28f96",
+      "obs": "d72b7d88d1dbaedc3dc04912bb1f01b20e60abcba71a3948e60f812ed9a62804",
+      "trace": "4598e6beba1c22b2d89bf2b9a527e5a7ff61cd74ee201562e438bd03fb689b51",
+      "steps": 185,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e009",
+      "state": "1798c4b6a1487a8d4cbe773e8c4ac1be5ac48439f0c3df53adc5cf84f757cc1f",
+      "obs": "aebeadb2dde04e7e40c98c3adf9307ae3310d14a0f1fe25910f65a46e110a83c",
+      "trace": "a958ba4ae54c6bb7d4e95330a578a57123da7880cba36aca8aa149c35f748fbf",
+      "steps": 193,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e010",
+      "state": "40079500b684bdfbb3f25d84d83bfe317f80795775b599d07f1cc36aea830616",
+      "obs": "b08fd9142c4580ae6cee1b2e8c7d0d0e2108d1d119908788868bd4151bd99ec5",
+      "trace": "cc66b6d8e451a43f834094f6e6bbebadb5cc97e7d12c897c6502f5ac1e0b3812",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e011",
+      "state": "f65cf8d853b7dde7059cf39b95312ddcb8a7348644a4ab69349cc52091c8cf08",
+      "obs": "2b3bc2ce51f1f6944441caa0764a50dda2cf66fd8676c8e0e4820925858f7de5",
+      "trace": "2a938d932f14b774db4b6029fa4d85f9569bb8e9b0e82f60372a1573d5c02ff9",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e012",
+      "state": "13ce745b9607f6b8d98864b6ac40c2d526fd7ddd64cd912a00dfacc4214b28b0",
+      "obs": "3ce6826bc51a1090ae6a648e8ad1086f8dbf00a3d73559f641975abe8b82bb0b",
+      "trace": "1d638db5edf7f64e31f3c7d1d52d443d4d98f05da64a2c250f95912649651124",
+      "steps": 189,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e013",
+      "state": "ed9093014c75f523152e1e046dce0f928a134b4a56288ebd3979ac38e1034bca",
+      "obs": "ea5d0f6a3dd9e78368659cb1ea830ff922f4b06af1d8cf8d9400fd7d6a0f4b90",
+      "trace": "52bf39147c2286d6216aa830851f81ce737a78ae5ac7d0651ee3cc86eb2d5215",
+      "steps": 183,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e014",
+      "state": "ea57df2d58f867c189b2f0bd2b5eac2e2402ada4f3082dd0233f33d5109c23dc",
+      "obs": "3a61f69c07ec46f6f9b7debefa20f154d970491d90eafe62359144dd6146ec18",
+      "trace": "bc41190e1d633c0ce94a367f3a3d3fd134f49cc082732efbdf566d0d4aa5f775",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e015",
+      "state": "e5466b756c5f5583d1efe6408171fabdb6d57c076492841aaed2cf862bcb2086",
+      "obs": "5fc49e4d6319a369e3dfddf7f0f70b74a1af010b57f5cdef46abf4cdcb61874c",
+      "trace": "39fbb23fc800bc6fa433b992b41104a4166688bec5ef3d95ec0c4e04d1283445",
+      "steps": 195,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e016",
+      "state": "76e2ded6c389300a73bb7cf4306348a5ccb531ed7730f54c7fef7cb704955eca",
+      "obs": "7d5483f4b53464028014d69988970f3b8d6ca185c2e091d620c4116b96f6ca89",
+      "trace": "36ffa67c523f0aaa35e4738201153cf4b65c726f71b983f75e7bcff49382d596",
+      "steps": 177,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e017",
+      "state": "f6f3204e80922a4262c002a95fe878d8af31ae89305568ebdc0ab750f6ddaa50",
+      "obs": "945638baaa8dea3989e65de364de8173fa53a63e2ba02f5f8dd3842c857a744a",
+      "trace": "4bcaeec6ec2c49cabe47b3289bb1f714b3747b2c7c0146481caaba4b80bfcb7b",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e018",
+      "state": "0c9b215520647ce1a2fb63052acb60707a3f3a9325d0e6a6c90015e9248e180c",
+      "obs": "732977b89e32d08ed32694af84d3e62ea75e09e1d840bb7c51949214d005148c",
+      "trace": "5e2fdb011e270df57fe71e88b7fecfa692e72b326004ff7468a31ee88bea4cbc",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e019",
+      "state": "f794efb4eb6e80746d815c6544cdfd24ec8dcf58c45780ffee26adab7532c50b",
+      "obs": "fd6b913ab99064d6bdbdd431157be5a97ab5e700dc12c3a74448e5fcdab97ab6",
+      "trace": "6d9c867c87e65bcdd61a99fe65c1891012c671ddbb0b9813fedd7e5e313fc0c1",
+      "steps": 188,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e020",
+      "state": "25ac47d9a340464d54f544a9049de58edef2020ce168053c1f839275aa8305c0",
+      "obs": "fec5cdf72009821a8101dc1f414742109b5e3b902528fb6d0d8b294d0ff10158",
+      "trace": "188ad71d649158033ace6ef9825db9b717cf426043642e5c4012a0b9e5cc66c4",
+      "steps": 181,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e021",
+      "state": "460f4016e92ad4bb831bbdb3ed58a2cd57f80006390d07a9130b9ce9ec484490",
+      "obs": "9bc92eaa88e7fcb88665e1904772da9911ae0ffd16d8b320a39bf5e19352dfab",
+      "trace": "5bea33a84b7194e2f1022c38d54c060b930a6dd93a8f57162629c00f0c4f1b58",
+      "steps": 185,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e022",
+      "state": "20984208ef7319c8e406639c4b99b3c207db600882ca52f02a31a0bfb14e87db",
+      "obs": "05919962ba2f0e4923e9c956c272e0b57e145bb20af005f623938580610d5358",
+      "trace": "d898fbaf2cffa04c637820fd047c96e463b1e6149f30e740957d7ea5117f6bb7",
+      "steps": 187,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e023",
+      "state": "bd4a3d61ac174006d7b661eaff87c117416a8f362dc2db692e645cb62c5a8bd6",
+      "obs": "11f21380211554f7fb71800b92def1df11292edcdc15c8a3b658d654d9892194",
+      "trace": "acc005f05306d441a484f2790d52efd1666052b67f6033c6f61aaf88157fa3be",
+      "steps": 186,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e024",
+      "state": "a17f8d750e4c1b53e6793d067837fbd8d8572628f04e50deb307ee9aa15d8c71",
+      "obs": "ac325e71c4086b196228e1555bedfdefb8ee3b034307b48254887a5ea0c2d089",
+      "trace": "6312edbffd5ddbe6c1d61c237eea9283b1ad3394677d0e55fb5d809469ed9d23",
+      "steps": 186,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e025",
+      "state": "5812abe2c5d424cde29a54cf19f1e651a7213816428783d6a037aebe84da0eaf",
+      "obs": "a8f51669f868d9c9510907510e824cdeca281fd79376319ee93a670ebc463882",
+      "trace": "f8fe8ec426248a4bc329d69b0140463e908653163279d0019ee536b5b8b0aa3d",
+      "steps": 185,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e026",
+      "state": "0fb1686974bd5aed359c6cd0ac65066c384881431f9d156b1bb63fd80d4f8551",
+      "obs": "b006cd389243ef9e460ff889296513d0323be6944ab4238a6d6ac234d3ee69ed",
+      "trace": "97e5f16fa2599c5d925211354400e0d53755944cc7abc14c652115a8baa3e6f5",
+      "steps": 179,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e027",
+      "state": "c357e9dbdc7c0f9debda428f808cb4c0a4d587eabc5afb3f49d5cb7e0b60d044",
+      "obs": "1d35543a2ff025142c1ca6daef16516f1092a25600668e71148cf8ccf61e8a12",
+      "trace": "cbdaa41daf02f3855a7a0bd2c89f1639254a9c61516484b3d663f1c3e561e280",
+      "steps": 186,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e028",
+      "state": "74ed16befad96e7807b7467c9d4b327c35b72a70e7ceeff2e83a7f1096b0ff09",
+      "obs": "66e9f59d968ac873c9faa8ee0d323da27808e1b7cf8e72586d7531baea9ada48",
+      "trace": "2c7d738a2ba44567fc9d8b31e5f678b3ae8e31d5e64e06d5ca25b55824f2f8d5",
+      "steps": 202,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e029",
+      "state": "aedb0a9ed60362ed678799a1d541ff0656fa2d643deab83750810344d0039aaf",
+      "obs": "90b632e6661130fd4051d6a5e32c75e79e00de81ed92749b021e70f4e3915f01",
+      "trace": "b6c0b1162e58c9ef9bf5e1fd6cc2a18258e4b7a337b103f0f1496fc9d8498921",
+      "steps": 202,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e030",
+      "state": "b355b821bd2820810eaefbcd9be254a4673e6bd73904d716e05c635e4675614c",
+      "obs": "0601e33067729a070977c481ac4bdca06e5013e5211adfbad5f641169ee199e0",
+      "trace": "3b2150dab5340936b67ab2bd3eee83b16839f4979725b87c4338b7a9ce6b1b83",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e031",
+      "state": "64496d1b371573196c4ff47fe9511594f26be263c9bb9a1de435f3fcd67419c2",
+      "obs": "25ae2b34069a7bcae1b5be7a1e5c27fe24700df1ffc82f4caa5d4a36780a5519",
+      "trace": "b4419d32641c1a1864dcb1a6faf0f03b528349ff1c7712aa6caafb8e66cb01e2",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e032",
+      "state": "b9c27568a6cda670f94c9baafe8edc96c57eb95a72fabd80919f6303e5bd9c37",
+      "obs": "8e3928de6fa03ffa6c06add581a33fc1c5cbb89449b1f851ab1ba3f328f02619",
+      "trace": "c97df4d7639b2f1987c22467fccd450b8bfc028fad47a2b70303b439943c7017",
+      "steps": 181,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e033",
+      "state": "f983471e8db60ffd0669f4f86089ee5cf4bf24287d471b6a9c7f05da81477d1f",
+      "obs": "8390b1ecb46a2331c214499327376312d8c2c6db754daed8d8de5bfe30c1ab32",
+      "trace": "1a25e2faccfd1f0dcc950abf25ae9c19ba0b38b80404c266621ae4f033664c1c",
+      "steps": 181,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e034",
+      "state": "ece4fbd9a0f3d3b302617ca973866bf91f065b04eed243b655337230b84e6033",
+      "obs": "f44139de336d324b216f03ebb792267a2ecc74321c072dcb6b33f7823030ac2a",
+      "trace": "6904671877639dafa86824e3846996bd8fa1e496b47010ac67cce64e3cd93cdb",
+      "steps": 181,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e035",
+      "state": "6ca029ce574ce3ebfb81bf3d6836ffc6b536a3763b0ee2eea9102efb14ae7d71",
+      "obs": "23697dce2cafa08caf5e2718c0b910584cbed9bc2bd9fcc24b951bfe82e80df7",
+      "trace": "9e82a21eb957b4fa2fedaae18e2a1521852c18182ac42dcb350afae597ea7889",
+      "steps": 180,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e036",
+      "state": "0a443b426f850862531c356933ea63d95fad70adf8318932beec5f25f35f47f9",
+      "obs": "47e6e004b6515d141ee6542894705e4c48a724e1977ac8b075a1410a4dde3d01",
+      "trace": "c6787aa8f849849f14d4451ece3f68b13dd53502d9bb159bab15e295097004dd",
+      "steps": 186,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e037",
+      "state": "9e65b5cb6f1dc64c8848a2eb2140761be6a51f0ff4c7afc469e393da84f675ee",
+      "obs": "39e803ce53b28c8184808c852c98aa25b4d7016d3d33462a2c690108745f81f3",
+      "trace": "98c42e363c0e2434ae59c4b3ddfe3e0b3c23c30f568322e40dfe614c0f45c79c",
+      "steps": 203,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e038",
+      "state": "61f09e621f6e633579ffb27eaab5d456e415515ad97e29878032e37239e2d7b1",
+      "obs": "f20af273c595e4a45e8c464194575779161b223fefb93443197f5310cb0c69bb",
+      "trace": "e9aa61eb942bf65339b7052ec93e07d8f2a25eadbad29bbf420c798518633ad6",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e039",
+      "state": "05ade0d8e73b0502f182fe38054ef3784c2b7f8be0e1eb46cc54509675202e5e",
+      "obs": "d34e877856b8803dfd1c4ad57aea788fe57de8b64299ce5b7a0f3b97006acb1c",
+      "trace": "97a7303496989586a942daaa75ab332be18f7892b5d91403d3d144147b4638a9",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e040",
+      "state": "7b8df71d7e03fa43a0f1b56d133b54436fca2b4d3f39a97727c7a8012bbbfa6e",
+      "obs": "2ebaf81e7f049db1325c4150e712d521123774ed3075ce9b3c741f6d86a2b6e2",
+      "trace": "aba443edec4d919b7f102138432171c737151b646c6464c53d0f61eba95b945b",
+      "steps": 190,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e041",
+      "state": "e39a876aedb344b1cb55363d8e06089d59db8a498bb7464c1d1433da797cf2e4",
+      "obs": "2d71060d020d7cc1856491590033e487a1d1c9395caa25cdb65207c9824fd0d1",
+      "trace": "cc042f8d1414e8769cd94c539c6a57c5adf3693151e0bf6c91137a350f8c9c8f",
+      "steps": 177,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e042",
+      "state": "0fe73bbfa1e0f61ac6099f7832b3d882fe5a2065f9a841a631664d1485802a89",
+      "obs": "f99dc02c5b9222d5019889bfa97f87593645828605f422e682b859e711ebd28b",
+      "trace": "79b07a6e9bdb1cfae35a8cd1871aa4cbd9518d7227004a6dc4a3fe774176e139",
+      "steps": 187,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e043",
+      "state": "5c72ed25d3085fb0e4bf59fa63fa3d0923a35c60d919946147740cf18d2fc5f4",
+      "obs": "8435c66b2517e71b6c0ddfce1818758006db2b556cd34b9cb928d27eeeb1ea75",
+      "trace": "f30f00d7b329750f2ab9892b424c220521df94cc59958c17606191c4379779dd",
+      "steps": 182,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e044",
+      "state": "5373a9292930daec72357f2b6da25945cf90e28a4e31aef14e10385249dfadb8",
+      "obs": "281c4e4610b38310b18bed1e2c47eb4c108e0133ac08ecff0dda6cec2688008f",
+      "trace": "7aa51efa7804d2f9f946baa37449ed2c1b5263e325f91891c4307166bceac4d9",
+      "steps": 191,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e045",
+      "state": "37f936abf77d94b75fac07e590fa2637bcbbcf6881a8d40837cae7f17fcf168d",
+      "obs": "5096536db91f524049df62a5ec36a4f0a240e34f66d20d5b85a7d7983ca6c0a7",
+      "trace": "56dad908fe80e5429b34a5d94d6455ed03304bb006dd3972e758b7a476372417",
+      "steps": 186,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e046",
+      "state": "511e59296c4beb7b243d57c9e41d762ed8eff497250f796fa65ce2a585b1651a",
+      "obs": "4df0826344262915a3b37b41fee87f461ab4b24bba19414e0aa088d2b8942fae",
+      "trace": "99b642ada6eb0622a8361058c418f39eb740fbaad0ab71dec949d54819d1dee9",
+      "steps": 182,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e047",
+      "state": "d01f488938b9c169d441d381187a804766918fe4394bfd6325e308b20a2061d1",
+      "obs": "1946b6c726a244d121ab58b236ccabcde0af4c12f0c9169364cf708fb7473bbf",
+      "trace": "d4d567fbd1f974e96dda68f1587e189075346271b810f59d213ad74db45a9c7e",
+      "steps": 178,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e048",
+      "state": "e383cb9ca532d15d777684d04e48958e6c86c6a82f7440610bfa47acb6c7398f",
+      "obs": "2c5b1b7834e240d69dc1f1b40b171f369a941c9762d7eb5d76940325b613dd17",
+      "trace": "c34184cc2876f10d83a95946bfc2f007a180fa608ad86571630419c47d6cf516",
+      "steps": 187,
+      "success": true
+    },
+    {
+      "case": "libero-spatial-t09-e049",
+      "state": "e3e487c4499d0d6ac7f71956603b8f9a9fe84b62afe6b7d2ca622cfbffe3d9dd",
+      "obs": "7314bc0b69aeb96849346be23050e60bc74af641242f06473c8beb542409cadd",
+      "trace": "cb4726b6e0622f2c4f9e4864d7667d6864536d7d0c4d2fa4e50b385da1acd509",
+      "steps": 178,
+      "success": true
+    }
+  ],
+  "trace_differences": [
+    {
+      "episode": "libero-spatial-t01-e000",
+      "steps": [
+        159,
+        159
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e001",
+      "steps": [
+        153,
+        153
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e002",
+      "steps": [
+        163,
+        163
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e003",
+      "steps": [
+        156,
+        156
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e004",
+      "steps": [
+        151,
+        151
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e005",
+      "steps": [
+        165,
+        165
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e006",
+      "steps": [
+        164,
+        164
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e007",
+      "steps": [
+        156,
+        156
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e008",
+      "steps": [
+        159,
+        159
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t01-e009",
+      "steps": [
+        164,
+        164
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e000",
+      "steps": [
+        147,
+        147
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e001",
+      "steps": [
+        142,
+        142
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e002",
+      "steps": [
+        136,
+        136
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e003",
+      "steps": [
+        138,
+        138
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e004",
+      "steps": [
+        150,
+        150
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e005",
+      "steps": [
+        143,
+        143
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e006",
+      "steps": [
+        133,
+        133
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e007",
+      "steps": [
+        147,
+        147
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e008",
+      "steps": [
+        138,
+        138
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t02-e009",
+      "steps": [
+        144,
+        144
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e000",
+      "steps": [
+        141,
+        142
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e001",
+      "steps": [
+        143,
+        143
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e002",
+      "steps": [
+        135,
+        135
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e003",
+      "steps": [
+        144,
+        143
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e004",
+      "steps": [
+        136,
+        136
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e005",
+      "steps": [
+        137,
+        137
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e006",
+      "steps": [
+        136,
+        135
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e007",
+      "steps": [
+        134,
+        134
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e008",
+      "steps": [
+        135,
+        135
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t03-e009",
+      "steps": [
+        146,
+        145
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e000",
+      "steps": [
+        191,
+        190
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e001",
+      "steps": [
+        194,
+        193
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e002",
+      "steps": [
+        190,
+        190
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e003",
+      "steps": [
+        193,
+        193
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e004",
+      "steps": [
+        190,
+        191
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e005",
+      "steps": [
+        194,
+        195
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e006",
+      "steps": [
+        195,
+        195
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e007",
+      "steps": [
+        197,
+        196
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e008",
+      "steps": [
+        194,
+        194
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t04-e009",
+      "steps": [
+        194,
+        195
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e000",
+      "steps": [
+        154,
+        154
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e001",
+      "steps": [
+        151,
+        151
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e002",
+      "steps": [
+        148,
+        148
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e003",
+      "steps": [
+        146,
+        146
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e004",
+      "steps": [
+        138,
+        138
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e005",
+      "steps": [
+        141,
+        141
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e006",
+      "steps": [
+        149,
+        149
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e007",
+      "steps": [
+        154,
+        154
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e008",
+      "steps": [
+        140,
+        140
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t05-e009",
+      "steps": [
+        153,
+        153
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e000",
+      "steps": [
+        161,
+        161
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e001",
+      "steps": [
+        156,
+        156
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e002",
+      "steps": [
+        163,
+        163
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e003",
+      "steps": [
+        152,
+        152
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e004",
+      "steps": [
+        152,
+        152
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e005",
+      "steps": [
+        192,
+        192
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e006",
+      "steps": [
+        193,
+        193
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e007",
+      "steps": [
+        193,
+        193
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e008",
+      "steps": [
+        166,
+        166
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t06-e009",
+      "steps": [
+        152,
+        152
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e000",
+      "steps": [
+        175,
+        175
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e001",
+      "steps": [
+        173,
+        174
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e002",
+      "steps": [
+        173,
+        173
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e003",
+      "steps": [
+        179,
+        179
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e004",
+      "steps": [
+        170,
+        170
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e005",
+      "steps": [
+        166,
+        167
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e006",
+      "steps": [
+        177,
+        177
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e007",
+      "steps": [
+        167,
+        167
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e008",
+      "steps": [
+        176,
+        178
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t07-e009",
+      "steps": [
+        172,
+        172
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e000",
+      "steps": [
+        136,
+        136
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e001",
+      "steps": [
+        136,
+        136
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e002",
+      "steps": [
+        146,
+        146
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e003",
+      "steps": [
+        139,
+        139
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e004",
+      "steps": [
+        145,
+        145
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e005",
+      "steps": [
+        139,
+        139
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e006",
+      "steps": [
+        136,
+        136
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e007",
+      "steps": [
+        138,
+        138
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e008",
+      "steps": [
+        136,
+        136
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t08-e009",
+      "steps": [
+        135,
+        135
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e000",
+      "steps": [
+        182,
+        182
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e001",
+      "steps": [
+        186,
+        186
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e002",
+      "steps": [
+        191,
+        185
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e003",
+      "steps": [
+        184,
+        183
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e004",
+      "steps": [
+        179,
+        179
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e005",
+      "steps": [
+        190,
+        190
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e006",
+      "steps": [
+        182,
+        183
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e007",
+      "steps": [
+        178,
+        178
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e008",
+      "steps": [
+        185,
+        185
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    },
+    {
+      "episode": "libero-spatial-t09-e009",
+      "steps": [
+        193,
+        193
+      ],
+      "success": [
+        true,
+        true
+      ],
+      "same_initial_sensor": false
+    }
+  ],
+  "distinct_extra": 300,
+  "failed": []
+}

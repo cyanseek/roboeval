@@ -8,6 +8,8 @@ One call to upstream `run_eval` with top-level seed 0. The unmodified `LiberoSpa
 
 The controller was developed for these tasks, using public camera specifications, knowledge of the task layouts and additional starts from indices 10–49. The scored initial states 0–9 were held out of development. The result is scoped to the 100-episode roboeval protocol. It does not measure generalization to new instructions or layouts, learned VLA capabilities, the usual 500-trial evaluation or real-world transfer.
 
+The [supplementary 500-episode evaluation](supplement) covers all 50 canonical starts per task with the same controller. Its tables distinguish the 300 additional held-out starts, the 100 original starts and the 100 development starts. The supplement includes a standard-library verifier and the release checks for every episode. The 100-episode submission is unchanged.
+
 ## What reaches the controller
 
 `rimcarry/policy.py` passes just six fields to the planner. They are the instruction, two color images (agent and wrist, 256 × 256), end-effector position and quaternion, and gripper joint positions. The suite provides richer observations. No object coordinates, contact labels, reward, episode identifiers, seed, task index, depth, segmentation channel or simulator handle are used for control. Reset discards the episode seed. The gripper widths are also used to check release.
